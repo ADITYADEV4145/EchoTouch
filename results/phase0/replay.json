@@ -1,0 +1,1372 @@
+{
+  "schema_version": 1,
+  "system": "A_distance_threshold",
+  "software_version": "0.1.0",
+  "source_sha256": "4215d037bc11697feaf47d8d8ece588e7a38afdffc94f9020c137068537d6ca3",
+  "input_sha256": "f013e237dc874baa1bc129eaac284a6d2e022a6a58eb80f4d6cae3af7c37a9b1",
+  "environment": {
+    "python": "3.12.9",
+    "numpy": "2.5.4",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "machine": "arm64"
+  },
+  "config": {
+    "schema_version": 1,
+    "threshold_m": 2.0,
+    "min_confidence": 0.5,
+    "min_valid_fraction": 0.5,
+    "pulse_s": 0.2,
+    "intensity": 0.7
+  },
+  "scene": null,
+  "input_kind": "recorded_rgbd",
+  "frame_count": 60,
+  "alert_count": 61,
+  "status_count": 0,
+  "scheduler_timing_ns": {
+    "samples": [
+      2709,
+      1750,
+      1167,
+      833,
+      958,
+      750,
+      750,
+      666,
+      708,
+      667,
+      625,
+      792,
+      625,
+      584,
+      625,
+      667,
+      667,
+      666,
+      625,
+      875,
+      1125,
+      791,
+      792,
+      709,
+      667,
+      792,
+      708,
+      667,
+      667,
+      666,
+      750,
+      625,
+      667,
+      666,
+      667,
+      666,
+      667,
+      709,
+      666,
+      666,
+      667,
+      708,
+      666,
+      667,
+      666,
+      667,
+      666,
+      667,
+      667,
+      625,
+      666,
+      667,
+      708,
+      667,
+      708,
+      583,
+      834,
+      792,
+      667,
+      708
+    ],
+    "median": 667.0,
+    "p95": 1127.1,
+    "scope": "schedule() only; Python wall clock; includes cold first call"
+  },
+  "alerts": [
+    {
+      "timestamp_s": 0.0,
+      "sector": 3,
+      "distance_m": 1.0,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.1,
+      "sector": 3,
+      "distance_m": 1.0499999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.2,
+      "sector": 3,
+      "distance_m": 1.100000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.30000000000000004,
+      "sector": 3,
+      "distance_m": 1.149999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.4,
+      "sector": 3,
+      "distance_m": 1.2000000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.5,
+      "sector": 3,
+      "distance_m": 1.25,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.6000000000000001,
+      "sector": 3,
+      "distance_m": 1.2999999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.7000000000000001,
+      "sector": 3,
+      "distance_m": 1.350000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.8,
+      "sector": 3,
+      "distance_m": 1.399999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 0.9,
+      "sector": 3,
+      "distance_m": 1.4500000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.0,
+      "sector": 3,
+      "distance_m": 1.5,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.1,
+      "sector": 3,
+      "distance_m": 1.5499999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.2000000000000002,
+      "sector": 3,
+      "distance_m": 1.600000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.3,
+      "sector": 3,
+      "distance_m": 1.649999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.4000000000000001,
+      "sector": 3,
+      "distance_m": 1.7000000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.5,
+      "sector": 3,
+      "distance_m": 1.75,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.6,
+      "sector": 3,
+      "distance_m": 1.7999999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.7000000000000002,
+      "sector": 3,
+      "distance_m": 1.850000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.8,
+      "sector": 3,
+      "distance_m": 1.899999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 1.9000000000000001,
+      "sector": 3,
+      "distance_m": 1.9500000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.0,
+      "sector": 0,
+      "distance_m": 2.0,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.0,
+      "sector": 3,
+      "distance_m": 2.0,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.1,
+      "sector": 0,
+      "distance_m": 1.9500000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.2,
+      "sector": 0,
+      "distance_m": 1.899999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.3000000000000003,
+      "sector": 0,
+      "distance_m": 1.850000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.4000000000000004,
+      "sector": 0,
+      "distance_m": 1.7999999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.5,
+      "sector": 0,
+      "distance_m": 1.75,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.6,
+      "sector": 0,
+      "distance_m": 1.7000000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.7,
+      "sector": 0,
+      "distance_m": 1.649999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.8000000000000003,
+      "sector": 0,
+      "distance_m": 1.600000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 2.9000000000000004,
+      "sector": 0,
+      "distance_m": 1.5499999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.0,
+      "sector": 0,
+      "distance_m": 1.5,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.1,
+      "sector": 0,
+      "distance_m": 1.4500000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.2,
+      "sector": 0,
+      "distance_m": 1.399999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.3000000000000003,
+      "sector": 0,
+      "distance_m": 1.350000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.4000000000000004,
+      "sector": 0,
+      "distance_m": 1.2999999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.5,
+      "sector": 0,
+      "distance_m": 1.25,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.6,
+      "sector": 0,
+      "distance_m": 1.2000000476837158,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.7,
+      "sector": 0,
+      "distance_m": 1.149999976158142,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.8000000000000003,
+      "sector": 0,
+      "distance_m": 1.100000023841858,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 3.9000000000000004,
+      "sector": 0,
+      "distance_m": 1.0499999523162842,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.0,
+      "sector": 0,
+      "distance_m": 1.0,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.1000000000000005,
+      "sector": 0,
+      "distance_m": 0.949999988079071,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.2,
+      "sector": 0,
+      "distance_m": 0.8999999761581421,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.3,
+      "sector": 0,
+      "distance_m": 0.8500000238418579,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.4,
+      "sector": 0,
+      "distance_m": 0.800000011920929,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.5,
+      "sector": 0,
+      "distance_m": 0.75,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.6000000000000005,
+      "sector": 0,
+      "distance_m": 0.699999988079071,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.7,
+      "sector": 0,
+      "distance_m": 0.6499999761581421,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.800000000000001,
+      "sector": 0,
+      "distance_m": 0.6000000238418579,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 4.9,
+      "sector": 0,
+      "distance_m": 0.550000011920929,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.0,
+      "sector": 0,
+      "distance_m": 0.5,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.1000000000000005,
+      "sector": 0,
+      "distance_m": 0.44999998807907104,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.2,
+      "sector": 0,
+      "distance_m": 0.4000000059604645,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.300000000000001,
+      "sector": 0,
+      "distance_m": 0.3499999940395355,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.4,
+      "sector": 0,
+      "distance_m": 0.30000001192092896,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.5,
+      "sector": 0,
+      "distance_m": 0.25,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.6000000000000005,
+      "sector": 0,
+      "distance_m": 0.20000000298023224,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.7,
+      "sector": 0,
+      "distance_m": 0.15000000596046448,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.800000000000001,
+      "sector": 0,
+      "distance_m": 0.10000000149011612,
+      "kind": "proximity"
+    },
+    {
+      "timestamp_s": 5.9,
+      "sector": 0,
+      "distance_m": 0.05000000074505806,
+      "kind": "proximity"
+    }
+  ],
+  "status": [],
+  "pulses": [
+    {
+      "motor": 3,
+      "start_s": 0.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.1,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.2,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.30000000000000004,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.4,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.5,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.6000000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.7000000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.8,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 0.9,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.1,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.2000000000000002,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.3,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.4000000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.5,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.6,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.7000000000000002,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.8,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 1.9000000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 3,
+      "start_s": 2.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.1,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.2,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.3000000000000003,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.4000000000000004,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.5,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.6,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.7,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.8000000000000003,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 2.9000000000000004,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.1,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.2,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.3000000000000003,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.4000000000000004,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.5,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.6,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.7,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.8000000000000003,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 3.9000000000000004,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.1000000000000005,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.2,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.3,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.4,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.5,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.6000000000000005,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.7,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.800000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 4.9,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.0,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.1000000000000005,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.2,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.300000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.4,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.5,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.6000000000000005,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.7,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.800000000000001,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "motor": 0,
+      "start_s": 5.9,
+      "duration_s": 0.2,
+      "intensity": 0.7
+    }
+  ],
+  "motor_samples": [
+    {
+      "timestamp_s": 0.0,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.1,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.2,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.30000000000000004,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.4,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.5,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.6000000000000001,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.7000000000000001,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.8,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 0.9,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.0,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.1,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.2000000000000002,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.3,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.4000000000000001,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.5,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.6,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.7000000000000002,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.8,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 1.9000000000000001,
+      "intensities": [
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 2.0,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 2.1,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "timestamp_s": 2.2,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.3000000000000003,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.4000000000000004,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.5,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.6,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.7,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.8000000000000003,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 2.9000000000000004,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.0,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.1,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.2,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.3000000000000003,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.4000000000000004,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.5,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.6,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.7,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.8000000000000003,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 3.9000000000000004,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.0,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.1000000000000005,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.2,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.3,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.4,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.5,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.6000000000000005,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.7,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.800000000000001,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 4.9,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.0,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.1000000000000005,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.2,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.300000000000001,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.4,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.5,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.6000000000000005,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.7,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.800000000000001,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "timestamp_s": 5.9,
+      "intensities": [
+        0.7,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

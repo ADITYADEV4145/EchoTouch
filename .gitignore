@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+.env
+data/
+results/local/
+manuscript/latex/build/
+.tex-cache/
+tmp/pdfs/

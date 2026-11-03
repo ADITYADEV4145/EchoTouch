@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "echotouch"
+version = "0.1.0"
+description = "Reproducible synthetic RGB-D to tactile research baseline"
+requires-python = ">=3.11,<3.15"
+dependencies = ["numpy>=2.2,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
+research = ["matplotlib>=3.9,<4"]
+
+[project.scripts]
+echotouch-demo = "echotouch.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

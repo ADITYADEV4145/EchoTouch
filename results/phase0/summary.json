@@ -1,0 +1,63 @@
+{
+  "generated_at_utc": "2026-11-03T05:19:23.833442+00:00",
+  "cases": {
+    "approach": {
+      "frames": 60,
+      "alerts": 40,
+      "status": 0,
+      "scheduler_median_ns": 667.0,
+      "scheduler_p95_ns": 1046.1499999999999,
+      "report_sha256": "c870b31b17a01882d178df9e34aef95160914eedbf7edce906e34fcf58de5974"
+    },
+    "retreat": {
+      "frames": 60,
+      "alerts": 21,
+      "status": 0,
+      "scheduler_median_ns": 292.0,
+      "scheduler_p95_ns": 885.4499999999994,
+      "report_sha256": "1c23c93452bd7caf96302a1ba249dc3045404645d113f5fb3375eead51752053"
+    },
+    "empty": {
+      "frames": 60,
+      "alerts": 0,
+      "status": 0,
+      "scheduler_median_ns": 292.0,
+      "scheduler_p95_ns": 461.0499999999999,
+      "report_sha256": "bcbb8eed2066d8536cec0ce72f51dca9ec198e646a62523c5279712af5b07162"
+    },
+    "multiple": {
+      "frames": 60,
+      "alerts": 61,
+      "status": 0,
+      "scheduler_median_ns": 687.5,
+      "scheduler_p95_ns": 1239.8999999999958,
+      "report_sha256": "bd7f2c2448c11a65e4e011f4cbaea040f2c4622310444fd71c340f7f7ddf797d"
+    },
+    "dropout": {
+      "frames": 60,
+      "alerts": 0,
+      "status": 1,
+      "scheduler_median_ns": 166.5,
+      "scheduler_p95_ns": 353.84999999999883,
+      "report_sha256": "4f7e10771a8ab6b7117332f52ab879d0a89db24037599d9c6ee061895b3f3dce"
+    },
+    "noisy": {
+      "frames": 60,
+      "alerts": 41,
+      "status": 0,
+      "scheduler_median_ns": 584.0,
+      "scheduler_p95_ns": 919.0999999999999,
+      "report_sha256": "c35141943b92463edffaf7940b0a905333aa0764bf68093eeb233f8af99413c7"
+    },
+    "replay": {
+      "frames": 60,
+      "alerts": 61,
+      "status": 0,
+      "scheduler_median_ns": 667.0,
+      "scheduler_p95_ns": 1127.1,
+      "report_sha256": "15637b919cfd1d046d5f797b85400f01384313dbb1302b357bb4a07280f608ea"
+    }
+  },
+  "lock_sha256": "a5070380ca8b408ec80cf3e946c6d03781a89dd90b7c21abe3bf23317f05cb9a",
+  "interpretation": "Synthetic contract verification only; no measured assistive benefit."
+}

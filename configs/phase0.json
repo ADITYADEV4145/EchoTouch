@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "threshold_m": 2.0,
+  "min_confidence": 0.5,
+  "min_valid_fraction": 0.5,
+  "pulse_s": 0.2,
+  "intensity": 0.7
+}
