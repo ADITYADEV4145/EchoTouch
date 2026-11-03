@@ -1,0 +1,2 @@
+# Preserve exact measured CSV bytes: provenance hashes include CRLF line endings.
+*.csv -text whitespace=cr-at-eol

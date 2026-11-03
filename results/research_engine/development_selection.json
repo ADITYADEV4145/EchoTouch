@@ -1,0 +1,8 @@
+{
+  "objective": "lexicographic deadline_misses, missed, false_cues, cues, name",
+  "fit_split": "development only",
+  "selected": {
+    "A": "A_distance_3.0",
+    "B": "B_refresh_0.2"
+  }
+}

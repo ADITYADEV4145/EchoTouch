@@ -1,0 +1,22 @@
+name: Research verification
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.10.2"
+      - run: uv python install ${{ matrix.python }}
+      - run: uv sync --frozen --all-extras --python ${{ matrix.python }}
+      - run: uv run --frozen --all-extras pytest
+      - run: uv run --frozen --all-extras ruff check .
+      - run: uv run --frozen --all-extras ruff format --check .
+      - run: uv run --frozen --all-extras echotouch-demo --output results/local/ci-demo.json
+      - run: uv run --frozen --all-extras python scripts/verify_phase0.py
+      - run: uv run --frozen --all-extras python scripts/evaluate_research.py --output results/local/research-ci
+      - run: uv run --frozen --all-extras python scripts/analyze_research.py --output results/local/research-ci

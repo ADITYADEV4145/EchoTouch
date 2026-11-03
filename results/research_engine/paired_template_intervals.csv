@@ -1,0 +1,17 @@
+contrast,metric,mean_delta,lower_95,upper_95,clusters,interpretation
+C minus A,deadline_misses,-0.16,-0.39,0.01,10,synthetic template-mixture sensitivity only
+C minus A,missed,0.01,0.0,0.030000000000000006,10,synthetic template-mixture sensitivity only
+C minus A,redundant_cues,-8.98,-15.719999999999999,-3.9197499999999987,10,synthetic template-mixture sensitivity only
+C minus A,alerts_per_min,-133.725,-199.5,-74.99812499999999,10,synthetic template-mixture sensitivity only
+C minus A_distance_3.0,deadline_misses,0.23999999999999994,0.09999999999999999,0.41,10,synthetic template-mixture sensitivity only
+C minus A_distance_3.0,missed,0.01,0.0,0.030000000000000006,10,synthetic template-mixture sensitivity only
+C minus A_distance_3.0,redundant_cues,-10.84,-17.40025,-5.449749999999999,10,synthetic template-mixture sensitivity only
+C minus A_distance_3.0,alerts_per_min,-236.025,-337.575,-142.27124999999998,10,synthetic template-mixture sensitivity only
+C minus B,deadline_misses,-0.16999999999999998,-0.39,-0.01,10,synthetic template-mixture sensitivity only
+C minus B,missed,-0.01,-0.030000000000000006,0.0,10,synthetic template-mixture sensitivity only
+C minus B,redundant_cues,-2.3,-4.51,-0.7900000000000001,10,synthetic template-mixture sensitivity only
+C minus B,alerts_per_min,-34.5,-51.075,-19.198124999999994,10,synthetic template-mixture sensitivity only
+C minus B_refresh_0.2,deadline_misses,-0.16,-0.38,0.01,10,synthetic template-mixture sensitivity only
+C minus B_refresh_0.2,missed,0.01,0.0,0.030000000000000006,10,synthetic template-mixture sensitivity only
+C minus B_refresh_0.2,redundant_cues,-8.98,-15.550500000000003,-4.08,10,synthetic template-mixture sensitivity only
+C minus B_refresh_0.2,alerts_per_min,-133.725,-197.55187500000002,-77.85,10,synthetic template-mixture sensitivity only

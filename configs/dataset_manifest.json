@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-02",
+  "real_recordings_evaluated": false,
+  "datasets": [
+    {
+      "id": "echotouch-planar-tracks-v1",
+      "source": "src/echotouch/research/scenarios.py",
+      "license": "project license not yet selected; generated in this workspace",
+      "license_status": "internal synthetic fixtures",
+      "split": "disjoint seed sets in research_engine.json; same ten families across splits",
+      "preprocessing": "none; analytic planar states plus noise, dropped/spurious tracks and sensor faults",
+      "annotations": "future body-envelope intersection or near central corridor; separate truth-only event intervals",
+      "depth_quality": "declared synthetic position-noise scale; not stereo depth calibration",
+      "limitations": "oracle IDs/classes/approximate motion/context; no pixels, body height or real-world detector"
+    },
+    {
+      "id": "tum-rgbd",
+      "source": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset",
+      "format_source": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/file_formats",
+      "license": "CC BY 4.0 data unless otherwise stated; BSD-2-Clause accompanying code",
+      "license_status": "verified on current official landing page; check chosen archive for exceptions",
+      "split": "not acquired; propose whole-recording/scene-held-out split, never interleaved frames",
+      "preprocessing": "PNG depth /5000 meters, zero invalid; associate timestamps; retain supplied registration; record sequence-specific intrinsics and poses",
+      "annotations": "ground-truth camera pose; no native hazard/deadline labels or complete object tracks",
+      "depth_quality": "Kinect RGB-D; missing pixels; correction already applied per official file-format page; empirical quality audit still required",
+      "applicability": "camera-motion and missing-depth stress testing; add independently reviewed hazard annotations before scheduler scoring",
+      "status": "candidate; no frames downloaded, parsed or evaluated",
+      "archive_sha256": null
+    },
+    {
+      "id": "nyu-depth-v2",
+      "source": "https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html",
+      "license": null,
+      "license_status": "no dataset grant found in retrieved official page; unresolved, do not infer from toolbox or mirrors",
+      "split": "not acquired; official scene split plus scene-grouped calibration subset required",
+      "preprocessing": "raw streams require timestamp synchronization and RGB projection; preserve raw invalid masks and distinguish inpainted depths from measurements",
+      "annotations": "1449 densely labeled aligned image pairs with class/instance masks; raw video largely unlabeled; no hazard windows/deadlines",
+      "depth_quality": "Kinect missing/spurious values; labeled release includes raw and inpainted depth in meters",
+      "applicability": "semantic/depth stress tests; isolated labeled frames do not establish scheduler latency",
+      "status": "candidate blocked for acquisition by unresolved terms",
+      "archive_sha256": null
+    },
+    {
+      "id": "rgbd-scenes-v2",
+      "source": "https://rgbd-dataset.cs.washington.edu/dataset/rgbd-scenes-v2/",
+      "readme": "https://rgbd-dataset.cs.washington.edu/dataset/rgbd-scenes-v2/README.txt",
+      "license": null,
+      "license_status": "no explicit grant found in official page/README; citation request alone is not a license",
+      "split": "not acquired; split all constituent frames by scene (14 total), archive exact IDs",
+      "preprocessing": "register video points using supplied reconstructed camera poses; verify units and label mapping against archive",
+      "annotations": "scene point-cloud object labels and reconstructed camera poses; no collision events or verified temporal object trajectories",
+      "depth_quality": "RGB-D video and reconstructed point clouds; reconstruction poses are estimates, not independent motion ground truth",
+      "applicability": "static furniture/clutter; not a pedestrian collision benchmark",
+      "status": "candidate blocked for acquisition by unresolved terms",
+      "archive_sha256": null
+    },
+    {
+      "id": "jrdb",
+      "source": "https://jrdb.erc.monash.edu/dataset/",
+      "registration": "https://jrdb.erc.monash.edu/register/",
+      "license": "site links CC BY-NC-SA 3.0; archive-specific agreement not retrieved",
+      "license_status": "provisional site declaration only; confirm scope and download agreement before use, especially product work",
+      "split": "not acquired; preserve official sequence split and reserve training sequences for calibration; never use hidden test labels",
+      "preprocessing": "align lidar to camera using official sensor transforms; distinguish lidar-derived sparse depth from RGB-D stereo",
+      "annotations": "2D/3D human boxes and tracking-related annotations; no assistive hazard/deadline labels",
+      "depth_quality": "lidar point clouds with occlusion/sparsity; not dense registered OAK/Kinect depth",
+      "applicability": "crowds, occlusion, moving observer; robot perspective differs from chest wearable",
+      "status": "candidate pending terms/registration; not downloaded",
+      "archive_sha256": null
+    }
+  ]
+}

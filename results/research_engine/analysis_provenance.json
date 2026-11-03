@@ -1,0 +1,25 @@
+{
+  "analysis_script_sha256": "babec69ee19b4e1d29f92e7bc749241059e61372e486ac21ec67a6623b39ac6f",
+  "evaluation_provenance_sha256": "7deeee7cde7b7773956c44e8f3e522157c0cddf6c0b5dda8d279546986cdfc3e",
+  "artifacts": {
+    "REPORT.md": "f2ca8748433c4771e44b6d5c63e0698d3754a1bb9328522916819d7d7e0fda10",
+    "calibration_summary.csv": "96e5db39338b2afa1d499cb26bfe6039e6edad7f889d8a7699b286fdb9573745",
+    "development_selection.json": "781d08bb16ca7fa309966d7edff2199bd98ee331880d0b2cc15d5644fd5c205d",
+    "family_summary.csv": "fc72c279eae6a7cc06f404ef421db19af3cdd7684df4ab452ea51def3e4c7f6b",
+    "figures/ablations.pdf": "7a8ae1711494a7607a095fe95a6c85d6b17f9ec680df750f197dabae6eafbb22",
+    "figures/ablations.png": "9439fec58f17e399d0235dadc199b278152855cb212697b38d0648d42b0a36f1",
+    "figures/burden_and_failures.pdf": "5e08f8061b737e99877956d238c9bd2329a57849fbb6d962d2c4a31992778ae6",
+    "figures/burden_and_failures.png": "14b0967002aa313274f795660b28a971a50058c5b9202ae3948972550b138079",
+    "figures/calibration.pdf": "3c55422d791b9a88eaa2659730f167908da4e15f8357a91dc9648bcb06710a38",
+    "figures/calibration.png": "e0260a9768f7583349ca04a75f80bc1907590956269c4e72205209845f4ad9dd",
+    "figures/failure_matrix.pdf": "d6910c03e3d758844d3a7a487f109cddea2f54938fb46e39806ffccf52392fd3",
+    "figures/failure_matrix.png": "89c970aa13789941fa611f78c15055da6c02d14d6711242e5a4cdc77301d699c",
+    "figures/paired_intervals.pdf": "7474ddff7e76c8d5a615ad333f4e187ef032843304b13af5569fb707f8779c59",
+    "figures/paired_intervals.png": "df11aee2baf0756075f15733c52cae6756822574f1f61927d7f305ab095d1e05",
+    "figures/tradeoffs.pdf": "a308ec6fdc15389a3e9d761cd20567af9167ad002362a50df709f9f89ebe6e26",
+    "figures/tradeoffs.png": "40e8254789375d57d3c8977d1e68b0392d3d8fa8fa2f1adb24e5d0c74ef78d62",
+    "heldout_family_calibration.csv": "9d046beff88b3ca30ae89d65fe7e13da9d3884b7a0c249b057c33544d883beba",
+    "heldout_summary.csv": "5bac9797499b711b85510e64cb0937bcd3a61f6d9cb10f1021eff4693876f5c7",
+    "paired_template_intervals.csv": "21882060b9b20cbbb5bceddeee30a8ce5c2f7197ecd79211fc9e7beed9f6f329"
+  }
+}
