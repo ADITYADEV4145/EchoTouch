@@ -10,6 +10,15 @@ The matrix identifies runtime, DepthAI ABI/USB and BLE bench gates. Phase B comp
 documented. These are designs, not validated runtime or model results; paired
 accuracy, latency, memory, power and thermal experiments remain unperformed.
 
+## Deployment Phase D — software-only wristband transport (2026-11-03)
+
+Added separate command/ACK wire records, virtual-clock host/wrist model, one-hot
+I²C log, pulse expiry, communication/source watchdog models, pause/mode/battery
+lockout, driver-fault latch, duty/off-time limits and bounded retry/reconnect policy.
+49 fault-injection tests pass; mock trace explicitly contains no physical evidence.
+Real GATT, pairing, clock estimation, status encoding, firmware and motors remain
+unimplemented. The measured research source and lock still match their hashes.
+
 ## Literature and manuscript extension (2026-11-03)
 
 Completed a structured rapid scoping review with 21 detailed paper records (20

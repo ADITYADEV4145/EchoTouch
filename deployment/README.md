@@ -1,0 +1,34 @@
+# EchoTouch deployment track
+
+This directory contains **isolated software prototypes and bench protocols**.
+It does not import or replace `echotouch.research`, install DepthAI/QNN/BLE packages,
+or claim connected hardware. Start with:
+
+- [Compatibility matrix](../docs/deployment/COMPATIBILITY_MATRIX.md) and
+  [integration gates](../docs/deployment/INTEGRATION_PLAN.md).
+- [Compute allocation](../docs/deployment/ARCHITECTURE.md) and
+  [model optimization experiment](../docs/deployment/MODEL_OPTIMIZATION.md).
+- [Electrical topology, GATT/wire specification and failure handling](../docs/deployment/BLE_WRISTBAND.md).
+
+From the repository root, use the existing locked environment without adding dependencies:
+
+```sh
+uv run --frozen --all-extras python -m pytest -q tests deployment/tests
+uv run --frozen --all-extras python -m deployment.demo
+uv run --frozen --all-extras ruff check .
+uv run --frozen --all-extras ruff format --check .
+```
+
+Invoke pytest through `python -m` so this separate prototype package resolves from
+the repository root; it is deliberately outside the installed research package and
+the existing default test-path setting. Existing research-only commands still work.
+`deployment/results/mock_trace.json` is a deterministic **virtual** protocol trace,
+not BLE delivery, electrical or vibration timing. Real discovery, authentication,
+clock synchronization, status codec, firmware/driver calibration and actuator IO
+are not implemented by this mock. Reconnect backoff and ACK retry are logical models.
+
+Keep device-specific captures, CAD vendor assets, bond keys, identifiers and recordings
+under ignored `deployment/local/`. Sanitize logs before deliberate publication.
+`research/sources.json` records primary-source access and unresolved conflicts.
+The official Arduino datasheet's ≥20 cm body-separation requirement blocks a
+validated chest enclosure; bench planning does not override it.

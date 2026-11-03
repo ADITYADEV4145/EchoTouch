@@ -1,0 +1,93 @@
+{
+  "evidence": "deterministic software mock only; no physical hardware tests",
+  "virtual_clock": true,
+  "clock_mapping": "injected zero offset; real synchronization not implemented",
+  "events": [
+    {
+      "virtual_ms": 0,
+      "payload_hex": "01010700000000002c0100000000000000000000",
+      "ack": "ACCEPTED"
+    },
+    {
+      "virtual_ms": 0,
+      "payload_hex": "01020700000001002c0100009600015000000000",
+      "ack": "ACCEPTED"
+    },
+    {
+      "virtual_ms": 100,
+      "payload_hex": "01020700000001002c0100009600015000000000",
+      "ack": "DUPLICATE"
+    },
+    {
+      "virtual_ms": 200,
+      "payload_hex": "0102070000000200f40100002c01025000000000",
+      "ack": "ACCEPTED"
+    },
+    {
+      "virtual_ms": 450,
+      "payload_hex": "0103070000000300c20100000000000000000000",
+      "ack": "ACCEPTED"
+    }
+  ],
+  "logical_pulses": [
+    {
+      "start": 0,
+      "end": 150,
+      "mask": 1,
+      "amplitude": 80
+    },
+    {
+      "start": 200,
+      "end": 450,
+      "mask": 2,
+      "amplitude": 80
+    }
+  ],
+  "final": {
+    "evidence": "software-only virtual state; no physical measurements",
+    "session": 8,
+    "device_ms": 470,
+    "state": "DISARMED",
+    "mode": 0,
+    "paused": false,
+    "levels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "driver_enable": false,
+    "battery_percent": 100,
+    "battery_mv": 4100,
+    "last_sequence": -1,
+    "faults": 0
+  },
+  "i2c_model": [
+    {
+      "address": 112,
+      "select": 1
+    },
+    {
+      "address": 90,
+      "channel": 0,
+      "abstract_level": 80
+    },
+    {
+      "address": 112,
+      "select": 0
+    },
+    {
+      "address": 112,
+      "select": 2
+    },
+    {
+      "address": 90,
+      "channel": 1,
+      "abstract_level": 80
+    },
+    {
+      "address": 112,
+      "select": 0
+    }
+  ]
+}

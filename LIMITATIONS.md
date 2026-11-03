@@ -43,3 +43,11 @@
 - The literature review is targeted and novelty unproven. Obtain institutional
   ethics/IRB determination before formal human research. This is not a certified
   mobility system or a replacement for established mobility aids.
+
+## Separate deployment prototype
+
+The deployment mock is not BLE firmware or electrical validation. Virtual ticks,
+injected clocks/battery and software enable gates do not establish physical stop
+latency, ERM onset, current/voltage, RF resilience or battery safety. SDK/wheel and
+BSP support require the exact physical VENTUNO image. Manufacturer body-separation
+instructions currently block a validated chest mounting. See docs/deployment/.
