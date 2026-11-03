@@ -23,8 +23,20 @@ reliability table; `research.io.read_events` replays normalized JSONL.
 `research.scenarios` generates observations and separate truth-only Hazard labels.
 `research.metrics` matches cues by true actor/direction. `research.study` replays every
 variant on identical inputs and exports raw records/provenance. Analysis is separate.
-Risk/scheduling modules do not import or accept Hazard labels. No RGB-D-to-track
-adapter or physical transport exists. Exact formulas: docs/RESEARCH_ENGINE_METHODS.md.
+Risk/scheduling modules do not import or accept Hazard labels. The Phase 2B increment
+adds `vision` for provided image detections plus registered RGB-D to metric tracks;
+it has no pretrained inference or validated physical transport. Exact historical
+formulas: docs/RESEARCH_ENGINE_METHODS.md.
+
+## Phase 2 perception increment
+
+`vision.contracts` validates camera intrinsics/calibration provenance and detections;
+`vision.depth` projects robust box-depth summaries or explicit unknowns;
+`vision.tracking` performs bounded overlap association; `vision.pipeline` emits
+Snapshot plus per-box observations and measured processing time. Runtime labels
+never come from scenario Hazard truth. Camera motion defaults unknown; verified
+stationarity is an upstream evidence requirement, not an estimate made by this code.
+See [increment specification and limitations](docs/phase2/PERCEPTION_INCREMENT.md).
 
 ## Phase 0 pixel path
 

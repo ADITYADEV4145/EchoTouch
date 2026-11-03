@@ -1,5 +1,21 @@
 # Progress — spatial research engine and Phase 0 history
 
+## Phase 2B increment 1 (2026-11-03)
+
+Added `echotouch.vision` for registered axial-depth geometry, explicit ambiguous/
+missing box depth, bounded conservative IoU tracking and risk-engine snapshots.
+Unknown camera motion never enables TTC; independently verified stationary motion
+needs repeated consistent observations. Missing/source-failed intervals break motion
+history. All 178 tests pass, including 20 new synthetic geometry/tracking contracts.
+Ruff, seven replay checks, historical manuscript verification and transport demo pass.
+Local 320×240/ten-box post-detection median/p95 1.126/1.217 ms excludes model inference.
+No real recordings, trained detector, segmentation or hardware were evaluated.
+
+Verified official YOLOX Nano/Tiny and Torchvision LR-ASPP candidate documentation;
+no weights/runtime acquired. New dataset supplement, methodology addendum and claims
+ledger keep synthetic evidence and remaining gates explicit. Phase 2B is partial;
+next is pinned pretrained inference and permitted recorded-data validation. No push.
+
 ## Phase 2A correctness (2026-11-03)
 
 Completed four scoped fixes after 23 failing regression cases (four controls passed):

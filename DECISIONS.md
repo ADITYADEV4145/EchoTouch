@@ -1,5 +1,16 @@
 # Decisions
 
+Phase 2B increment 1, 2026-11-03:
+
+- Add a separate post-detection `vision` package; do not replace the event experiment
+  generator or reinterpret its oracle inputs as measured perception.
+- Require registered axial depth and provenance-bearing intrinsics. Unknown and
+  mixed-depth boxes do not get confident metric positions.
+- Bound identity state, prefer new IDs over ambiguous association, and never coast
+  missing tracks into hazard output. IoU tracking remains a limited first method.
+- Default camera motion to unknown. No inferred IMU, ego-motion compensation or
+  implicit stationary cane is introduced. Do not mark 2B/2C complete from unit tests.
+
 Phase 2A, 2026-11-03:
 
 - Preserve historical experiments/manuscript exports; verify their measured source

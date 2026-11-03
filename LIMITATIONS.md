@@ -14,7 +14,9 @@ does not inherit validation from a chest-mounted concept.
 - The event engine receives oracle IDs/categories/context and noisy velocities
   derived from true constant-velocity trajectories. It does not detect objects,
   track video, estimate ego-motion or classify real contexts. The Phase 0 pixel
-  fixtures remain a separate path, not an RGB-D-to-track perception adapter.
+  fixtures remain a separate path. Phase 2's new post-detection adapter projects
+  provided boxes to metric tracks, but no real detector, moving-camera compensation
+  or real-recording validation is implemented in that increment.
 - Split seeds are disjoint but the same ten hand-designed families occur in every
   split. Template bootstrap intervals describe synthetic-mixture sensitivity, not
   generalization to unseen environments or population inference.

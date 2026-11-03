@@ -16,6 +16,11 @@ correctness fixes pass their [Phase 2A acceptance checks](docs/phase2/PHASE2A_RE
 Historical results and manuscript tables remain tied to their original implementation.
 New work stays local pending explicit push approval.
 
+The [first Phase 2B increment](docs/phase2/PERCEPTION_INCREMENT.md) implements
+calibrated box-depth geometry, conservative tracking and A/B/C observation adaptation.
+Its tests use provided fixture boxes. Pretrained inference, real-recording validation
+and the remaining Phase 2B acceptance criteria are still open.
+
 ## Current audit
 
 The [prioritized audit](docs/audit/2026-11-03_AUDIT.md) identifies readiness blockers

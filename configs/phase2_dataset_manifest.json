@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": "phase2-perception-increment1",
+  "historical_manifest": "configs/dataset_manifest.json",
+  "real_recordings_acquired": false,
+  "real_recordings_evaluated": false,
+  "model_artifacts_acquired": false,
+  "fixtures": [{
+    "id": "geometry-tracking-unit-fixtures-v1",
+    "source": "tests/test_vision_geometry_tracking.py",
+    "kind": "hand-defined synthetic software contract fixtures",
+    "license": "project license not yet selected; generated locally",
+    "split": "unit tests only; no model training/calibration/evaluation split",
+    "preprocessing": "registered axial meters; declared synthetic pinhole intrinsics",
+    "annotations": "explicit expected geometry and state transitions; provided boxes are not model predictions",
+    "limitations": "uniform artificial RGB/depth, not realistic scenes or independent hazard labels"
+  }],
+  "recording_requirements": {
+    "source_and_license": "verify archive-specific rights and record SHA256 before acquisition",
+    "split": "whole recordings and scenes separated; calibrate on development only",
+    "preprocessing": "record depth unit, registration, timestamp synchronization, intrinsics, distortion and invalid mask",
+    "motion": "unknown unless independent verified motion/calibration evidence is available",
+    "annotations": "independent boxes/IDs, visibility and unknown intervals, metric reference and uncertainty; adjudicated hazard/onset/deadline definitions",
+    "leakage_prevention": "no interleaved frames across splits, no automatic prediction ground truth; group intervals by recording for statistical analysis"
+  }
+}

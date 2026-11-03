@@ -1,5 +1,15 @@
 # Hardware evidence and feasibility gates
 
+## Phase 2 configuration notice (2026-11-03)
+
+The current user directive proposes a removable enclosure on the upper shaft of a
+conventional white cane. It supersedes earlier chest-mount proposals below without
+validating cane mounting. Retain the original VENTUNO Q, OAK-D S2, UNO Q in its
+existing prototyping role, four original motors/drivers, multiplexer and buttons.
+No additional computing board or sensor is approved. The wireless wrist controller
+remains unresolved. Radio separation, cane movement/optics, weight, heat, power and
+mechanical compliance remain open gates. Do not infer an IMU from the submitted BOM.
+
 **Current product-specific review (2026-11-03):** see
 [deployment compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md). The current
 Arduino datasheet specifies at least 20 cm device-to-user separation: chest mounting
