@@ -1,0 +1,25 @@
+{
+  "evidence": "manufacturer file inspection only; no assembly or physical fit",
+  "stl_sha256": "333ae3ff0e05ba76d9c7dccaea2e20ca9357e8c65c9e4ec3794c864d9b12e202",
+  "step_sha256": "bedf072bc93267287445c80055966f3e615e0ebed4db5c15acef2dbdddd85cdf",
+  "triangles": 245488,
+  "minimum": [
+    0.015460420399904251,
+    0.019220635294914246,
+    0.021401792764663696
+  ],
+  "maximum": [
+    97.01546478271484,
+    29.51922035217285,
+    23.122303009033203
+  ],
+  "extent_coordinate_units": [
+    97.00000436231494,
+    29.499999716877937,
+    23.10090121626854
+  ],
+  "associated_step_declares_mm": true,
+  "stl_units_intrinsically_known": false,
+  "physical_revision_match_verified": false,
+  "assembly_fit_checked": false
+}

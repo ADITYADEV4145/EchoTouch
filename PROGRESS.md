@@ -19,6 +19,14 @@ lockout, driver-fault latch, duty/off-time limits and bounded retry/reconnect po
 Real GATT, pairing, clock estimation, status encoding, firmware and motors remain
 unimplemented. The measured research source and lock still match their hashes.
 
+## Deployment Phase E — provisional mechanical/power planning (2026-11-03)
+
+Inspected manufacturer camera STL bounds and associated STEP millimeter declarations;
+archived source hashes and unit caveats. Added a gated OpenSCAD envelope concept and
+connector/optical/thermal/power fit checklist. No CAD assembly, physical dimensions,
+mass, runtime or skin-side thermal claim is validated. Full board/fan height remains
+unknown and the manufacturer body-separation gate remains open.
+
 ## Literature and manuscript extension (2026-11-03)
 
 Completed a structured rapid scoping review with 21 detailed paper records (20

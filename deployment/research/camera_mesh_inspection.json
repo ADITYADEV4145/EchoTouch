@@ -1,0 +1,23 @@
+{
+  "evidence": "manufacturer mesh bounding box, not assembly fit",
+  "url": "https://oak-files.fra1.cdn.digitaloceanspaces.com/OAK-D-S2/DM9098S2_enclosure.STL",
+  "sha256": "333ae3ff0e05ba76d9c7dccaea2e20ca9357e8c65c9e4ec3794c864d9b12e202",
+  "triangles": 245488,
+  "minimum": [
+    0.015460420399904251,
+    0.019220635294914246,
+    0.021401792764663696
+  ],
+  "maximum": [
+    97.01546478271484,
+    29.51922035217285,
+    23.122303009033203
+  ],
+  "extent_coordinate_units": [
+    97.00000436231494,
+    29.499999716877937,
+    23.10090121626854
+  ],
+  "units": "STL has no intrinsic units; verify source STEP and physical unit before using as mm",
+  "assembly_fit_checked": false
+}
