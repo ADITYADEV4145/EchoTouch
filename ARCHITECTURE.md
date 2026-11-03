@@ -1,5 +1,9 @@
 # Architecture and contracts
 
+The separate [deployment architecture](docs/deployment/ARCHITECTURE.md) allocates
+OAK, Linux CPU, optional Qualcomm inference and wrist firmware responsibilities.
+It is a gated bench design; no adapter changes the working research path.
+
 Target: Input → Perception → Spatial Tracking → Risk Assessment → Alert Scheduling
 → Haptic Encoding → Output. Phase 0 supplies the depth-only path described below.
 

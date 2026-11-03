@@ -51,3 +51,10 @@ Research-engine extension, 2026-11-02:
 13. Report the evaluated stale-check implementation as quadratic in track count.
     Optimizing it would change measured source; preserve the evidence snapshot and
     treat optimization as a future separately measured change.
+
+14. Keep deployment prototypes under deployment/, outside measured src/ and scripts/.
+    First prove OAK stereo/USB and one CPU reference; compare one detector backend
+    at a time. Do not infer Ubuntu QNN wheels from Windows or other Qualcomm boards.
+15. Treat the current Arduino datasheet 20 cm body-separation instruction as a real
+    chest-integration gate. Preserve document contradictions rather than choosing
+    the most convenient Bluetooth/OS/power specification.
