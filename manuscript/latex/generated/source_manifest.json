@@ -1,0 +1,12 @@
+{
+  "paper_count": 21,
+  "measurement_kind": "synthetic only",
+  "inputs": {
+    "docs/research/literature_register.json": "68d0347325c0a75cab53556656145029a2cd9252433df4756c7e50533d8c2ed1",
+    "results/research_engine/heldout_summary.csv": "5bac9797499b711b85510e64cb0937bcd3a61f6d9cb10f1021eff4693876f5c7",
+    "results/research_engine/heldout_family_calibration.csv": "9d046beff88b3ca30ae89d65fe7e13da9d3884b7a0c249b057c33544d883beba",
+    "results/research_engine/paired_template_intervals.csv": "21882060b9b20cbbb5bceddeee30a8ce5c2f7197ecd79211fc9e7beed9f6f329",
+    "results/research_engine/provenance.json": "7deeee7cde7b7773956c44e8f3e522157c0cddf6c0b5dda8d279546986cdfc3e",
+    "results/research_engine/analysis_provenance.json": "6007daed78859d8c6418e995259f7cd58d3f9f39d3d9577adb8938d8514fbf16"
+  }
+}

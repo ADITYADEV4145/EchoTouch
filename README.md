@@ -1,0 +1,87 @@
+# EchoTouch
+
+Research platform for **uncertainty-aware, context-adaptive tactile alert scheduling**
+for assistive spatial awareness. The proposed benefit is a hypothesis, not a result.
+
+The event research engine now implements A/B/C, staged risk scoring, frozen synthetic
+reliability calibration, ten scenario families, baseline sweeps and feature ablations.
+See the [measured report](results/research_engine/REPORT.md) and [exact methods](docs/RESEARCH_ENGINE_METHODS.md).
+Stage 3 is not validated for deployment: simpler rules outperform it on some timing outcomes.
+
+## Current manuscript and literature review
+
+The [LaTeX research draft](manuscript/latex/main.tex) reports the measured synthetic
+tradeoffs and explicit missing-study placeholders. The [21-paper evidence register](docs/research/EVIDENCE_TABLE.md),
+[comparison matrix](docs/research/COMPARISON_MATRIX.md), [revised research gap](docs/research/RESEARCH_GAP.md)
+and [publication plan](docs/PUBLICATION_PLAN.md) distinguish verified precedents from
+claims still requiring evidence. Compilation and package commands are in
+[manuscript/README.md](manuscript/README.md). No submission has been made.
+
+## Research engine reproduction
+
+```sh
+uv sync --frozen --all-extras
+uv run --frozen --all-extras pytest -q
+uv run --frozen --all-extras python scripts/evaluate_research.py
+uv run --frozen --all-extras python scripts/analyze_research.py
+```
+
+Produces 4200 replays over 200 synthetic sequences (100 held out), CSV metrics,
+compressed raw events/labels/decisions, hashes, error analysis, template-cluster
+intervals and six PNG/PDF figures. No external dataset is downloaded. Real-data
+candidates and unresolved permissions are recorded in [dataset_manifest.json](configs/dataset_manifest.json).
+The [manuscript methodology](manuscript/methodology.md) describes the actual experiment.
+Algorithms receive metric tracks; the generator supplies identities, classes,
+approximate motion and context. No learned perception or physical output is implemented.
+
+Phase 0 implements an offline synthetic RGB-D → depth sectors → distance-threshold
+alerts → four-motor logical simulator. It also replays registered RGB-D NPZ files.
+There is no trained detector, physical BLE output, wearable firmware or on-device learning.
+
+Experimental aid only; not a replacement for a cane, guide dog or established mobility
+practices. No human testing is authorized by this repository.
+
+## Run
+
+Use Python 3.12 and uv. The lock covers the declared Python 3.11–3.14 range;
+local validation is on Python 3.12/macOS arm64. CI defines a Linux version matrix.
+
+```sh
+uv sync --frozen --extra dev
+uv run --frozen echotouch-demo --config configs/phase0.json --output results/local/approach.json
+uv run --frozen echotouch-demo --scenario multiple --save-recording results/local/scene.npz --output results/local/multiple.json
+uv run --frozen echotouch-demo --recording results/local/scene.npz --output results/local/replay.json
+uv run --frozen echotouch-demo --scenario dropout --output results/local/dropout.json
+uv run --frozen --extra dev pytest -q
+uv run --frozen --extra dev ruff check .
+uv run --frozen --extra dev ruff format --check .
+```
+
+If a managed workspace restricts the global uv cache, prefix uv commands with
+`UV_CACHE_DIR=.uv-cache`. No privileged install or device is required for simulation.
+
+The JSON includes raw alerts, health events, pulse timelines, four motor samples,
+configuration, seeded scene parameters, input/source hashes and scheduler timing samples.
+Motor channels 0–3 correspond to image columns from left to right. This mapping is
+provisional and says nothing about the safe direction in which a person should move.
+`--scenario` supports approach, retreat, empty, multiple, dropout and noisy fixtures.
+
+## Project map
+
+| File | Purpose |
+|---|---|
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Interfaces, units, implemented and future stages |
+| [HARDWARE.md](HARDWARE.md) | Official evidence and unresolved feasibility gates |
+| [RESEARCH_PLAN.md](RESEARCH_PLAN.md) | Hypotheses, baselines and evaluation design |
+| [EXPERIMENTS.md](EXPERIMENTS.md) | Reproduction and metric definitions |
+| [PROGRESS.md](PROGRESS.md) | Verified phase status and environment audit |
+| [DECISIONS.md](DECISIONS.md) | Assumptions and engineering rationale |
+| [LIMITATIONS.md](LIMITATIONS.md) | Technical and scientific constraints |
+| [docs/PHASE1_PLAN.md](docs/PHASE1_PLAN.md) | Detailed gated implementation plan |
+| [docs/research/RELATED_WORK.md](docs/research/RELATED_WORK.md) | Initial primary-source comparison |
+| [manuscript/latex/main.tex](manuscript/latex/main.tex) | Current exploratory manuscript with measured results |
+
+Source is under `src/echotouch`, tests under `tests`, versioned defaults under `configs`.
+Raw Phase 0 verification reports are in `results/phase0`. Generated personal recordings
+belong under ignored `data/` or `results/local/`; do not commit identifiable footage.
+No project license has been selected; obtain permission before external redistribution.

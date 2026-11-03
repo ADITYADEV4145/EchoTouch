@@ -1,0 +1,53 @@
+# Decisions
+
+Research-engine extension, 2026-11-02:
+
+11. Preserve Phase 0 and add typed metric-event A/B/C. No claim of real perception,
+    tracking or context classification; the generator supplies these fields.
+12. Define hazard labels independently from noisy inputs and alert thresholds;
+    match by ID plus true direction. Distinguish physical cues from hazard events.
+13. Freeze weights/protocol before full evaluation. Select A/B sweep alternatives
+    using development only; retain adverse held-out results and simpler-stage outcomes.
+14. Fit only a development-only synthetic correctness histogram. Available labels
+    do not justify learned prioritization or personalized/on-device parameter updates.
+15. Average paired differences within templates and resample template means, not
+    frames or seeds interpreted as independent environments. Report no p-values.
+16. Add optional locked Matplotlib, CSV outputs, raw compressed JSONL and PNG/PDF
+    figures with separate analysis provenance. No Parquet dependency is needed here.
+17. Use primary dataset terms: current TUM page states CC BY 4.0. Missing terms
+    for other candidates remain unresolved; download availability is not permission.
+
+2026-11-02 — Phase 0 foundation.
+
+1. Start from the empty workspace; initialize Git, but do not invent an upstream,
+   publish a repository or create a commit on the user's behalf.
+2. Use Python 3.12 for local verification because it is installed; declare 3.11–3.14
+   and define a CI matrix. Cross-version CI remains unexecuted locally.
+3. Use NumPy for array contracts, dataclasses with runtime checks for small messages,
+   pytest and Ruff for development. Avoid installing PyTorch, ONNX, OpenCV or BLE
+   dependencies until there is a tested adapter/model need. Pydantic can be revisited
+   when wire schemas and richer configuration warrant it.
+4. Lock dependencies with uv and keep the environment local. Network sandbox failure
+   required an authorized dependency download; no global package installation.
+5. Keep synthetic truth outside Frame so runtime scheduling cannot accidentally use it.
+   Toy sectors provide exact test oracles but do not simulate stereo physics.
+6. Use per-frame threshold events for transparent system A. Report merged motor duty
+   in future evaluations because event reduction alone need not reduce vibration.
+7. Keep health events separate from proximity alerts. Unknown is not clear; reject
+   reversed/duplicate timestamps. No real-time stale-source watchdog is implemented.
+8. Do not select an accelerator or enclosure until board runtime, thermal, power,
+   geometry and BLE tests pass. UNO Q stays out of the planned wearable enclosure.
+9. Treat alert filtering as established prior work. Investigate a narrower uncertainty/
+   motion-aware hypothesis with a literature-derived comparator and matched alert budget.
+10. Maintain a Markdown manuscript now; choose publication venue and typesetting later.
+    Do not populate results with fabricated or extrapolated numbers.
+
+11. Expand the rapid review to 21 records and narrow the contribution to reproducible
+    timing/burden and failure analysis. Do not claim a novel uncertainty-aware haptic
+    family; preference-learning and spatial-filtering precedents are explicit.
+12. Use a venue-neutral LaTeX draft with generated tables/references and supplementary
+    methods. Keep historical Markdown drafts labelled; verify venue templates only
+    when an actual submission is selected. No publication or acceptance claim.
+13. Report the evaluated stale-check implementation as quadratic in track count.
+    Optimizing it would change measured source; preserve the evidence snapshot and
+    treat optimization as a future separately measured change.

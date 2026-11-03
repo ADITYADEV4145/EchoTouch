@@ -1,0 +1,152 @@
+# Progress — spatial research engine and Phase 0 history
+
+## Literature and manuscript extension (2026-11-03)
+
+Completed a structured rapid scoping review with 21 detailed paper records (20
+verified peer-reviewed records and one identified preprint), extraction CSV/Markdown,
+comparison matrix, search/access log and a narrowed claims ledger. This is singly
+extracted and access-limited, not an exhaustive systematic review. Prior tactile
+filtering and uncertainty-aware preference learning limit broad novelty claims.
+
+Created a venue-neutral LaTeX manuscript, reusable references, supplementary methods
+and an experimental protocol separating the completed synthetic study from planned
+recorded-data, bench and participant evaluations. Tables regenerate from verified
+measurement artifacts. Built-in LaTeX compilation succeeded. The source documents
+the evaluated quadratic stale-check complexity without changing measured code.
+Official venue requirements/deadlines and unresolved publisher-access checks are in
+docs/PUBLICATION_PLAN.md. The local review ZIP verifies 106 files against its manifest;
+58 tests and Ruff lint/format checks pass. Standalone PDF export/visual inspection
+remain open after a compiler dependency download stalled and was cancelled.
+No submission, public release or human evaluation occurred.
+
+## Current research-engine extension (2026-11-02)
+
+Implemented typed metric Track/Snapshot/Cue contracts, geometric collision-entry/
+closest-approach diagnostics, interpretable risk, A threshold, B fixed class/distance
+priority and C staged context/uncertainty/history scheduling. C includes hysteresis,
+cooldown, escalation, capacity, same-sector combination, renewed eligibility on
+deferral and stale rejection. Runtime modules cannot receive Hazard labels.
+
+Added ten deterministic scenario families with separate future-truth labels, disjoint
+development/validation/held-out seeds, a frozen five-bin observation-reliability table,
+normalized JSONL replay, event metrics with true-direction matching, baseline sweeps,
+ten feature ablations and stage comparisons. The 200-sequence study runs 21 variants
+(4200 runs), including 100 held-out sequences. Every algorithm sees the same input hash.
+
+Deliverables: configs/research_engine.json, configs/dataset_manifest.json, CSV metrics/
+error tables, compressed raw inputs/labels/decisions, model/evaluation/analysis
+provenance, six PNG/PDF figures, exact mathematical methods, and manuscript/methodology.md.
+Reproduction commands are in README; analysis is separate from evaluation.
+
+Current synthetic result: default A/B/C missed-or-late counts are 61/62/45; cue rates
+163.65/64.42/29.93 per minute. C misses one hazard, A none, B two. The development-
+selected 3m A has only 21 missed-or-late hazards at 265.95 cues/min. Stage 2 has 39
+missed-or-late hazards versus Stage 3's 45 despite better aggregate calibration Brier
+after fitting. These are tradeoffs and adverse results, not a proven adaptive benefit.
+No risk weights were retuned after held-out inspection. Personalization is unimplemented.
+
+Local validation: 58 tests, Ruff checks and formatting, repeated small-study metric
+reproduction, the full 4200-run study and analysis, plus Phase 0 replay verification.
+PNG figures were inspected for layout. Initial test/lint issues were corrected: a
+hysteresis test incorrectly expected active state beyond its freshness TTL; that
+fixture now tests within TTL. Timing outputs vary by host load; decision metrics and
+input/model hashes reproduce. Remote matrix CI is defined but unexecuted.
+
+Dataset research used primary pages via TinyFish. Current TUM terms explicitly state
+CC BY 4.0 with exceptions; depth units/registration/zero-invalid are documented.
+NYU/Washington grants were not found in retrieved primary text; JRDB site-level
+license scope/archive agreement remains provisional. All remain unacquired candidates.
+No real-data scheduler metrics, trained perception, actual tracker, BLE output, human
+recognition, power, enclosure validation or clinical evidence exists.
+
+Next: independently annotate licensed real sequences with uncertainty/visibility
+handling, improve poor-depth/failure behavior, compare a literature-derived filter
+and matched-budget baselines, and verify context/motion estimates before considering
+a learned policy. The Stage 4/5 data/shift/rollback requirements are documented in
+docs/RESEARCH_ENGINE_METHODS.md. Human trials and wearable integration retain all gates.
+
+## Phase 0 historical record
+
+Development date: 2026-11-02, America/Chicago. Machine reports are timestamped in UTC.
+
+## Repository and environment audit
+
+Initial workspace was empty, with no repository, project files, tests or local
+AGENTS.md. The user's supplied project directive and TinyFish instructions apply.
+Git was initialized; no remote or commit was created. No hardware connection was
+verified. The target platforms remain user-specified plans.
+
+Host: macOS 26.5 arm64. Default Python was 3.14.3; installed Python 3.12.9 was
+selected for `.venv`. uv and pytest executables were already available, but the
+project uses its own locked dependencies. Global uv cache access and initial PyPI
+network requests failed under the sandbox. A workspace-local cache and authorized
+PyPI download resolved environment setup; no system package installation was needed.
+
+Installed locked test environment: Python 3.12.9, NumPy 2.5.4, pytest 9.2.0,
+Ruff 0.17.3 (full resolution in uv.lock). Linux/Python 3.11–3.14 CI is defined
+but has not run on a remote service. Broad environment compatibility is unverified.
+
+## Implemented
+
+- Registered RGB-D Frame and source protocol with validation and NPZ save/replay.
+- Seeded approach, retreat, empty, multiple, missing-depth and noisy sector fixtures;
+  separate evaluation truth, excluded from runtime messages.
+- Depth-only sector reduction and threshold system A, without hidden adaptation.
+- Separate sensor-unknown/recovered events and experimental unknown pulse pattern.
+- Four independent logical motor channels, timed pulse encoding, expiry and overlap.
+- CLI with structured JSON, raw events/timings, config/environment/input/source provenance.
+- Locked environment, unit/integration tests, lint/format checks, CI definition and
+  fixture verification script with archived raw reports.
+- Architecture, hardware evidence, research/experiment plans, decisions, limitations,
+  initial primary-source review, manuscript framework and detailed Phase 1 plan.
+
+## Verification
+
+Executed locally in `.venv`:
+
+```sh
+.venv/bin/pytest -q
+.venv/bin/ruff check .
+.venv/bin/ruff format --check .
+.venv/bin/python scripts/verify_phase0.py
+```
+
+23 tests passed. Initial formatting/lint checks found long lines and formatting
+differences; these were corrected and the checks then passed. Tests include invalid
+depth, confidence/shape validation, coverage, exact threshold timing, motor mapping,
+expiry, deterministic generation, replay round trip and reversed timestamps.
+
+Seven 60-frame runs passed fixture/replay checks; details and raw timings are in
+[results/phase0/summary.json](results/phase0/summary.json). Proximity event counts:
+approach 40, retreat 21, empty 0, multiple 61, dropout 0, noisy 41 and replay 61.
+Dropout generated one health event and eight logical pulses. Replay matched the
+multiple-scene input hash and complete alert/status/pulse lists.
+
+Scheduler-only timings are archived as raw nanosecond samples and descriptive
+median/p95. These are short local software timings; no end-to-end deadline, device
+speed, hazard recall, recognition accuracy or power was measured. Noise produced
+an extra early threshold event in this fixture, illustrating the minimum-depth
+baseline's outlier sensitivity, not a validated robustness finding.
+
+## Evidence and open gates
+
+Official Arduino documentation establishes board size, active cooling, power inputs
+and documented Bluetooth. It does not establish EchoTouch BLE/model compatibility,
+battery life or acceptable chest mounting. OAK depth range/power is documented;
+exact assembled geometry remains unverified. No electronics or enclosure is finalized.
+
+The initial review found direct prior work on overload, obstacle filtering and priority.
+The novelty claim must be narrowed and checked further. No experimental contribution
+or user benefit is established by the current work.
+
+Everything executed is software simulation or replay of synthetic data. Camera
+integration, metric tracking, physical wristband/transport, real-time failure handling,
+power and thermals require later implementation and device validation. Human study
+design requires collaborators and appropriate institutional ethics/IRB determination.
+
+## Next phase
+
+Follow [docs/PHASE1_PLAN.md](docs/PHASE1_PLAN.md), starting with independently defined
+hazard annotations, frozen replay/metric contracts, fixed-priority/literature-derived
+comparators and a tested interpretable candidate scheduler. Keep hardware bench
+feasibility and expanded literature review as explicit gates before wearable claims.

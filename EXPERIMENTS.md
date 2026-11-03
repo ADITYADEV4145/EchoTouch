@@ -1,0 +1,71 @@
+# Experiments and metric definitions
+
+## Current event study
+
+Run evaluate_research.py then analyze_research.py with the locked research extra
+(README commands). Protocol: configs/research_engine.json. Exact formulas and rules:
+docs/RESEARCH_ENGINE_METHODS.md. Candidates/terms: configs/dataset_manifest.json.
+Report: results/research_engine/REPORT.md. The 21 variants replay 200 synthetic
+sequences including 100 held-out instances across ten reused templates.
+
+Artifacts preserve raw inputs, labels, decisions, per-step timing, CSV event/cue
+metrics, null latencies and hashes. False-cue errors distinguish wrong direction
+from no active hazard; missed/late errors retain decision reasons and failed-sensor
+exposure. Health status is separate from proximity burden. No real recording is scored.
+
+The event study uses the exact implemented definitions in RESEARCH_ENGINE_METHODS.md.
+The planned real-recording metrics below are broader requirements; unknown annotation
+intervals need adjudication/exclusions not supported by the fully labeled synthetic
+benchmark. Interpret template intervals as synthetic-mixture sensitivity only.
+Development-selected alternatives and negative Stage 3 findings must accompany any
+claim that C reduces burden. No held-out result was used to retune risk weights.
+
+## Phase 0 reproduction
+
+See README setup. Versioned defaults: `configs/phase0.json`; exact resolutions/hashes
+in `uv.lock`. Run `python scripts/verify_phase0.py` through the locked environment:
+
+```sh
+uv run --frozen --extra dev python scripts/verify_phase0.py
+```
+
+The script writes six JSON reports plus a summary under `results/phase0`. They are
+synthetic software observations, not user experiments. Each report preserves inputs'
+hash, source hash, environment, configuration, raw schedule timings, events and motor
+samples. The script checks approach=40, retreat=21, empty=0, multiple=61 and dropout=0
+proximity alerts for 60 frames at 10Hz; these counts follow the fixture definitions.
+Noisy results are retained, not used as a scientific endpoint. Dropout must produce
+one unknown status and a nonzero status-pulse timeline, rather than a false clear.
+The replay report must reproduce the multiple-scene events and input hash.
+
+Timing is `perf_counter_ns` around `schedule()` only; it excludes frame generation,
+depth reduction, simulator rendering, OS/device/transport delay and human perception.
+It includes the first call and is not a real-time bound. Medians/p95 for short Python
+calls are sensitive to instrumentation and host load. Repeated end-to-end profiling
+on target hardware is a separate Phase 1/2 task. Do not extrapolate to FPS or battery life.
+
+## Planned evaluation definitions (not yet measured)
+
+| Metric | Definition |
+|---|---|
+| Alert rate | Proximity events / observed sequence minutes; health counts separate |
+| Notification episode | Union of overlapping/touching pulses per motor, reported alongside event counts |
+| Redundancy | Additional matched cues for the same hazard and unchanged severity within a prespecified window (proposed 1s; freeze after pilot) |
+| Missed hazard | Annotated hazard with no direction-compatible cue from onset through deadline |
+| False alert | Proximity cue unmatched to an annotated active hazard; unknown annotation intervals excluded and counted separately |
+| Latency | First matched cue start minus annotated onset; misses censored/reported explicitly, never assigned zero |
+| Deadline miss | First cue after the required warning deadline, or no cue |
+| Detection | Precision/recall and AP at declared IoU and depth localization tolerance; N/A for Phase 0 |
+| Scheduler cost | Wall/process time for scheduling, separate from perception and transport |
+| Cue recognition | Correct identifications / administered trials, confusion matrix by motor/pattern and participant |
+| Power | Measured input watts with instrument, supply, workload, temperature and sampling interval recorded |
+
+Define one-to-one matching for first cues by track/hazard ID and direction; report
+additional cues separately as redundancy. A cue compatible with multiple hazards
+requires a preregistered association rule. Do not count global status pulses as detected
+hazards. Do not equate depth threshold crossings with genuine collision annotations.
+
+Future experiment manifest must include dataset/license/version, split IDs, annotation
+version, model weights and digest, preprocessing, calibration, source revision/dirty
+state, lock hash, configuration/seed, hardware/OS/runtime, raw outputs and analysis version.
+Current reports have no trained model or dataset; those fields are not applicable.

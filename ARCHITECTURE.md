@@ -1,0 +1,80 @@
+# Architecture and contracts
+
+Target: Input → Perception → Spatial Tracking → Risk Assessment → Alert Scheduling
+→ Haptic Encoding → Output. Phase 0 supplies the depth-only path described below.
+
+## Current event-level research path
+
+`research.events` validates metric Track/Snapshot/Cue messages, separately from RGB-D
+Frame. `research.risk.assess` returns inspectable terms, urgency, reliability and motion
+diagnostics. `research.scheduling.EventScheduler` implements A/B/C with shared output
+limits and logged reasons. `research.calibration` holds a frozen development-fitted
+reliability table; `research.io.read_events` replays normalized JSONL.
+
+`research.scenarios` generates observations and separate truth-only Hazard labels.
+`research.metrics` matches cues by true actor/direction. `research.study` replays every
+variant on identical inputs and exports raw records/provenance. Analysis is separate.
+Risk/scheduling modules do not import or accept Hazard labels. No RGB-D-to-track
+adapter or physical transport exists. Exact formulas: docs/RESEARCH_ENGINE_METHODS.md.
+
+## Phase 0 pixel path
+
+| Stage | Phase 0 contract | Future work |
+|---|---|---|
+| Input | `RGBDSource.__iter__() -> Iterator[Frame]`; synthetic or NPZ | Video, laptop RGB, OAK adapters |
+| Perception | `observe(Frame, Config) -> tuple[Observation, ...]` | Detector, calibration, segmentation |
+| Spatial tracking | Absent; image sectors have no object identities | Metric tracks, ego-motion, covariance |
+| Risk | Distance test only; no probabilistic risk model | Interpretable candidates and motion prediction |
+| Scheduler | `ThresholdScheduler.schedule(observations, timestamp) -> list[Alert]` | Fixed-priority and adaptive schedulers |
+| Encoding | `encode(Alert, Config) -> Pulse` | Co-designed vocabulary, priorities, arbitration |
+| Output | `HapticOutput.send(Pulse)`; `HapticSimulator.state_at(t)` | Mock transport, real BLE and firmware |
+
+## Frame semantics
+
+`Frame(timestamp_s, rgb, depth_m, confidence)` uses sequence-relative, nonnegative,
+finite seconds. Pipeline and replay require strictly increasing time. RGB is uint8
+H×W×3; depth is floating point H×W in meters; confidence is H×W in [0,1]. Synthetic
+RGB/depth share pixel coordinates. Input adapters must perform registration and unit
+conversion, declare intrinsics/extrinsics and timestamp alignment before deployment.
+NPZ schema 1 stores `schema_version`, `timestamps`, `rgb`, `depth_m`, `confidence`;
+pickle loading is disabled. Replay is eager within the archive, not streaming at scale.
+
+NaN, infinite, zero and negative depth are invalid observations. Confidence is a
+provided quality score, **not a calibrated probability**. A source with no metric
+depth must explicitly mark it missing; RGB alone cannot promise a metric distance.
+The frozen Frame wrapper does not freeze the NumPy arrays: callers must treat them
+as read-only while processing. No implicit cross-thread ownership is provided.
+
+## Baseline behavior
+
+Four contiguous horizontal column groups have nearly equal width. In each group,
+finite positive depth with confidence ≥0.5 is eligible. At least 50% eligible pixels
+are required by default. The minimum eligible depth is used, intentionally sensitive
+to small obstacles and outliers. This reduces each sector to `Observation(sector,
+distance_m|None, valid_fraction)`. It is not an object detector or a bearing estimator.
+
+Every valid sector at distance ≤2m produces a proximity event on every input frame.
+No hysteresis or cooldown is silently added to system A. A separate health monitor
+emits `sensor_unknown` on changes to the set of unknown sectors and `sensor_recovered`
+when it becomes empty. Unknown feedback is two 80ms all-motor pulses separated by
+80ms; proximity is a configurable 200ms single-motor pulse. Defaults are experimental.
+Health events are excluded from proximity alert counts but retained in pulse output.
+
+The simulator uses half-open pulse intervals [start, end) and maximum intensity when
+pulses overlap on the same motor. Repeated alerts can therefore become sustained
+activation. It keeps an offline event list and has no real-time deadline guarantees.
+Status patterns can overlap proximity patterns; they have no arbitration, acknowledgment,
+or recognition evidence. Already emitted pulses finish even when a sensor recovers.
+
+## Future boundaries (design only)
+
+Track message: ID, timestamp, position/bearing convention, velocity, covariance,
+depth validity, confidence and last-seen time. Risk candidate: track ID, urgency,
+score with units/interpretation, expiration and reason. Scheduled cue: stable ID,
+priority, expiry, encoding and suppression reason. BLE envelope: schema version,
+sequence ID, TTL, payload and integrity fields; acknowledge delivery separately
+from actual motor motion. These are planned interfaces, not implemented classes.
+
+Tests exercise input validation/replay, depth reduction, scheduler boundaries,
+synthetic reproducibility, encoding, motor expiry and end-to-end timing. Future
+stages must add independent contract tests before integration.

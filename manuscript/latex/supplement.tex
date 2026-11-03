@@ -1,0 +1,50 @@
+\section{Supplementary methods and evidence boundaries}
+\subsection{Replay}
+Hashes in \path{generated/source_manifest.json} identify the evidence snapshot.
+\path{manuscript/tools/prepare_sources.py} verifies experiment/analysis hashes
+before regenerating the table; it does not rerun experiments. Compressed JSONL
+retains observations, separate labels and all decisions. CSV retains nulls,
+conditional latency, duty, error reasons and timing. Manuscript helpers live
+outside measured code; they do not alter the original source snapshot.
+
+\subsection{Inclusion and association}
+All seeds/families are retained, including failures. Overlapping same-track hazard
+episodes are rejected. Time/direction labels must be ordered. Cues match true
+direction in active half-open intervals. A cue conveying a new hazard is not
+redundant simply because it also repeats an old hazard. Real-data exclusions must
+be prespecified and logged, not selected to improve results. The current evaluator
+needs extension for incomplete/unknown real truth.
+
+\subsection{Ablations}
+Removed features are confidence, motion, context, cooldown, persistence, class
+score, frontal score, proximity score, depth uncertainty and density. Raw C removes
+calibration. Score ablations retain specified emergency guards/sector mapping.
+Stages change coupled terms, not randomized single-feature interventions.
+Personalization is absent.
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{images/ablations.pdf}
+\caption{Synthetic comparisons relative to full C retain zero effects and favorable
+simpler stages. Axes are changes, not participant effects or p-values.}
+\end{figure}
+
+\subsection{Prospective analysis and missing studies}
+For new recordings, use recording/session as the unit and cluster repeated routes/
+people; participant comparisons require participant-level clustering. Freeze
+endpoints, warning margins, sample-size justification, missing-data rules and
+multiple-testing family before new held-out analysis. None is retrospectively
+supplied as a completed confirmatory protocol.
+
+\notperformed{Real recordings with adjudicated independent hazards, annotation
+agreement, direction-association audit and unknown-truth handling.}
+\notperformed{Sustained target-device timing, power/thermal measurement and
+physical fail-safe validation.}
+\notperformed{Accessible co-design, ethics determination, recognition or supervised
+mobility studies. Eligibility, sample size, consent, counterbalancing, established
+aids and stop rules must be agreed before collection.}
+
+\subsection{Figure alternatives}
+The tradeoff plot shows cue rate horizontally and missed-or-late hazards vertically;
+full C is not uniformly best. The calibration plot shows pooled improvement, while
+per-family CSV reveals degraded strata. The ablation plot retains favorable and
+unfavorable effects. CSV provides a nonvisual alternative. PDF tagging, reading
+order and screen-reader testing remain submission requirements.
