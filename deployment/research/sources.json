@@ -341,6 +341,14 @@
       "method": "TinyFish fetch_content",
       "retrieved_characters": 898,
       "coverage": "limited extracted content"
+    },
+    {
+      "id": "S35",
+      "url": "https://docs.qualcomm.com/doc/87-83839-1/87-83839-1_REV_C_Qualcomm_Dragonwing_IQ8_Series_Platform_Product_Brief.pdf",
+      "title": "Qualcomm Dragonwing IQ8 Series Platform Product Brief Rev. C",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "coverage": "extracted primary PDF text; confirms four performance/four efficiency cores for IQ-8275; V66/V73 entries are audio DSPs, not HTP revision"
     }
   ],
   "retrieval_errors": [

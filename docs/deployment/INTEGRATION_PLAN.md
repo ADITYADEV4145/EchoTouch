@@ -12,9 +12,9 @@ parameters, not demonstrated safe warning requirements.
 | A | Official compatibility matrix and contradictions | Each requested spec has a product source or an explicit unknown | Documentation review complete; physical compatibility unproven |
 | B | Compute allocation, interfaces, fault boundaries | CPU reference and chosen accelerated route pass timestamp, geometry, numerical and freshness checks on board | Design only |
 | C | Model conversion/optimization experiment | Same inputs/labels show measured accuracy, runtime, memory, power/thermal tradeoffs; no hidden fallback | Protocol only; no model/board benchmark |
-| D | BLE wire contract and deterministic software mock | Fault-injection tests cover expiry, replay, ACK loss, reconnect, pause and sensor silence | Software-only implementation planned independently of research |
+| D | BLE wire contract and deterministic software mock | Fault-injection tests cover expiry, replay, ACK loss, reconnect, pause and sensor silence | 49 protocol fault tests pass; radio/firmware pending |
 | E | Mechanical/power envelope and CAD checklist | Correct revision STEP fit plus actual-part, thermal, power, optical and body-use checks | Concept/requirements only; ≥20 cm restriction unresolved |
-| F | Bench test definitions and evidence recorder | Raw physical logs, calibrated instruments and independently reviewed limits support each pass | Hardware tests not run |
+| F | Bench test definitions and evidence recorder | Raw physical logs, calibrated instruments and independently reviewed limits support each pass | 11 physical categories unrun; evidence validator/telemetry analysis tested |
 
 ## Bench order
 

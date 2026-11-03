@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "kind": "physical hardware verification plan, not test results",
+  "tests": [
+    {
+      "id": "camera_initialization",
+      "procedure": "Identify exact USB S2/revision, use rated bench power and pinned DepthAI. Enumerate before/after boot; repeat cold/warm init, record negotiated USB speed, boot time and failures.",
+      "required_measurements": ["attempts", "successful_initializations", "negotiated_mbps", "input_voltage_min_v"],
+      "acceptance": "All planned starts succeed at selected operating mode; speed, voltage and transient limits approved before testing."
+    },
+    {
+      "id": "depth_streaming",
+      "procedure": "Stream selected stereo/RGB configuration at fixed FPS with known-range textured targets. Verify registration/units, timestamps, invalid fraction, frame gaps and USB2 degradation. Retain raw frames only with permission.",
+      "required_measurements": ["duration_s", "frames", "dropped_frames", "invalid_fraction", "depth_scale_m", "range_error_m", "timestamp_gap_max_ms"],
+      "acceptance": "Configuration/geometry match reference; missing/invalid values become unknown; approved range, frame-loss and freshness limits met."
+    },
+    {
+      "id": "ai_inference",
+      "procedure": "Freeze licensed model/input/reference labels and preprocessing. Capture actual provider/node profile, numerical disagreement, task errors, synchronized inference time, transfer overhead and memory for each backend.",
+      "required_measurements": ["frames", "infer_p95_ms", "rss_peak_mb", "task_error", "reference_error", "cpu_fallback_nodes"],
+      "acceptance": "Approved task-error/timing/memory criteria and backend placement pass; zero hidden CPU fallback for an NPU-only claim."
+    },
+    {
+      "id": "ble_communication",
+      "procedure": "Discover only authorized wrist; verify bonded/encrypted GATT, MTU, wire bounds, application ACK and status. Inject dropped writes/ACKs, changed/duplicate/old session packets, late and reordered delivery.",
+      "required_measurements": ["commands", "ack_p95_ms", "duplicate_actuations", "unauthorized_actuations", "late_actuations"],
+      "acceptance": "No unauthorized, duplicate or expired actuation; ACK bound and status-loss behavior meet reviewed criteria."
+    },
+    {
+      "id": "motor_activation",
+      "procedure": "Off-body, use current-limited supply and selected rated ERMs. Verify each one-hot mux channel, calibration, voltage/current, RTP/effect interpretation, EN disable under stuck I2C, off time and duty. Measure actual vibration/cessation.",
+      "required_measurements": ["channels_verified", "motor_peak_v", "motor_peak_a", "onset_p95_ms", "stop_max_ms", "wrong_channel_activations"],
+      "acceptance": "All four channels map correctly within motor/driver ratings and approved timing/duty; no wrong channel or latched output."
+    },
+    {
+      "id": "end_to_end_latency",
+      "procedure": "Use common trigger or characterized clock mapping to record physical capture and accelerometer onset. Include drops/misses and uncertainty; application ACK alone is insufficient. Run sustained representative load.",
+      "required_measurements": ["events", "missed_events", "latency_p95_ms", "latency_max_ms", "clock_error_bound_ms"],
+      "acceptance": "Reviewed deadline/recall margin met including missed events and synchronization uncertainty; report conditional latency separately."
+    },
+    {
+      "id": "power_consumption",
+      "procedure": "Measure external input voltage/current with calibrated analyzer across boot, stereo, reference/optimized model, radio, all motors and transients. Separate board and wrist; don't double count camera power.",
+      "required_measurements": ["duration_s", "mean_power_w", "peak_power_w", "energy_wh", "min_input_v"],
+      "acceptance": "Approved rail/connector/cell/regulator transient and average budgets pass; supply rating is not measured consumption."
+    },
+    {
+      "id": "thermal_behavior",
+      "procedure": "Instrument ambient, SoM/board, case, battery and skin-facing surrogate. Test actual airflow/orientation, blocked ventilation and controlled fan fault off-body under supervision; record throttling and stop actions.",
+      "required_measurements": ["duration_s", "ambient_c", "board_max_c", "case_max_c", "battery_max_c", "throttle_events"],
+      "acceptance": "Reviewed component/contact/battery limits met; no extrapolation from chip shutdown temperature. Stop before any limit is exceeded."
+    },
+    {
+      "id": "long_duration_stability",
+      "procedure": "Use agreed sustained duration and representative scenes/load, monitor memory/frames/health/restarts/temperature; retain every outage. Never run unattended until supply/thermal/driver safeguards are verified.",
+      "required_measurements": ["duration_s", "unexpected_resets", "rss_growth_mb", "frame_outages", "deadline_failures"],
+      "acceptance": "Prespecified duration/error/resource limits met with complete logs; no shortened successful-only interval."
+    },
+    {
+      "id": "disconnect_reconnect",
+      "procedure": "During active pulse, remove host/radio, lose ACKs, reboot wrist/host, reconnect authorized peer and test old packets. Measure physical cessation and fresh-session/clock/ARM behavior; test backoff.",
+      "required_measurements": ["cycles", "stop_max_ms", "stale_replays", "unarmed_activations", "reconnect_p95_ms"],
+      "acceptance": "No replay/unarmed output; approved physical stop bound and session/authentication rules hold."
+    },
+    {
+      "id": "sensor_failures",
+      "procedure": "Unplug/stall USB, feed invalid depth, delay acquisition/inference and remove frame callbacks while BLE is alive. Verify source-silence supervisor, timestamp reset and physical stop/recovery.",
+      "required_measurements": ["fault_injections", "unknown_transitions", "stop_max_ms", "stale_actuations", "automatic_unverified_rearms"],
+      "acceptance": "Unknown is explicit; no stale cue or unverified rearm; approved freshness/physical stop bound holds."
+    }
+  ]
+}

@@ -27,6 +27,15 @@ connector/optical/thermal/power fit checklist. No CAD assembly, physical dimensi
 mass, runtime or skin-side thermal claim is validated. Full board/fan height remains
 unknown and the manufacturer body-separation gate remains open.
 
+## Deployment Phase F — verification materials (2026-11-03)
+
+Added an 11-category physical test plan, unrun ledger, provenance/criteria validator
+and external latency/power/thermal CSV analysis. No device acquisition or physical
+pass is claimed. Original 58 plus 71 deployment tests pass (129 total); Ruff passes.
+The virtual trace reproduces exactly. Phase 0 replay verification ran in a temporary
+output directory, and research source/lock/artifact checks remain unchanged.
+Separate deployment CI is defined but remote execution is not claimed.
+
 ## Literature and manuscript extension (2026-11-03)
 
 Completed a structured rapid scoping review with 21 detailed paper records (20

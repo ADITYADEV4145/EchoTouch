@@ -45,3 +45,17 @@ This checks vertices and associated STEP units, not assembly collision or real f
 The OpenSCAD concept needs a measured full board/fan height and has not been rendered
 or checked in a CAD kernel. The documented concept depth allowance includes a future
 lid; the source models an open tray/envelopes only.
+
+## Hardware verification materials
+
+[Verification procedures](../docs/deployment/VERIFICATION.md), `bench_suite.json` and
+`results/hardware_not_run.json` distinguish all 11 unperformed physical categories
+from the simulated transport trace. Create a new local run ledger with:
+
+```sh
+uv run --frozen --all-extras python -m deployment.bench init --ledger deployment/local/run/ledger.json
+uv run --frozen --all-extras python -m deployment.bench validate --ledger deployment/local/run/ledger.json
+```
+
+`telemetry.py` summarizes separately labelled external latency/power/thermal CSV; it
+does not acquire measurements or authenticate evidence. See [validation status](VALIDATION.md).

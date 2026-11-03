@@ -13,7 +13,8 @@ Stage 3 is not validated for deployment: simpler rules outperform it on some tim
 Start with the [compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md) and
 [integration plan](docs/deployment/INTEGRATION_PLAN.md). Product specifications are
 separate from physical verification; the current board datasheet body-separation
-requirement blocks a validated chest-mounted design. Research code remains unchanged.
+requirement blocks a validated chest-mounted design. Research code remains unchanged. The [isolated deployment prototype](deployment/README.md)
+includes a tested virtual wristband protocol and an unrun hardware-test ledger.
 
 ## Current manuscript and literature review
 

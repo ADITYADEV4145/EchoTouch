@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "kind": "hardware verification ledger",
+  "physical_tests_performed": false,
+  "run_id": null,
+  "operator": null,
+  "device_id": null,
+  "hardware_revision": null,
+  "os_image": null,
+  "runtime_versions": null,
+  "instrument_calibration": null,
+  "tests": [
+    {
+      "id": "camera_initialization",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "depth_streaming",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "ai_inference",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "ble_communication",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "motor_activation",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "end_to_end_latency",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "power_consumption",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "thermal_behavior",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "long_duration_stability",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "disconnect_reconnect",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    },
+    {
+      "id": "sensor_failures",
+      "status": "not_run",
+      "evidence_kind": "none",
+      "measurements": {},
+      "approved_criteria": {},
+      "criteria_review_id": null,
+      "failure_reason": null,
+      "artifacts": [],
+      "notes": "No physical device or instrument measurement was made."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Source inventory and retrieval failures: `deployment/research/sources.json`.
 
 | Item | Official evidence | Status and integration gate |
 |---|---|---|
-| Processor | VENTUNO Q ABX00181: Qualcomm Dragonwing IQ8/QCS8275, octa-core Kryo Gen 6 up to 2.35 GHz; Adreno 623; Hexagon tensor accelerator up to 40 dense TOPS. STM32H5F5 Cortex-M33, 250 MHz, 4 MB flash/1.5 MB SRAM. | Product-specific confirmation [manual][manual], [datasheet][boardpdf]. Target Linux userspace is expected to be AArch64; record `uname -m`, OS architecture and ABI on the actual image before choosing wheels. Exact core topology/HTP revision not established by these inconsistent summaries. TOPS is not EchoTouch throughput. |
+| Processor | VENTUNO Q ABX00181: Qualcomm Dragonwing IQ8/QCS8275, octa-core Kryo Gen 6 up to 2.35 GHz; Adreno 623; Hexagon tensor accelerator up to 40 dense TOPS. STM32H5F5 Cortex-M33, 250 MHz, 4 MB flash/1.5 MB SRAM. | Product-specific confirmation [manual][manual], [datasheet][boardpdf]. Target Linux userspace is expected to be AArch64; record `uname -m`, OS architecture and ABI on the actual image before choosing wheels. The [exact IQ-8275 brief][iqbrief] lists four performance and four efficiency cores; exact core names, deployed ABI and HTP target still require inspection. TOPS is not EchoTouch throughput. |
 | Operating systems | Manual documents Ubuntu Linux on MPU and Zephyr/Arduino Core on MCU. Product page says Debian support coming soon; newer PDF says Debian supported. | Ubuntu documented. Debian availability conflicts; do not select Debian without a downloadable product-specific image/support confirmation. Ubuntu release/kernel/image hash remain unverified. Desktop App Lab host OS support is not board OS support. [product][product] [boardpdf][boardpdf] |
 | Memory/storage | 16 GB LPDDR5 (2×8 GB), 64 GB eMMC, M-key PCIe Gen4 x4 NVMe expansion. | Confirmed product specification, not free RAM/storage available to the application. Inspect memory reservations, filesystem, swap and usable capacity. [manual][manual] |
 | Qualcomm SDK | QAIRT contains QNN/AI Engine Direct and SNPE with conversion, quantization and CPU/GPU/HTP runtimes. Public install guide offers direct download or Qualcomm Package Manager. | SDK availability confirmed generally. The checked guide uses version 2.43.0.260128; it is **not** asserted to be installed or the correct VENTUNO BSP match. Host toolchain documented as Ubuntu 22.04/Python 3.10; macOS Arm VM is expressly unsupported by that guide. Use a separate supported conversion host. Account/license requirements vary by route. [QAIRT][qairt] [install][install] |
@@ -24,8 +24,9 @@ Source inventory and retrieval failures: `deployment/research/sources.json`.
 
 The PDF also differs from the web manual on ISP naming (690/692); no camera design
 depends on choosing one. The direct USB OAK link does not use the board's CSI ISP.
-Qualcomm IQ-8275 material and Arduino's power page use different Hexagon-generation
-labels; query the actual SDK/device rather than selecting a DSP target by guess.
+The IQ-8275 brief lists V66/V73 **audio DSPs**; those labels are not an HTP
+revision or evidence contradicting the power page's HTP V75 benchmark. Query the
+actual SDK/device instead of selecting an acceleration target from audio-DSP names.
 
 ## Phase A decision
 
@@ -50,3 +51,5 @@ Phase B documents validation gates rather than treating the strategy as validate
 [core]: https://github.com/luxonis/depthai-core
 [bluez]: https://bluez.readthedocs.io/en/latest/gatt-api/
 [bleak]: https://bleak.readthedocs.io/en/latest/backends/linux.html
+
+[iqbrief]: https://docs.qualcomm.com/doc/87-83839-1/87-83839-1_REV_C_Qualcomm_Dragonwing_IQ8_Series_Platform_Product_Brief.pdf
