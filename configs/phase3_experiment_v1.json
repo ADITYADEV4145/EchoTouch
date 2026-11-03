@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "study": "phase3-common-budget-v1",
+  "development_seeds": [3000, 3001, 3002, 3003, 3004],
+  "validation_seeds": [3100, 3101, 3102],
+  "heldout_seeds": [3200, 3201, 3202, 3203, 3204],
+  "withheld_calibration_families": ["poor_depth", "camera_motion"],
+  "patterns_per_eight_second_sequence": [2, 4, 8],
+  "bootstrap_seed": 1917,
+  "bootstrap_replicates": 2000,
+  "interpretation": "Exploratory synthetic reanalysis with common allowed budgets; actual delivered counts may differ. Not a blinded real-world efficacy study."
+}

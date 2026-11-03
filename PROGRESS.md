@@ -1,5 +1,30 @@
 # Progress — spatial research engine and Phase 0 history
 
+## Phase 3 deterministic integration (2026-11-03)
+
+Step 0 reproduced existing tests and identified missing real inference/recording/
+simulator prerequisites. Added pinned YOLOX-Nano CPU inference, hash-checked TUM PNG
+streaming, typed current-view scene/occupancy/history, camera-motion inhibition,
+observed/predicted/uncertain/failure events, conditional unavailable guidance,
+explicit bounded preferences and an interruptible five-pattern virtual language.
+Real 30-frame development smoke: 198 estimated detections,154 usable depth/object
+observations; A/B/C deliver12/5/12 virtual patterns; all30 guidance states unavailable.
+No detection/hazard accuracy, physical actuation or VENTUNO performance is inferred.
+
+Separate common-ceiling study:130 synthetic sequences,3120 runs, eight variants and
+2/4/8 patterns per8s. At ceiling4, A/B/C missed-or-late35/35/23 of40; Stage2 has20.
+C uses39 health patterns vs Stage2's5. Calibration worsens in withheld poor-depth
+and camera-motion families. New results live in results/phase3_synthetic_v1; original
+study/audit evidence remains unchanged. Final figures and metrics are under
+results/phase3_synthetic_v2 after correcting overlapping labels; v1 remains intact.
+Relevance labels do not justify learned D.
+
+207 local tests pass, including actual-model/real-frame smoke and injected integrity
+failure handling; lint/format checks pass. Historical manuscript tables/exports and
+Phase0 replay verify with the original measured commit. New manuscript supplement
+and methods document the extension separately. See docs/phase3/IMPLEMENTATION_REPORT.md
+for acceptance, measurements, failure cases and remaining gates. No commits/pushes:
+the Phase3 directive overrides earlier automatic-commit instructions.
 ## Phase 2B increment 1 (2026-11-03)
 
 Added `echotouch.vision` for registered axial-depth geometry, explicit ambiguous/
@@ -229,3 +254,34 @@ Follow [docs/PHASE1_PLAN.md](docs/PHASE1_PLAN.md), starting with independently d
 hazard annotations, frozen replay/metric contracts, fixed-priority/literature-derived
 comparators and a tested interpretable candidate scheduler. Keep hardware bench
 feasibility and expanded literature review as explicit gates before wearable claims.
+
+
+## Phase 4 software preparation — 2026-11-03
+
+- Baseline 207 tests verified; final suite 245 passed, including portable C++ core.
+- 1,170 prior runs exactly reproduced; 936 per-event records and 574 non-timely
+  event/system/budget records attributed without pretending upstream CV was measured.
+- 1,560 calibration-candidate runs preserve adverse outcomes; no new policy enabled.
+- Final recorded v7: 30 frames, 29 geometrically supported transforms (not validated
+  motion accuracy), all guidance unavailable; three explicit wrist duty refusals.
+- Injected DepthAI/driver/BLE tests; isolated SDK3.11 API/timestamp probe only.
+- Native patterns, bounded queue, stale/fault/disconnect/late-ACK checks and figures.
+- Manuscript supplement and historical-main preservation; source/result hashes frozen.
+- Target execution, wrist controller/security/timers, real motor profiles/EN circuit,
+  camera calibration, independent labels, CAD/thermal/power and >=20cm separation
+  remain gates. No Phase4 commit or push authorized or performed.
+
+## Phase 5 software completion / hardware handoff (2026-11-03)
+
+Implemented exact Astra Pro acquisition interfaces, calibration-gated fusion,
+bounded live/replay processing, shared dashboard, hashed raw recording, source
+archives and virtual-only UNO Q USB protocol. Recorded RGB-D smoke:30 frames and
+198 detections; actual UNO100 USB ACKs median1.1543ms. Native RGB79-frame probe
+succeeded; later live EOF and other failures retained. No Astra depth, motor
+activation or safe-navigation claim. Final suite269 tests includes deployment
+tests; default pytest discovery now covers both directories. Lint/format, loopback
+HTTP/pixel/recording and vendor-header syntax checks pass; manuscript compiles.
+Hardware integration, sustained actual streams/registration, MCU bridge/electrical
+cutoff, independent labels and power/thermal/mechanical work remain. Full handoff:
+docs/phase5/SOFTWARE_HANDOFF.md. Latest AGENTS instructions authorize commits/sync
+using the configured human identity; earlier no-commit notes are historical.

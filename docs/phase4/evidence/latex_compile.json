@@ -1,0 +1,7 @@
+{
+  "kind": "success",
+  "main": "manuscript/latex/main.tex",
+  "compiler": "Codex desktop built-in",
+  "source_sha256": "2294596f063c105c041ab5f717a6f4a35895b7901a593a04a60f0becd2dfa030",
+  "hardware_tested": false
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EchoTouch · spatial research dashboard</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#101821;color:#e7eef6;margin:0;padding:24px;line-height:1.5}
+main{max-width:1250px;margin:auto}h1{margin:0}small,.muted{color:#b5c8db}section{background:#1b2838;padding:18px;border-radius:12px;margin:16px 0}
+.grid{display:grid;grid-template-columns:minmax(300px,2fr) minmax(280px,1fr);gap:18px}canvas{width:100%;height:auto;background:#070c13}
+button,select{padding:8px 12px;background:#d6ebff;color:#101821;border:0;border-radius:5px}input{width:70%}
+.motors{display:flex;justify-content:space-around;margin:20px 0}.motor{width:55px;height:55px;border-radius:50%;border:2px solid #a0b8ce;text-align:center;line-height:55px}
+.cells{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.cell{padding:6px;font-size:12px;background:#374354}.sampled_surface{background:#934a31}.sampled_prefix{background:#265370}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:280px;overflow:auto}#status{font-size:14px} @media(max-width:850px){.grid{grid-template-columns:1fr}}
+</style><main><h1>EchoTouch</h1><p class="muted">Recorded spatial replay · CPU inference · virtual wristband</p>
+<section><b>Research demonstration</b> — Camera-relative estimates. Sampled ray prefixes are not walkable routes. Camera motion is unverified; directional guidance is unavailable. Motor output is simulated.</section>
+<section id="live-controls" hidden><b id="live-health">Connecting</b><p><button id="record">Start recording</button> <span id="record-status"></span></p><p id="live-metrics"></p><h3>Raw depth view</h3><img id="depth-view" alt="Depth intensity display; unknown values are black" style="max-width:100%" hidden><p id="depth-status">Depth unavailable</p><p id="pixel"></p></section>
+<section><label for="frame">Frame </label><input id="frame" type="range" min="0" value="0"><button id="prev">Previous</button> <button id="next">Next</button> <label for="system">Algorithm </label><select id="system"><option>A</option><option>B</option><option selected>C</option></select><p id="status" aria-live="polite"></p></section>
+<div class="grid"><section><canvas id="view" width="640" height="480" aria-label="Recorded camera image with estimated detection boxes"></canvas><small>Image: recorded RGB. Boxes: pretrained estimates. Distances and IDs below: estimated.</small></section>
+<section><h2>Virtual motors</h2><div class="motors" id="motors"></div><p id="guide"></p><h3>Current spatial evidence</h3><div class="cells" id="cells"></div><small>Blue: sampled ray prefix. Orange: supported surface. Gray: unknown. Not a volume or ground-safety map.</small></section></div>
+<div class="grid"><section><h2>Object distance / uncertainty / IDs</h2><pre id="objects"></pre><h3>Events</h3><pre id="events"></pre></section><section><h2>Selected and suppressed alerts</h2><pre id="alerts"></pre><h3>Measured local processing</h3><pre id="latency"></pre></section></div>
+<section><h2>Provenance and limits</h2><pre id="provenance"></pre></section></main>
+<script>const data=/*PAYLOAD*/;
+const el=id=>document.getElementById(id);el('frame').max=data.live?0:data.rows.length-1;
+let drawToken=0;function render(){const i=+el('frame').value,r=data.rows[i];if(!r)return;const key=el('system').value,s=r.systems[key],token=++drawToken;
+el('status').textContent=`Frame ${i+1}/${data.rows.length} · sequence t=${r.timestamp_s.toFixed(3)} s · ${r.detections.length} detections · frame ${r.scene.frame_id} · depth health assertion: ${r.scene.sensor_ok}`;
+const img=new Image();img.onload=()=>{if(token!==drawToken)return;const c=el('view'),ctx=c.getContext('2d');c.width=img.width;c.height=img.height;ctx.drawImage(img,0,0);ctx.font='13px system-ui';r.detections.forEach(d=>{const[x,y,x2,y2]=d.box_xyxy;ctx.strokeStyle='#71e5d0';ctx.lineWidth=2;ctx.strokeRect(x,y,x2-x,y2-y);ctx.fillStyle='#071d20';ctx.fillRect(x,y,Math.min(210,x2-x+100),18);ctx.fillStyle='#fff';ctx.fillText(`${d.category} ${(100*d.confidence).toFixed(0)}% raw`,x+3,y+13);});};img.src=r.image;
+el('motors').replaceChildren(...s.motors.map((v,j)=>{const d=document.createElement('div');d.className='motor';d.textContent=`${j}: ${v.toFixed(1)}`;d.style.background=v?'#b84d31':'#27384a';return d;}));
+el('guide').textContent=`Guidance: ${r.guidance.state} · ${r.guidance.reason}`;
+el('cells').replaceChildren(...r.scene.occupancy.map(c=>{const d=document.createElement('div');d.className=`cell ${c.evidence}`;d.textContent=`sector ${c.sector} · ${c.forward_start_m}–${c.forward_end_m} m: ${c.evidence}`;return d;}));
+el('objects').textContent=JSON.stringify({objects:r.scene.objects,box_depth:r.box_depth,regions:r.scene.regions},null,2);el('events').textContent=JSON.stringify(r.events,null,2);el('alerts').textContent=JSON.stringify({scheduler:s.scheduler,transport:s.transport},null,2);
+el('latency').textContent=JSON.stringify({detector_ms:r.detector_ns/1e6,post_detection_ms:r.post_detection_ns/1e6,pipeline_ms:r.pipeline_ns/1e6,scope:data.summary.timing_scope},null,2);
+el('provenance').textContent=JSON.stringify({dataset:data.summary.recording.dataset,license:data.summary.recording.license,calibration:data.summary.recording.calibration_limit,model:data.summary.model,source:data.summary.source_sha256,metrics:'No independent hazard labels: precision/recall unavailable.'},null,2);}
+el('frame').oninput=render;el('system').onchange=render;el('prev').onclick=()=>{el('frame').value=Math.max(0,+el('frame').value-1);render()};el('next').onclick=()=>{el('frame').value=Math.min(data.rows.length-1,+el('frame').value+1);render()};if(!data.live)render();
+else {
+ el('live-controls').hidden=false;el('frame').disabled=true;
+ el('prev').disabled=true;el('next').disabled=true;
+ document.querySelector('main>p').textContent='Streaming laboratory diagnostics · physical motors disabled';
+ document.querySelector('label[for=system]').textContent='View algorithm (transport follows CLI selection) ';
+ document.querySelector('#view+small').textContent='Current source RGB. Boxes and distances are estimates; absent calibration leaves distances unknown.';
+ document.querySelector('main>section').textContent='Experimental camera-relative estimates. No verified safe route. Physical actuation disabled.';
+ let recording=false;
+ el('record').onclick=async()=>{const response=await fetch('/api/record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({enabled:!recording})});if(!response.ok){el('record-status').textContent='Recording request rejected';return;}const result=await response.json();recording=result.recording;el('record').textContent=recording?'Stop recording':'Start recording';};
+ el('depth-view').onclick=async e=>{const image=e.target,rect=image.getBoundingClientRect();const x=Math.floor((e.clientX-rect.left)*image.naturalWidth/rect.width),y=Math.floor((e.clientY-rect.top)*image.naturalHeight/rect.height);const r=await fetch(`/api/pixel?x=${x}&y=${y}`);el('pixel').textContent=JSON.stringify(await r.json());};
+ async function poll(){try{const response=await fetch('/api/state',{cache:'no-store'});const state=await response.json();el('live-health').textContent=state.health;el('live-metrics').textContent=JSON.stringify(state.metrics);recording=state.recording;el('record').textContent=recording?'Stop recording':'Start recording';el('record-status').textContent=recording?'Writing raw private observations':'Recording stopped';el('depth-status').textContent=state.depth_status;el('depth-view').hidden=!state.has_depth;if(state.has_depth)el('depth-view').src='/depth.png?n='+state.frames;if(state.row){data.rows=[state.row];data.summary=state.summary;el('frame').value=0;render();}}catch(error){el('live-health').textContent='Dashboard/source unavailable';}setTimeout(poll,250);}poll();
+}
+</script></html>

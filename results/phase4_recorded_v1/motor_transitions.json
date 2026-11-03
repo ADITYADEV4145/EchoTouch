@@ -1,0 +1,12 @@
+[
+  {
+    "virtual_ms": 0,
+    "mask": 6,
+    "amplitude_code": 76
+  },
+  {
+    "virtual_ms": 150,
+    "mask": 0,
+    "amplitude_code": 76
+  }
+]

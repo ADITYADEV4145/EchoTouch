@@ -1,0 +1,16 @@
+{
+  "protected_files": 111,
+  "unchanged": 110,
+  "main_preserved_in": "manuscript/latex/history/phase4_main.tex",
+  "raw_media_candidates": [],
+  "large_untracked_files": [
+    [
+      "results/phase4_regression_v2/events.jsonl",
+      10175371
+    ],
+    [
+      "results/phase4_regression_v3/events.jsonl",
+      10175371
+    ]
+  ]
+}

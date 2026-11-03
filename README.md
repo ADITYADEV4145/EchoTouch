@@ -1,5 +1,24 @@
 # EchoTouch
 
+Current local extension: [Phase 3 implementation report](docs/phase3/IMPLEMENTATION_REPORT.md).
+The pipeline now runs pinned pretrained CPU detection on real registered RGB-D PNG
+recordings, builds a current-view scene, replays A/B/C and drives a virtual wristband.
+The [methods and limits](docs/phase3/METHODS.md) distinguish integration smoke from
+hazard accuracy. Moving-camera guidance is unavailable; no real navigation efficacy
+or hardware compatibility is established. No Phase 3 changes have been committed or pushed.
+
+From this repository, after optional local assets are acquired:
+
+```sh
+UV_CACHE_DIR=.uv-cache uv sync --frozen --all-extras
+UV_CACHE_DIR=.uv-cache uv run --frozen --all-extras python -m pytest -q tests deployment/tests
+UV_CACHE_DIR=.uv-cache uv run --frozen --all-extras python -m phase3.experiments --output results/local/phase3-new-study
+```
+
+Real acquisition/replay commands and versioned output paths are in
+[Phase 3 reproduction](docs/phase3/REPRODUCE.md). Recordings and RGB previews stay
+under ignored local directories. Historical results below retain their original scope.
+
 Research platform for **uncertainty-aware, context-adaptive tactile alert scheduling**
 for assistive spatial awareness. The proposed benefit is a hypothesis, not a result.
 
@@ -114,3 +133,23 @@ Source is under `src/echotouch`, tests under `tests`, versioned defaults under `
 Raw Phase 0 verification reports are in `results/phase0`. Generated personal recordings
 belong under ignored `data/` or `results/local/`; do not commit identifiable footage.
 No project license has been selected; obtain permission before external redistribution.
+
+
+### Phase 4 reliability and edge preparation (local, uncommitted)
+
+[Implementation report](docs/phase4/IMPLEMENTATION_REPORT.md),
+[acceptance checklist](docs/phase4/ACCEPTANCE.md), and
+[reproduction commands](docs/phase4/REPRODUCE.md) distinguish synthetic, recorded,
+mock/native-controller and unavailable hardware evidence. The software adds
+per-hazard regression traces, calibration candidates, RGB-D ego-motion diagnostics,
+a gated DepthAI adapter, execution profiles, portable C++ wrist logic and a v2
+mock/GATT boundary. No automatic fallback or physical deployment is enabled.
+The Phase4 manuscript supplement compiles; previous experiments are preserved.
+
+## Phase 5 software path
+
+The Astra Pro/UNO Q software entrypoint, shared live/replay dashboard, raw recording
+and virtual-only USB service are implemented. Physical output remains disabled.
+See [software handoff](docs/phase5/SOFTWARE_HANDOFF.md) and
+[run commands](docs/phase5/REPRODUCE.md). Real Astra RGB and UNO USB ACKs were
+measured; actual Astra depth, registration and motors remain bench gates.

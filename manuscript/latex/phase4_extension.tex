@@ -1,0 +1,160 @@
+\section{Phase 4: reliability and edge software preparation}
+\label{sec:phase4}
+This supplement reports subsequent software work separately from the historical
+studies. No VENTUNO Q, OAK-D S2, physical wristband, cane-mounted or participant
+evaluation was performed. Prepared deployment interfaces must not be interpreted
+as demonstrated device compatibility or effective navigation assistance.
+
+\subsection{Event-level regression methodology}
+The Phase3 seed/configuration sets are replayed without changing their annotations.
+Input hashes and missed, deadline, false, redundant and total cue counts are checked
+against the archived study for 1,170 runs: Stage2, calibrated Stage3 and raw Stage3,
+130 sequences, and three equal pattern ceilings. The A/B/C policies and their
+original 3,120-run artifacts remain available. A ceiling includes health patterns;
+actual counts need not be equal. Every hazard is joined across conditions by
+sequence, actor episode and budget. The new artifact contains 936 event/system/
+budget records, with pre-step active/history/pending state, risk terms, decisions
+and tactile delivery outcomes through the deadline. A cue matches only the
+annotated actor, active interval and direction. Early cues are not automatically
+credited; conditional latency excludes completely missed events.
+
+At held-out budget4, Stage3 has 23 missed-or-late hazards versus20 for Stage2,
+among40 hazards. Four timely Stage2 events become late or missed, while one late
+event becomes timely. Nineteen of the23 Stage3 failures have below-threshold
+decisions in their deadline interval; three include scheduler emissions and one
+includes cooldown. Two have active-pattern priority suppression. These observed
+categories overlap and are not exclusive causal labels. The oracle event replay
+cannot establish detector, depth estimator or tracker error contributions.
+Raw Stage3 contrasts isolate the calibration setting within that stage, whereas
+Stage2/3 changes also affect uncertainty treatment and downstream history.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/phase4/regression.pdf}
+\caption{Descriptive held-out synthetic template totals at a common ceiling of four
+patterns per eight-second trial. Five seeds per family are not independent real
+recordings or participants.}
+\end{figure}
+
+\subsection{Calibration candidates and adverse evidence}
+All fitting uses development observations, withholding poor-depth and camera-motion
+families as before. Four Stage3 variants---raw, global histogram, global correction
+capped at raw confidence, and context-specific histograms---produce1,560 runs.
+Context is oracle scenario metadata; unseen contexts retain raw confidence.
+Validation selection uses lexicographic totals of missed-or-late hazards, complete
+misses and false cues across the fixed budgets. This exploratory rule was not
+preregistered. Held-out outcomes are reported without parameter tuning.
+
+Validation late-or-miss/miss/false totals are50/13/155 (raw),44/16/99 (global),
+51/18/97 (capped) and44/16/108 (context). Stage2 yields40/2/79 in the separate
+matched replay. Neither new calibration candidate improves the hazard-first
+objective. No new deployment calibrator or automatic scheduler fallback is enabled.
+Synthetic position correctness within0.25m is not collision probability. Missing
+observations provide no calibration labels; surviving occluded observations are
+subject to selection bias; position correctness does not validate velocity.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=.85\linewidth]{figures/phase4/calibration.pdf}
+\caption{Calibration under withheld synthetic conditions. Context conditioning and
+capping do not establish reliable distribution-shift detection or hazard protection.}
+\end{figure}
+
+\subsection{Camera coordinates and geometric compensation}
+For a previous-frame image point $(u,v)$ with axial depth $z$ and intrinsics $K$,
+$p_{t-1}=zK^{-1}[u,v,1]^\mathsf{T}$. ORB correspondences and PnP-RANSAC estimate
+$T_{t\leftarrow t-1}=(R,t)$ from previous 3D points to current image projections.
+Engineering support gates require20 inliers,60\% inlier support, image span of at
+least25\% along each axis, median reprojection at most1.5px, elapsed time at most
+0.25s, translation rate at most3m/s and rotation rate at most5rad/s. These are
+heuristic gates, not calibrated confidence or validated cane-motion limits.
+Failure starts a new coordinate epoch. For matched observations within a supported
+epoch, diagnostic residual velocity is
+\[
+\hat v_t=\frac{p_t-(R p_{t-1}+t)}{\Delta t}.
+\]
+It is expressed in current camera axes, not body coordinates. Synthetic geometry
+tests include both stationary and moving objects under camera rotation/translation.
+Dominant foreground motion, rolling shutter, blur and approximate calibration can
+still produce plausible wrong transforms. Residuals do not enable body-relative
+TTC or route guidance. Body alignment and ground support remain unverified.
+
+The prepared DepthAI v3 adapter delegates stereo and RGB-depth alignment to the
+OAK device, validates identity, output dimensions, transformation intrinsics,
+RGB/depth timestamps, sequence ordering, host capture age and depth coverage.
+Output-specific calibration approval is required independently of EEPROM retrieval.
+Source failure closes acquisition and requires a fresh session before actuation.
+A no-device macOS DepthAI3.11.0 probe verified API signatures and timestamp/sequence
+roundtrips. The SDK rejected device-node construction in a host-only pipeline;
+actual camera execution remains unperformed.
+
+\subsection{Edge and tactile transport architecture}
+The host reuses the established detector, association, tracking, scene and risk
+interfaces. Latest-frame queues are bounded; the recorded benchmark has one frame
+in flight. A C++17 portable controller is exercised through a native C ABI with
+injected motor outputs. A negotiated v2,20-byte command specifies session, sequence,
+expiry, pattern and amplitude. Existing v1 remains separate. One pending command,
+100ms ACK deadline, source-age checks, exact duplicate handling, independent device
+expiry and a500ms host lease are specified. Firmware uses a400ms aggregate-on
+rolling1000ms duty ceiling and preserves the five nominal haptic patterns.
+Pause, low battery, disconnect, expiry and driver faults disable output; faults
+latch through reconnect. A rate-limited ACK is explicitly unactuated and cannot
+be counted as delivered. Fresh-source heartbeats may continue after rate limiting.
+
+BLE security is not established by the mock. Provisioned identity, encrypted
+bonding, fresh sessions across reboot, physical timers, battery sensing and the
+actual peripheral GATT/security implementation remain controller-dependent gates.
+No wristband MCU is approved. Register-level TCA9548A/DRV2605L logic requires
+verified motor voltage/clamp profiles and electrical approval. Shared-enable
+reassertion may expose stale register values; physical wiring is not released.
+The current synchronous supervisor checks inference deadlines after return;
+a hung inference process requires an independent watchdog before target release.
+
+\subsection{Recorded-data latency and failure retention}
+Thirty TUM fr1\_xyz frames are processed using the unchanged hashed YOLOX-Nano
+CPU model. The final replay reports29 geometrically supported transforms and one
+initialization state; this is not ground-truth motion accuracy. All30 frames
+retain unavailable guidance; three explicitly report wrist duty rate limiting.
+CPU compute median/p95/max is52.31/83.22/126.15ms in this run, excluding recording
+acquisition. Inference median is15.78ms and recording acquisition median14.56ms.
+Initialization is reported separately at1372ms. Laptop load and the added
+motion/transport stages prevent a controlled speed comparison with Phase3.
+No real hazard accuracy, physical latency or optimized-model improvement is claimed.
+
+CPU distributions are measured with a monotonic high-resolution clock; virtual
+transport time follows recording offsets and does not absorb CPU runtime. Per-stage
+median,95th/99th percentile and maximum are retained. Nested detector and risk-stage
+totals must not be added twice. Mock serialization/response timings exclude real
+BLE transmission, electrical motor onset and perceived vibration.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/phase4/latency.pdf}
+\caption{Local wall-clock stage profiling on one recording; mock stages have12
+samples. These distributions are not board benchmarks or independent scene trials.}
+\end{figure}
+
+The first replay exposed completed150ms patterns remaining active until240ms.
+The erroneous run is preserved alongside its regression test. A subsequent run
+exposed safety duty rejection being treated as connection failure; the final
+version records refusal separately and does not credit it as delivered.
+A further native interval-accounting test verifies the rolling duty cap without
+omitting pulse-boundary milliseconds. Calibration
+failures, intermediate runs and final results remain in distinct versioned folders.
+No frame-level significance test or successful-only reporting is used.
+
+\subsection{Deployment and research gates}
+The actual Arduino ABX00181 datasheet retains at least20cm separation from the
+user during operation\footnote{\url{https://docs.arduino.cc/resources/datasheets/ABX00181-datasheet.pdf},
+checked November3,2026, pp.53,57,59,61.}. Upper-cane mounting near a gripping hand
+is blocked until the applicable requirement and swept geometry are resolved.
+No CAD fit, assembly mass/balance, electrical protection, thermal, power or
+mechanical safety result is reported. Vendor dimensions and resource ratings are
+planning inputs rather than completed integration.
+
+\notperformed{Actual VENTUNO Q image/ABI and runtime execution; OAK-D S2 USB streaming,
+registration and depth accuracy; Qualcomm conversion/quantization accuracy;
+secure physical BLE and timer firmware; motor electrical/thermal tests; cane fit,
+radio separation, long-duration operation and participant evaluation.}
+Independent recording-level hazard annotations, externally validated motion,
+prospective experimental thresholds and appropriate ethics review are required
+before claims of wearable reliability or improved mobility. The present contribution
+is software preparation and reproducible failure analysis, with adverse comparisons
+retained and no automatic adaptive-fallback claim.

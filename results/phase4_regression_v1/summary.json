@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "historical_match": true,
+  "matched_runs": 1170,
+  "event_rows": 936,
+  "validation": {
+    "C_stage2": {
+      "deadline_misses": 40,
+      "missed": 2,
+      "false_cues": 79,
+      "cues": 246
+    },
+    "C": {
+      "deadline_misses": 44,
+      "missed": 16,
+      "false_cues": 99,
+      "cues": 215
+    },
+    "C_raw": {
+      "deadline_misses": 50,
+      "missed": 13,
+      "false_cues": 155,
+      "cues": 291
+    }
+  },
+  "validation_selected_research_policy": "C_stage2",
+  "selection_objective": "lexicographic total late-or-miss, miss, false; all budgets",
+  "deployment_fallback_enabled": false,
+  "fallback_reason": "fixed-template evidence insufficient for a reliable shift detector",
+  "limits": "raw/global only; missing-depth/invalid-motion labels not independently calibrated",
+  "config_sha256": "2299e4956a2fdde594c36c35cd39c2edf64220073e74d5cf44fe5f45a7a6b8d3"
+}

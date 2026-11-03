@@ -17,6 +17,8 @@ class PerceptionResult:
     snapshot: Snapshot
     observations: tuple[BoxObservation, ...]
     processing_ns: int
+    depth_ns: int = 0
+    tracking_ns: int = 0
 
 
 class PerceptionPipeline:
@@ -41,16 +43,20 @@ class PerceptionPipeline:
             raise ValueError("detection count exceeds tracker capacity")
         if frame.depth_m.shape != (self.camera.height, self.camera.width):
             raise ValueError("frame resolution does not match camera calibration")
+        depth_start = perf_counter_ns()
         observations = tuple(estimate_box(frame, d, self.camera) for d in detections)
+        depth_ns = perf_counter_ns() - depth_start
         valid = np.isfinite(frame.depth_m) & (frame.depth_m > 0) & (frame.confidence >= 0.5)
         # Coverage can refute source health; it cannot by itself prove it. Even
         # explicit true does not establish stereo accuracy, calibration or RF health.
         health = False if float(valid.mean()) < 0.5 else source_ok
+        tracking_start = perf_counter_ns()
         tracks = self.tracker.update(
             frame.timestamp_s,
             observations if health is not False else (),
             motion if health is not False else CameraMotion.UNKNOWN,
         )
+        tracking_ns = perf_counter_ns() - tracking_start
         if health is False:
             tracks = ()
         snapshot = Snapshot(
@@ -59,4 +65,6 @@ class PerceptionPipeline:
             "unknown" if motion == CameraMotion.STATIONARY_VERIFIED else "camera_motion",
             health,
         )
-        return PerceptionResult(snapshot, observations, perf_counter_ns() - start)
+        return PerceptionResult(
+            snapshot, observations, perf_counter_ns() - start, depth_ns, tracking_ns
+        )

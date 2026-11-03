@@ -1,0 +1,44 @@
+{
+  "recording": {
+    "dataset": "TUM RGB-D freiburg1_xyz",
+    "license": "CC BY 4.0 unless otherwise stated; no override found for selected sequence",
+    "calibration_limit": "TUM ROS-default approximation; no metric accuracy certification"
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1,
+    "warmup_ms": 214.813917,
+    "warmup_scope": "discarded synthetic initialization input; not a measured scene"
+  },
+  "source_sha256": "e0c21f9ba8732382e0130c6a02597913d0d9430239b9b14235d296771a526694",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "offline-virtual",
+  "physical_output": false,
+  "frames": 30,
+  "rgb_detections": 198,
+  "depth_frames": 30,
+  "states": {
+    "offline_registered_recording": 30
+  },
+  "errors": [],
+  "initialization_ms": 406.07075,
+  "duration_s": 2.498961665900424,
+  "throughput_fps": 12.00498607456246,
+  "queue_drops": 0,
+  "queue_drop_percent": 0.0,
+  "process_peak_rss_raw": 264142848,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 80.23984630742629,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}

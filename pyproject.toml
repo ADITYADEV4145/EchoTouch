@@ -12,12 +12,17 @@ dependencies = ["numpy>=2.2,<3"]
 [project.optional-dependencies]
 dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
 research = ["matplotlib>=3.9,<4"]
+perception = [
+    "onnxruntime>=1.23,<2",
+    "opencv-python-headless>=4.11,<5",
+    "pillow>=11,<13",
+]
 
 [project.scripts]
 echotouch-demo = "echotouch.cli:main"
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "deployment/tests"]
 addopts = "-ra"
 
 [tool.ruff]

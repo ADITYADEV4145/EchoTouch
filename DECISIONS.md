@@ -1,5 +1,18 @@
 # Decisions
 
+Phase 3, 2026-11-03:
+
+- Respect the new prohibition on commits and pushes; preserve measured source
+  snapshots locally in versioned runs instead of modifying Git history.
+- Resolve real detector/recording prerequisites before scene claims. Keep real smoke,
+  synthetic label experiments and hardware evidence separate.
+- Use current camera epochs and unknown space, never an unverified world/ground map.
+- Include detector-independent depth surfaces as distinct view evidence; disclose
+  potential duplication and camera-motion identity/cooldown limitations.
+- Dispatch at most one pattern per tick; account for health in the common ceiling.
+  Explicit failure interrupts obstacle output even when the health pattern is muted.
+- Keep preferences explicit and bounded. Do not train a learned priority policy or
+  silently personalize without defensible independent relevance labels.
 Phase 2B increment 1, 2026-11-03:
 
 - Add a separate post-detection `vision` package; do not replace the event experiment
@@ -83,3 +96,13 @@ Research-engine extension, 2026-11-02:
 15. Treat the current Arduino datasheet 20 cm body-separation instruction as a real
     chest-integration gate. Preserve document contradictions rather than choosing
     the most convenient Bluetooth/OS/power specification.
+
+## Phase 5 software scope (2026-11-03)
+
+Use the observed legacy Astra Pro UVC/OpenNI interfaces and exact UNO Q identity,
+not earlier OAK/VENTUNO assumptions. Preserve independent clock domains; no fusion
+from equal image sizes. Use documented duplex ADB shell -T after an exec-out
+timeout. Reuse A/B/C without training a new model. Physical mode fails explicitly
+until MCU/electrical/independent-timeout verification. New user AGENTS instructions
+authorize meaningful checked phase commits and GitHub sync, superseding prior
+phase-local commit restrictions; historical results and disclosures stay intact.

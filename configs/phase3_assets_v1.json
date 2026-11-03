@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-03",
+  "model": {
+    "id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_nano.onnx",
+    "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "bytes": 3659407,
+    "code_license": "Apache-2.0, official YOLOX repository",
+    "weight_terms": "official repository-linked release; no separate checkpoint-specific license or publisher checksum verified; weights not redistributed",
+    "input": "RGB to BGR, bilinear resize, top-left padding114, CHW float32 0..255 at416",
+    "output": "raw1x3549x85; strides8/16/32 decode, objectness*class, class-agnostic NMS0.45, threshold0.3",
+    "supported_labels": "COCO80; explicit vehicle/furniture mapping in spatial_runtime",
+    "unsupported_hazards": "no assured coverage for drop-offs, curbs, wires, glass, holes or novel objects"
+  },
+  "recording": {
+    "id": "TUM-freiburg1_xyz-development-smoke",
+    "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_xyz.tgz",
+    "sha256": "a0236d97b8c30cd93b653656d2b6c293ff7c982a4130ef2a1a8beecdb124ef98",
+    "bytes": 448204271,
+    "license": "CC BY 4.0 unless otherwise stated; official landing page checked; no selected-sequence override found",
+    "citation": "Sturm et al., A Benchmark for the Evaluation of RGB-D SLAM Systems, IROS 2012",
+    "subset": "first30 one-to-one RGB/depth pairs after stride3, max timestamp difference20ms",
+    "preprocessing": "registered uint16 PNG /5000 m; zero invalid; binary validity proxy; no second depth scaling or independent undistortion",
+    "calibration": "official recommended ROS-default approximate pinhole intrinsics; not independently validated metric accuracy",
+    "split": "development integration smoke only; no frame enters training or held-out hazard evaluation",
+    "annotations": "no independent boxes/IDs/hazard labels; all predictions remain estimates",
+    "motion": "moving handheld camera; compensation absent; TTC and guidance inhibited"
+  },
+  "hash_scope": "locally computed reproducibility pins, not independently verified publisher signatures",
+  "storage": "ignored data/phase3; no recordings, model weights or derived RGB previews staged in Git"
+}

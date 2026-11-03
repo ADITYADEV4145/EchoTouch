@@ -1,0 +1,10 @@
+{
+  "local_tests_passed": 207,
+  "synthetic_runs": 3120,
+  "non_timing_rows_reproduced": true,
+  "source_archives_verified": true,
+  "physical_tests_performed": false,
+  "remote_ci_rerun": false,
+  "commit_or_push_performed": false,
+  "manuscript_compilation": "success"
+}

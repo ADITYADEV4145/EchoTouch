@@ -1,0 +1,14 @@
+{
+  "kind": "actual UNO Q USB/ADB RPC; virtual-only haptics",
+  "board": "Arduino UnoQ",
+  "samples": 100,
+  "physical_output": false,
+  "median_ms": 1.154313,
+  "p90_ms": 2.1997542,
+  "p95_ms": 2.5116993499999984,
+  "p99_ms": 4.8280411700000005,
+  "max_ms": 5.038334,
+  "service_sha256": "da8331f574b9cf9c2fd1954b9d7dbc6b64940ef0cac4fd4a9184c3a64a8f32f5",
+  "remote_service": "/tmp/echotouch-phase5-26ca7c020f4a4345928bb6d263500769/uno_service.py",
+  "limits": "No MCU/GPIO/I2C/motor tests. Transport measurements are not motor activation latency."
+}

@@ -1,5 +1,24 @@
 # Architecture and contracts
 
+## Phase 3 current integration
+
+`vision.recording.PNGRecording` streams hash-checked registered PNG pairs;
+`vision.detector.YoloXNano` performs actual pinned CPU inference; `vision.pipeline`
+estimates box geometry/tracks; `vision.scene` builds typed current-view depth evidence
+and explicitly framed history. `vision.navigation` separates observed, predicted,
+uncertain and source-failure events and conservative unavailable guidance.
+`spatial_runtime` adapts object and depth-surface observations to identical A/B/C
+Snapshots. `tactile` adds versioned explicit preferences, shared budget, priority
+interruption and five virtual patterns. `phase3.demo` writes decision traces and a
+developer dashboard; `phase3.experiments` remains a separate synthetic event study.
+
+No offline real frame supplies ground-truth hazard labels. Unknown camera motion
+inhibits predictions and world accumulation. Camera-left/right is not stable user-
+or world-left/right while a cane sweeps. Conditional guidance needs independent
+motion/body/ground evidence unavailable in the recording. File/model errors abort
+with unavailable output and partial evidence. No live acquisition supervisor,
+physical radio, actuation or target accelerator is validated by this integration.
+
 Phase 2 starts from the audited implementation. The proposed physical mounting is
 now an upper-cane removable enclosure, not a validated chest badge. Hardware quantities
 and submitted boards remain fixed; no motion sensor or wrist controller is assumed.
@@ -107,3 +126,13 @@ from actual motor motion. These are planned interfaces, not implemented classes.
 Tests exercise input validation/replay, depth reduction, scheduler boundaries,
 synthetic reproducibility, encoding, motor expiry and end-to-end timing. Future
 stages must add independent contract tests before integration.
+
+## Phase 5 Astra Pro and UNO Q boundary
+
+Separate UVC RGB/OpenNI depth samples → explicit calibration/timing gate → existing
+spatial runtime and A/B/C → virtual wrist and optional USB/ADB UNO Linux service.
+The bounded latest queue, inference/source deadlines and session/ACK checks prevent
+stale virtual output. Missing registration yields 2D-only detections with unknown
+object distances. A shared loopback dashboard exposes state and private recording;
+no physical actuation endpoint exists. The future Linux-to-MCU RouterBridge and
+electrical watchdog remain hardware work. See docs/phase5/PROTOCOL.md.

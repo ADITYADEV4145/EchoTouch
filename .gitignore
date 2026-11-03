@@ -13,3 +13,4 @@ manuscript/latex/build/
 tmp/pdfs/
 deployment/local/
 audit/local/
+results/phase4*/wrist.so

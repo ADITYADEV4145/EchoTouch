@@ -1,0 +1,5 @@
+{
+  "error": "NameError",
+  "message": "name 'freeze_package' is not defined",
+  "physical_output": false
+}

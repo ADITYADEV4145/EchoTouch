@@ -1,5 +1,21 @@
 # Current limitations
 
+Phase 3 now includes real pretrained CPU inference, PNG RGB-D ingestion, current-view
+scene/history, event estimation and virtual haptic integration. The 30-frame real
+smoke has no independent box, depth, ID or hazard annotations and cannot establish
+accuracy. ROS-default intrinsics are approximate. Motion compensation, stable world
+geometry, ground support and body alignment remain unavailable, so the recorded
+demo suppresses guidance throughout. Depth prefixes are sampled-ray evidence, not
+verified empty space or accessible routes. Patterns refer to the camera view and
+need orientation/recognition testing before use during cane sweeps.
+
+The Phase 3 synthetic common-budget study uses known templates and new seeds, not
+independent real environments. Stage 2 still has better missed-or-late results than
+Stage 3; development calibration degrades on withheld depth/motion families. Common
+allowed budgets are not exactly equal delivered counts. Health, arbitration and
+budget suppression can create additional misses. No learned prioritizer, online
+learning, approved participant study, live watchdog or physical stop is established.
+
 Phase 2A corrects the audited motion-flag, ACK-admission, recovery-evidence and
 isolated-depth defects in software. Historical results describe the earlier source;
 see [behavioral changes](docs/phase2/PHASE2A_REPORT.md). Spatial support can miss
@@ -9,14 +25,16 @@ not physical delivery or actuation evidence. The proposed upper-cane mount needs
 radio separation, motion, optical, weight, thermal and mobility verification; it
 does not inherit validation from a chest-mounted concept.
 
-- All reported evaluation is synthetic. No real recordings, user study, measured
+- Historical hazard evaluation is synthetic; subsequent real data is integration
+  smoke only. No user study, measured
   hardware power, actual tactile recognition or assistive benefit is established.
 - The event engine receives oracle IDs/categories/context and noisy velocities
   derived from true constant-velocity trajectories. It does not detect objects,
   track video, estimate ego-motion or classify real contexts. The Phase 0 pixel
   fixtures remain a separate path. Phase 2's new post-detection adapter projects
-  provided boxes to metric tracks, but no real detector, moving-camera compensation
-  or real-recording validation is implemented in that increment.
+  provided boxes to metric tracks. Phase 3 adds actual pretrained detection and
+  real-recording integration; moving-camera compensation and accuracy validation
+  remain unimplemented/unperformed.
 - Split seeds are disjoint but the same ten hand-designed families occur in every
   split. Template bootstrap intervals describe synthetic-mixture sensitivity, not
   generalization to unseen environments or population inference.
@@ -62,3 +80,13 @@ injected clocks/battery and software enable gates do not establish physical stop
 latency, ERM onset, current/voltage, RF resilience or battery safety. SDK/wheel and
 BSP support require the exact physical VENTUNO image. Manufacturer body-separation
 instructions currently block a validated chest mounting. See docs/deployment/.
+
+## Phase 5 qualification limits
+
+Actual native Astra color capture and UNO Linux USB acknowledgments do not establish
+actual Astra depth, temporal registration, sustained live AI or physical haptics.
+OpenNI C++ syntax against real headers is weaker than target ABI linking/streaming.
+The diagnostic service cannot actuate GPIO/I²C; source/lease tests are not MCU
+watchdog evidence. RGB-only detections have no invented metric depth. Product-pair
+calibration binding is not unique-unit binding. Actual camera motion and safe
+routes remain unknown. See docs/phase5/SOFTWARE_HANDOFF.md for remaining gates.

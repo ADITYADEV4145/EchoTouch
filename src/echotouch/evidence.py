@@ -1,0 +1,34 @@
+"""Freeze exact installed package sources and external adapter sources, without Git writes."""
+
+import hashlib
+import json
+import zipfile
+from pathlib import Path
+
+
+def freeze_package(output):
+    package = Path(__file__).parent
+    root = package.parents[1]
+    paths = {
+        p for pattern in ("**/*.py", "**/*.html") for p in package.glob(pattern) if p.is_file()
+    }
+    for directory in (root / "deployment/phase5", root / "phase5"):
+        if directory.exists():
+            paths.update(
+                p
+                for p in directory.glob("*")
+                if p.is_file() and p.suffix in (".py", ".cpp", ".swift", ".txt")
+            )
+    if (root / "uv.lock").exists():
+        paths.add(root / "uv.lock")
+    manifest = {
+        str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(paths)
+    }
+    with zipfile.ZipFile(
+        Path(output) / "source_snapshot.zip", "x", zipfile.ZIP_DEFLATED
+    ) as archive:
+        for path in sorted(paths):
+            archive.write(path, str(path.relative_to(root)))
+    encoded = json.dumps(manifest, sort_keys=True, indent=2) + "\n"
+    (Path(output) / "source_manifest.json").write_text(encoded)
+    return hashlib.sha256(encoded.encode()).hexdigest()

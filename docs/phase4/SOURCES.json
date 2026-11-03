@@ -1,0 +1,51 @@
+[
+  {
+    "url": "https://docs.arduino.cc/resources/datasheets/ABX00181-datasheet.pdf",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": "localhost:8123/ABX00181/dvfrc-datasheet.html",
+    "kind": "official vendor documentation; not physical verification"
+  },
+  {
+    "url": "https://docs.luxonis.com/software-v3/depthai/examples/rgbd/rgbd",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": "RGBD Point Cloud Visualization",
+    "kind": "official vendor documentation; not physical verification"
+  },
+  {
+    "url": "https://docs.luxonis.com/software-v3/depthai/examples/image_align/depth_align",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": "Depth Align",
+    "kind": "official vendor documentation; not physical verification"
+  },
+  {
+    "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": "DRV2605L\t 2- to 5.2-V\t Haptic Driver for LRA and ERM\t with Effect Library and Smart-Loop\t Architecture datasheet (Rev. D)",
+    "kind": "official vendor documentation; not physical verification"
+  },
+  {
+    "url": "https://www.ti.com/lit/ds/symlink/tca9548a.pdf",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": "TCA9548A Low-Voltage 8-Channel I2 C Switch with Reset datasheet (Rev. H)",
+    "kind": "official vendor documentation; not physical verification"
+  },
+  {
+    "url": "https://bleak.readthedocs.io/en/latest/api/client.html",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": "BleakClient class — bleak 3.0.2 documentation",
+    "kind": "official vendor documentation; not physical verification"
+  },
+  {
+    "url": "https://github.com/luxonis/depthai-hardware/raw/refs/heads/master/DM9098_OAK-D-S2/Datasheet/OAK-D-S2_Datasheet.pdf",
+    "retrieved": "2026-11-03",
+    "success": true,
+    "title": null,
+    "kind": "official vendor documentation; not physical verification"
+  }
+]

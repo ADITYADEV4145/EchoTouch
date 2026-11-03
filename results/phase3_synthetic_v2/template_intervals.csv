@@ -1,0 +1,10 @@
+budget,contrast,mean_family_difference,template_sensitivity_p025,template_sensitivity_p975,independence_unit
+2,C_minus_A,-0.24000000000000005,-0.44000000000000006,-0.07999999999999999,ten fixed synthetic families; not frames or participants
+2,C_minus_B,-0.24000000000000005,-0.4405,-0.08,ten fixed synthetic families; not frames or participants
+2,C_minus_C_stage2,0.059999999999999984,-0.040000000000000015,0.17999999999999997,ten fixed synthetic families; not frames or participants
+4,C_minus_A,-0.24000000000000005,-0.4600000000000001,-0.07999999999999999,ten fixed synthetic families; not frames or participants
+4,C_minus_B,-0.24000000000000005,-0.44000000000000006,-0.07999999999999999,ten fixed synthetic families; not frames or participants
+4,C_minus_C_stage2,0.059999999999999984,-0.040000000000000015,0.17999999999999997,ten fixed synthetic families; not frames or participants
+8,C_minus_A,-0.24000000000000005,-0.44000000000000006,-0.07999999999999999,ten fixed synthetic families; not frames or participants
+8,C_minus_B,-0.24000000000000005,-0.45999999999999996,-0.08,ten fixed synthetic families; not frames or participants
+8,C_minus_C_stage2,0.059999999999999984,-0.040000000000000015,0.18,ten fixed synthetic families; not frames or participants

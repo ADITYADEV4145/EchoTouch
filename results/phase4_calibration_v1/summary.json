@@ -1,0 +1,92 @@
+{
+  "models": {
+    "global": {
+      "successes": [
+        0,
+        0,
+        0,
+        1395,
+        1579
+      ],
+      "counts": [
+        0,
+        16,
+        26,
+        1419,
+        1596
+      ]
+    },
+    "context": {
+      "crowded": {
+        "successes": [
+          0,
+          0,
+          0,
+          780,
+          968
+        ],
+        "counts": [
+          0,
+          2,
+          2,
+          785,
+          969
+        ]
+      },
+      "sparse": {
+        "successes": [
+          0,
+          0,
+          0,
+          615,
+          611
+        ],
+        "counts": [
+          0,
+          14,
+          24,
+          634,
+          627
+        ]
+      }
+    }
+  },
+  "validation": {
+    "raw": {
+      "deadline_misses": 50,
+      "missed": 13,
+      "false_cues": 155
+    },
+    "global": {
+      "deadline_misses": 44,
+      "missed": 16,
+      "false_cues": 99
+    },
+    "capped": {
+      "deadline_misses": 51,
+      "missed": 18,
+      "false_cues": 97
+    },
+    "context": {
+      "deadline_misses": 44,
+      "missed": 16,
+      "false_cues": 108
+    }
+  },
+  "validation_selected_candidate": "global",
+  "fit_families_excluded": [
+    "poor_depth",
+    "camera_motion"
+  ],
+  "deployment_enabled": false,
+  "runs": 1560,
+  "config_sha256": "2299e4956a2fdde594c36c35cd39c2edf64220073e74d5cf44fe5f45a7a6b8d3",
+  "failure_domains": {
+    "missing_depth": "no observation => no correctness label; not estimated",
+    "invalid_motion": "position correctness label does not validate velocity",
+    "occlusion_and_intermittency": "only surviving observations have labels; selection bias",
+    "camera_motion": "held-out family; synthetic position drift only",
+    "sparse": "oracle context; no learned context-classification accuracy",
+    "shift": "no calibrated distribution-shift detector; fallback not activated"
+  }
+}

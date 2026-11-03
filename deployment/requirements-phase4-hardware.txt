@@ -1,0 +1,6 @@
+# Candidate tools ONLY, not a validated VENTUNO Q lock or provisioning script.
+# DepthAI 3.11.0 API probe ran on macOS Arm without a camera, not target Linux.
+depthai==3.11.0
+# Resolve/pin/test against target Python + BlueZ before use. Fake client tests do not
+# validate a particular Bleak wheel or encrypted bonding implementation.
+bleak>=1,<4

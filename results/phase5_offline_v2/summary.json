@@ -1,0 +1,42 @@
+{
+  "recording": {
+    "dataset": "live Astra Pro or explicitly selected offline replay",
+    "license": "private laboratory capture; no independent labels",
+    "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence"
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1
+  },
+  "source_sha256": "see source manifest",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "offline-virtual",
+  "physical_output": false,
+  "frames": 0,
+  "rgb_detections": 0,
+  "depth_frames": 0,
+  "states": {},
+  "errors": [
+    "pipeline:TimeoutError:inference deadline exceeded; late result discarded"
+  ],
+  "initialization_ms": 221.368375,
+  "duration_s": 0.4937094170600176,
+  "throughput_fps": 0.0,
+  "queue_drops": 0,
+  "queue_drop_percent": 0.0,
+  "process_peak_rss_raw": 143998976,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 32.31009871148726,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}

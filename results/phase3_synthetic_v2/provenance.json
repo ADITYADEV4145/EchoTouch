@@ -1,0 +1,83 @@
+{
+  "study": {
+    "schema_version": 1,
+    "study": "phase3-common-budget-v1",
+    "development_seeds": [
+      3000,
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "validation_seeds": [
+      3100,
+      3101,
+      3102
+    ],
+    "heldout_seeds": [
+      3200,
+      3201,
+      3202,
+      3203,
+      3204
+    ],
+    "withheld_calibration_families": [
+      "poor_depth",
+      "camera_motion"
+    ],
+    "patterns_per_eight_second_sequence": [
+      2,
+      4,
+      8
+    ],
+    "bootstrap_seed": 1917,
+    "bootstrap_replicates": 2000,
+    "interpretation": "Exploratory synthetic reanalysis with common allowed budgets; actual delivered counts may differ. Not a blinded real-world efficacy study."
+  },
+  "sequences": 130,
+  "runs": 3120,
+  "kind": "synthetic oracle event replay; not end-to-end detector evaluation",
+  "source_sha256": "43405fe6aca642ea4018401a6cdb805accbf712c883c00b57f83682ef6f6127f",
+  "source_snapshot_digest": "40effac1c57c11b546ccfcf69afd7a88fc5393f4373c025aa95a3c8e520bd7ba",
+  "config_sha256": "2299e4956a2fdde594c36c35cd39c2edf64220073e74d5cf44fe5f45a7a6b8d3",
+  "lock_sha256": "8b89af1471684fd89c24fcbc0ace6a7b6d17f88c470cb5293e0fd750d177a516",
+  "budgets": "same pattern ceiling per 8s; includes health; actual counts differ",
+  "calibrator": {
+    "successes": [
+      0,
+      0,
+      0,
+      1395,
+      1579
+    ],
+    "counts": [
+      0,
+      16,
+      26,
+      1419,
+      1596
+    ]
+  },
+  "claims": "observation correctness is not collision probability; no learned policy D",
+  "limitations": "Known templates, new seeds; active-window labels; cue duty is a logical approximation; no user recognizability inference",
+  "artifacts": {
+    "calibration_by_family.csv": "204991c8ee2387bcb68130762dc63a977e01a4c523a1f36d34e591fffbf077bf",
+    "calibration.csv": "f693c50b465ca40a53481487a0e0113bbcac11df9ce52a5d3e914736a486e5f2",
+    "inputs.jsonl.gz": "ac43b558e4fc0808de39e415caec41eb3c33ade128ee576f008aacd21de0f808",
+    "budget_2.pdf": "c42d5fa4dad86384fd3d1fbae901c468c526d28a2d9515d592c00f566c78ab24",
+    "source_snapshot.zip": "18bdf9f258b0d037451aa5cd78a097ec1e3a57e6b98e8c5acdc7d723428be39f",
+    "budget_2.png": "c581a5b18ede065f48f8e61284d9ae226d8d83030b0a72edc9d5905c20303eb4",
+    "metrics.csv": "b4baea4f6ae4d1185643c8693b1311db8ab9e70cc2b94a964ccbdf670a8e38f1",
+    "budget_4.pdf": "255d4defc4413602af66806df47b24f8853141a378f98d09d05cc4539d0b6783",
+    "annotations.jsonl.gz": "1940562901da31f3c0b46ec502c5365b18bebbb10f89c22d786857ff5f99f8fe",
+    "budget_4.png": "3b3766e9540d94d15f7cd2c206d78d9b37b948c9bc08c7861efaacc638d00b8a",
+    "calibration_shift.pdf": "bbd53ed4e4aef171bea408c5422ba9dd2b752ec10dceb03c856f58971a728e94",
+    "budget_8.png": "13a597aacf4da3dd0bf2dc371f685e3dcce8267d77c2a3aec17c1ccc3263cd6a",
+    "failure_families.png": "3a167ac534687d57b86db15517912a2a64ac0de639e6226655ae8fca42fc40b2",
+    "budget_8.pdf": "29009db653fc24b23bde318b06a9483dee9198b62c9df51241ab237f526c96e6",
+    "failure_families.pdf": "c531ac41c3004af47dd9cd56c04bad0fa4808cfaad9eea5fe30bcc219dcce97b",
+    "calibration_shift.png": "0aa51893490cbe402eaf2f3d65bf27cb404cec6e2558e6496cfb6ffd063ac4b3",
+    "template_intervals.csv": "824145767303ca88da62a6c39d293f82902d0c8efcf5d03512ef339663d77c4d",
+    "heldout_summary.csv": "f7ffe0b859f9ffd4fe12a88a854109976bd9cd2572db367638e1e8968b888e6c"
+  }
+}

@@ -2,6 +2,10 @@
 
 ## Phase 2 configuration notice (2026-11-03)
 
+Phase 3 retains this configuration, including exactly two push buttons. The CPU
+ONNX adapter/profile is development-host evidence only; target ONNX/DepthAI OS/ABI,
+Qualcomm acceleration, BLE, physical output and cane mechanics remain unverified.
+
 The current user directive proposes a removable enclosure on the upper shaft of a
 conventional white cane. It supersedes earlier chest-mount proposals below without
 validating cane mounting. Retain the original VENTUNO Q, OAK-D S2, UNO Q in its
@@ -91,3 +95,12 @@ transients with all four active. Do not attach motors directly to GPIO.
 
 UNO Q is reserved for bench prototyping; no requirement currently justifies including
 it in the wearable enclosure. Physical ownership/availability is user-reported only.
+
+## Observed Phase 5 inventory
+
+Current bench target is actual UNO Q and legacy Astra Pro, replacing earlier
+planned VENTUNO/OAK deployment for this integration increment. Photos show four
+PID1201 motors, at least two PID2305 driver packages, PID2717 mux and two buttons.
+Four drivers/protected battery and assembled circuits are unconfirmed. Actual USB
+ACK tests use virtual output only. Exact evidence and radio/mechanical gates:
+docs/phase5/COMPATIBILITY.md.

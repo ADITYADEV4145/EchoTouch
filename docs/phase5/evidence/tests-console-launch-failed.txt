@@ -1,0 +1,60 @@
+
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/test_phase3_evidence.py ________________
+ImportError while importing test module '/Users/adityapunjani/Echotouch/tests/test_phase3_evidence.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_phase3_evidence.py:5: in <module>
+    from phase3.evidence import freeze_sources
+E   ModuleNotFoundError: No module named 'phase3'
+______________ ERROR collecting tests/test_phase3_experiments.py _______________
+ImportError while importing test module '/Users/adityapunjani/Echotouch/tests/test_phase3_experiments.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_phase3_experiments.py:7: in <module>
+    from phase3.experiments import run
+E   ModuleNotFoundError: No module named 'phase3'
+________________ ERROR collecting tests/test_phase4_research.py ________________
+ImportError while importing test module '/Users/adityapunjani/Echotouch/tests/test_phase4_research.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_phase4_research.py:5: in <module>
+    from phase4.calibration import NoAmplification
+E   ModuleNotFoundError: No module named 'phase4'
+__________________ ERROR collecting tests/test_phase4_wire.py __________________
+ImportError while importing test module '/Users/adityapunjani/Echotouch/tests/test_phase4_wire.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_phase4_wire.py:3: in <module>
+    from deployment.protocol import Command
+E   ModuleNotFoundError: No module named 'deployment'
+__________________ ERROR collecting tests/test_phase5_uno.py ___________________
+ImportError while importing test module '/Users/adityapunjani/Echotouch/tests/test_phase5_uno.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_phase5_uno.py:5: in <module>
+    from deployment.phase5.uno_service import PATTERNS, PROTOCOL, Node
+E   ModuleNotFoundError: No module named 'deployment'
+=========================== short test summary info ============================
+ERROR tests/test_phase3_evidence.py
+ERROR tests/test_phase3_experiments.py
+ERROR tests/test_phase4_research.py
+ERROR tests/test_phase4_wire.py
+ERROR tests/test_phase5_uno.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 5 errors during collection !!!!!!!!!!!!!!!!!!!!
+5 errors in 0.44s

@@ -1,0 +1,575 @@
+sequence,split,budget,system,hazard,outcome,first_match_s,absent_deadline_ticks,scheduler_reasons,delivery_reasons,early_actor_cues,wrong_sector_cues
+development-approaching-3000,development,2,C_stage2,main@2.2,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+development-approaching-3000,development,2,C,main@2.2,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+development-approaching-3000,development,2,C_raw,main@2.2,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,2
+development-approaching-3000,development,4,C_stage2,main@2.2,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-approaching-3000,development,4,C,main@2.2,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-approaching-3000,development,4,C_raw,main@2.2,late,5.2,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+development-approaching-3000,development,8,C_stage2,main@2.2,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-approaching-3000,development,8,C,main@2.2,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-approaching-3000,development,8,C_raw,main@2.2,late,5.2,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+development-crossing-3000,development,2,C_stage2,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,2,C,main@0.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,2,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,4,C_stage2,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,4,C,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,4,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,8,C_stage2,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,8,C,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3000,development,8,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3000,development,2,C_stage2,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3000,development,2,C,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3000,development,2,C_raw,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3000,development,4,C_stage2,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-crowded-3000,development,4,C,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-crowded-3000,development,4,C_raw,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-crowded-3000,development,8,C_stage2,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-crowded-3000,development,8,C,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-crowded-3000,development,8,C_raw,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-poor_depth-3000,development,2,C_stage2,main@2.2,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",1,1
+development-poor_depth-3000,development,2,C,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+development-poor_depth-3000,development,2,C_raw,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+development-poor_depth-3000,development,4,C_stage2,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",1,2
+development-poor_depth-3000,development,4,C,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-poor_depth-3000,development,4,C_raw,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-poor_depth-3000,development,8,C_stage2,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",1,2
+development-poor_depth-3000,development,8,C,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-poor_depth-3000,development,8,C_raw,main@2.2,late,3.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+development-partial_occlusion-3000,development,2,C_stage2,main@2.2,missed,,5,{},{},0,2
+development-partial_occlusion-3000,development,2,C,main@2.2,missed,,5,{},{},0,2
+development-partial_occlusion-3000,development,2,C_raw,main@2.2,missed,,5,{},{},0,2
+development-partial_occlusion-3000,development,4,C_stage2,main@2.2,late,5.2,5,{},{},0,2
+development-partial_occlusion-3000,development,4,C,main@2.2,late,5.2,5,{},{},0,2
+development-partial_occlusion-3000,development,4,C_raw,main@2.2,late,5.2,5,{},{},0,2
+development-partial_occlusion-3000,development,8,C_stage2,main@2.2,late,5.2,5,{},{},0,2
+development-partial_occlusion-3000,development,8,C,main@2.2,late,5.2,5,{},{},0,2
+development-partial_occlusion-3000,development,8,C_raw,main@2.2,late,5.2,5,{},{},0,2
+development-intermittent-3000,development,2,C_stage2,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,2
+development-intermittent-3000,development,2,C,main@2.2,missed,,4,"{""emitted"": 1}","{""notification_budget"": 1}",0,0
+development-intermittent-3000,development,2,C_raw,main@2.2,missed,,4,"{""emitted"": 1}","{""notification_budget"": 1}",0,0
+development-intermittent-3000,development,4,C_stage2,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,3
+development-intermittent-3000,development,4,C,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,1
+development-intermittent-3000,development,4,C_raw,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,2
+development-intermittent-3000,development,8,C_stage2,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,3
+development-intermittent-3000,development,8,C,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,3
+development-intermittent-3000,development,8,C_raw,main@2.2,missed,,4,"{""emitted"": 1}","{""emitted"": 1}",0,3
+development-sensor_failure-3000,development,2,C_stage2,main@2.2,missed,,5,{},{},0,1
+development-sensor_failure-3000,development,2,C,main@2.2,missed,,5,{},{},0,1
+development-sensor_failure-3000,development,2,C_raw,main@2.2,missed,,5,{},{},0,1
+development-sensor_failure-3000,development,4,C_stage2,main@2.2,missed,,5,{},{},0,2
+development-sensor_failure-3000,development,4,C,main@2.2,missed,,5,{},{},0,2
+development-sensor_failure-3000,development,4,C_raw,main@2.2,missed,,5,{},{},0,2
+development-sensor_failure-3000,development,8,C_stage2,main@2.2,missed,,5,{},{},0,2
+development-sensor_failure-3000,development,8,C,main@2.2,missed,,5,{},{},0,2
+development-sensor_failure-3000,development,8,C_raw,main@2.2,missed,,5,{},{},0,2
+development-crowded-3001,development,2,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,2,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,2,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,4,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,4,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,4,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,8,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,8,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3001,development,8,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+development-poor_depth-3001,development,2,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,1
+development-poor_depth-3001,development,2,C,main@1.8,late,2.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+development-poor_depth-3001,development,2,C_raw,main@1.8,late,2.8,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+development-poor_depth-3001,development,4,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,2
+development-poor_depth-3001,development,4,C,main@1.8,late,2.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+development-poor_depth-3001,development,4,C_raw,main@1.8,late,2.8,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,2
+development-poor_depth-3001,development,8,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,2
+development-poor_depth-3001,development,8,C,main@1.8,late,2.8,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+development-poor_depth-3001,development,8,C_raw,main@1.8,late,2.8,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,2
+development-partial_occlusion-3001,development,2,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,2,C,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,2,C_raw,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,4,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,4,C,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,4,C_raw,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,8,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,8,C,main@1.8,late,3.4,5,{},{},0,0
+development-partial_occlusion-3001,development,8,C_raw,main@1.8,late,3.4,5,{},{},0,0
+development-intermittent-3001,development,2,C_stage2,main@1.8,missed,,3,"{""emitted"": 1, ""risk_below_threshold"": 1}","{""emitted"": 1}",0,1
+development-intermittent-3001,development,2,C,main@1.8,missed,,3,"{""emitted"": 1, ""risk_below_threshold"": 1}","{""emitted"": 1}",0,1
+development-intermittent-3001,development,2,C_raw,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,0
+development-intermittent-3001,development,4,C_stage2,main@1.8,late,2.8,3,"{""emitted"": 1, ""risk_below_threshold"": 1}","{""emitted"": 1}",0,2
+development-intermittent-3001,development,4,C,main@1.8,late,2.8,3,"{""emitted"": 1, ""risk_below_threshold"": 1}","{""emitted"": 1}",0,1
+development-intermittent-3001,development,4,C_raw,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,1
+development-intermittent-3001,development,8,C_stage2,main@1.8,late,2.8,3,"{""emitted"": 1, ""risk_below_threshold"": 1}","{""emitted"": 1}",0,2
+development-intermittent-3001,development,8,C,main@1.8,late,2.8,3,"{""emitted"": 1, ""risk_below_threshold"": 1}","{""emitted"": 1}",0,2
+development-intermittent-3001,development,8,C_raw,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,1
+development-sensor_failure-3001,development,2,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,2,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,2,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,4,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,4,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,4,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,8,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,8,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3001,development,8,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+development-crossing-3002,development,2,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,2,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,2,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,4,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,4,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,4,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,8,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,8,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3002,development,8,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,2,C_stage2,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,2,C,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,2,C_raw,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,4,C_stage2,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,4,C,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,4,C_raw,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,8,C_stage2,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,8,C,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3002,development,8,C_raw,main@2.0,late,3.0,0,"{""risk_below_threshold"": 5}",{},0,0
+development-poor_depth-3002,development,2,C_stage2,main@2.0,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,2
+development-poor_depth-3002,development,2,C,main@2.0,late,3.2,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""same_tick_arbitration"": 1}",0,0
+development-poor_depth-3002,development,2,C_raw,main@2.0,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-poor_depth-3002,development,4,C_stage2,main@2.0,late,4.4,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+development-poor_depth-3002,development,4,C,main@2.0,late,3.2,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""same_tick_arbitration"": 1}",0,0
+development-poor_depth-3002,development,4,C_raw,main@2.0,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-poor_depth-3002,development,8,C_stage2,main@2.0,late,4.4,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,4
+development-poor_depth-3002,development,8,C,main@2.0,late,3.2,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""same_tick_arbitration"": 1}",0,1
+development-poor_depth-3002,development,8,C_raw,main@2.0,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,1
+development-partial_occlusion-3002,development,2,C_stage2,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,2,C,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,2,C_raw,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,4,C_stage2,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,4,C,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,4,C_raw,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,8,C_stage2,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,8,C,main@2.0,late,3.4,5,{},{},0,0
+development-partial_occlusion-3002,development,8,C_raw,main@2.0,late,3.4,5,{},{},0,0
+development-sensor_failure-3002,development,2,C_stage2,main@2.0,late,4.2,5,{},{},0,0
+development-sensor_failure-3002,development,2,C,main@2.0,late,4.2,5,{},{},0,0
+development-sensor_failure-3002,development,2,C_raw,main@2.0,late,4.2,5,{},{},0,0
+development-sensor_failure-3002,development,4,C_stage2,main@2.0,late,4.2,5,{},{},0,1
+development-sensor_failure-3002,development,4,C,main@2.0,late,4.2,5,{},{},0,1
+development-sensor_failure-3002,development,4,C_raw,main@2.0,late,4.2,5,{},{},0,1
+development-sensor_failure-3002,development,8,C_stage2,main@2.0,late,4.2,5,{},{},0,1
+development-sensor_failure-3002,development,8,C,main@2.0,late,4.2,5,{},{},0,1
+development-sensor_failure-3002,development,8,C_raw,main@2.0,late,4.2,5,{},{},0,1
+development-approaching-3003,development,2,C,main@2.2,missed,,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""notification_budget"": 1}",0,0
+development-approaching-3003,development,2,C_raw,main@2.2,missed,,0,"{""risk_below_threshold"": 5}",{},0,0
+development-approaching-3003,development,4,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-approaching-3003,development,8,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,2,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,2,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,2,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,4,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,4,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,4,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,8,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,8,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3003,development,8,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,2,C_stage2,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,2,C,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,2,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,4,C_stage2,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,4,C,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,4,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,8,C_stage2,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,8,C,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crowded-3003,development,8,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-poor_depth-3003,development,2,C,main@2.2,missed,,0,"{""cooldown"": 2, ""emitted"": 2, ""risk_below_threshold"": 1}","{""notification_budget"": 2}",0,0
+development-poor_depth-3003,development,2,C_raw,main@2.2,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""notification_budget"": 1}",0,0
+development-poor_depth-3003,development,4,C_raw,main@2.2,late,3.8,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,1
+development-poor_depth-3003,development,8,C_raw,main@2.2,late,3.8,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,2
+development-partial_occlusion-3003,development,2,C_stage2,main@2.2,late,3.4,5,{},{},0,0
+development-partial_occlusion-3003,development,2,C,main@2.2,missed,,5,{},{},0,0
+development-partial_occlusion-3003,development,2,C_raw,main@2.2,missed,,5,{},{},0,0
+development-partial_occlusion-3003,development,4,C_stage2,main@2.2,late,3.4,5,{},{},0,0
+development-partial_occlusion-3003,development,4,C,main@2.2,late,3.4,5,{},{},0,0
+development-partial_occlusion-3003,development,4,C_raw,main@2.2,late,3.4,5,{},{},0,0
+development-partial_occlusion-3003,development,8,C_stage2,main@2.2,late,3.4,5,{},{},0,0
+development-partial_occlusion-3003,development,8,C,main@2.2,late,3.4,5,{},{},0,0
+development-partial_occlusion-3003,development,8,C_raw,main@2.2,late,3.4,5,{},{},0,0
+development-intermittent-3003,development,2,C_stage2,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,2,C,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,2,C_raw,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,4,C_stage2,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,4,C,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,4,C_raw,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,8,C_stage2,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,8,C,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-intermittent-3003,development,8,C_raw,main@2.2,late,3.4,2,"{""risk_below_threshold"": 3}",{},0,0
+development-sensor_failure-3003,development,2,C_stage2,main@2.2,missed,,5,{},{},0,0
+development-sensor_failure-3003,development,2,C,main@2.2,missed,,5,{},{},0,0
+development-sensor_failure-3003,development,2,C_raw,main@2.2,missed,,5,{},{},0,0
+development-sensor_failure-3003,development,4,C_stage2,main@2.2,late,4.2,5,{},{},0,0
+development-sensor_failure-3003,development,4,C,main@2.2,late,4.2,5,{},{},0,0
+development-sensor_failure-3003,development,4,C_raw,main@2.2,late,4.2,5,{},{},0,0
+development-sensor_failure-3003,development,8,C_stage2,main@2.2,late,4.2,5,{},{},0,0
+development-sensor_failure-3003,development,8,C,main@2.2,late,4.2,5,{},{},0,0
+development-sensor_failure-3003,development,8,C_raw,main@2.2,late,4.2,5,{},{},0,0
+development-crossing-3004,development,2,C_stage2,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,2,C,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,2,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,4,C_stage2,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,4,C,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,4,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,8,C_stage2,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,8,C,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-crossing-3004,development,8,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+development-intermittent-3004,development,2,C_raw,main@2.6,late,3.6,4,"{""risk_below_threshold"": 1}",{},0,0
+development-intermittent-3004,development,4,C_raw,main@2.6,late,3.6,4,"{""risk_below_threshold"": 1}",{},0,0
+development-intermittent-3004,development,8,C_raw,main@2.6,late,3.6,4,"{""risk_below_threshold"": 1}",{},0,0
+development-sensor_failure-3004,development,2,C_stage2,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,2,C,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,2,C_raw,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,4,C_stage2,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,4,C,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,4,C_raw,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,8,C_stage2,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,8,C,main@2.6,late,4.2,5,{},{},0,0
+development-sensor_failure-3004,development,8,C_raw,main@2.6,late,4.2,5,{},{},0,0
+validation-approaching-3100,validation,2,C,main@1.8,missed,,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""notification_budget"": 1}",0,0
+validation-approaching-3100,validation,2,C_raw,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""notification_budget"": 1}",0,0
+validation-crossing-3100,validation,2,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,2,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,2,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,4,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,4,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,4,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,8,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,8,C,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3100,validation,8,C_raw,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,2,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,2,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,2,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,4,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,4,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,4,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,8,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,8,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3100,validation,8,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-poor_depth-3100,validation,2,C_stage2,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+validation-poor_depth-3100,validation,2,C,main@1.8,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""notification_budget"": 1}",0,0
+validation-poor_depth-3100,validation,2,C_raw,main@1.8,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""notification_budget"": 1}",0,0
+validation-poor_depth-3100,validation,4,C_stage2,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+validation-poor_depth-3100,validation,4,C,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+validation-poor_depth-3100,validation,4,C_raw,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+validation-poor_depth-3100,validation,8,C_stage2,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+validation-poor_depth-3100,validation,8,C,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+validation-poor_depth-3100,validation,8,C_raw,main@1.8,late,3.4,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+validation-partial_occlusion-3100,validation,2,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3100,validation,2,C,main@1.8,missed,,5,{},{},0,0
+validation-partial_occlusion-3100,validation,2,C_raw,main@1.8,missed,,5,{},{},0,0
+validation-partial_occlusion-3100,validation,4,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3100,validation,4,C,main@1.8,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3100,validation,4,C_raw,main@1.8,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3100,validation,8,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3100,validation,8,C,main@1.8,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3100,validation,8,C_raw,main@1.8,late,3.4,5,{},{},0,0
+validation-intermittent-3100,validation,2,C_stage2,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,0
+validation-intermittent-3100,validation,2,C,main@1.8,missed,,3,"{""risk_below_threshold"": 2}",{},0,0
+validation-intermittent-3100,validation,2,C_raw,main@1.8,missed,,3,"{""risk_below_threshold"": 2}",{},0,0
+validation-intermittent-3100,validation,4,C_stage2,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,1
+validation-intermittent-3100,validation,4,C,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,0
+validation-intermittent-3100,validation,4,C_raw,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,0
+validation-intermittent-3100,validation,8,C_stage2,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,1
+validation-intermittent-3100,validation,8,C,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,1
+validation-intermittent-3100,validation,8,C_raw,main@1.8,late,2.8,3,"{""risk_below_threshold"": 2}",{},0,1
+validation-sensor_failure-3100,validation,2,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+validation-sensor_failure-3100,validation,2,C,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+validation-sensor_failure-3100,validation,2,C_raw,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+validation-sensor_failure-3100,validation,4,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,1
+validation-sensor_failure-3100,validation,4,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+validation-sensor_failure-3100,validation,4,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+validation-sensor_failure-3100,validation,8,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,1
+validation-sensor_failure-3100,validation,8,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,1
+validation-sensor_failure-3100,validation,8,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,1
+validation-approaching-3101,validation,2,C,main@2.4,missed,,0,"{""cooldown"": 1, ""emitted"": 2, ""risk_below_threshold"": 2}","{""notification_budget"": 2}",0,0
+validation-crowded-3101,validation,2,C_stage2,main@2.4,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""notification_budget"": 1}",0,0
+validation-crowded-3101,validation,2,C,main@2.4,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""notification_budget"": 1}",0,0
+validation-crowded-3101,validation,2,C_raw,main@2.4,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""notification_budget"": 1}",0,0
+validation-poor_depth-3101,validation,2,C_stage2,main@2.4,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+validation-poor_depth-3101,validation,2,C,main@2.4,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""notification_budget"": 1}",0,0
+validation-poor_depth-3101,validation,2,C_raw,main@2.4,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+validation-poor_depth-3101,validation,4,C_stage2,main@2.4,late,4.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,3
+validation-poor_depth-3101,validation,4,C,main@2.4,missed,,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,1
+validation-poor_depth-3101,validation,4,C_raw,main@2.4,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+validation-poor_depth-3101,validation,8,C_stage2,main@2.4,late,4.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,4
+validation-poor_depth-3101,validation,8,C,main@2.4,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+validation-poor_depth-3101,validation,8,C_raw,main@2.4,late,5.2,0,"{""cooldown"": 2, ""emitted"": 1, ""risk_below_threshold"": 2}","{""emitted"": 1}",0,2
+validation-partial_occlusion-3101,validation,2,C_stage2,main@2.4,late,4.4,5,{},{},0,1
+validation-partial_occlusion-3101,validation,2,C,main@2.4,missed,,5,{},{},0,0
+validation-partial_occlusion-3101,validation,2,C_raw,main@2.4,missed,,5,{},{},0,1
+validation-partial_occlusion-3101,validation,4,C_stage2,main@2.4,late,4.4,5,{},{},0,1
+validation-partial_occlusion-3101,validation,4,C,main@2.4,late,4.4,5,{},{},0,1
+validation-partial_occlusion-3101,validation,4,C_raw,main@2.4,late,4.4,5,{},{},0,1
+validation-partial_occlusion-3101,validation,8,C_stage2,main@2.4,late,4.4,5,{},{},0,1
+validation-partial_occlusion-3101,validation,8,C,main@2.4,late,4.4,5,{},{},0,1
+validation-partial_occlusion-3101,validation,8,C_raw,main@2.4,late,4.4,5,{},{},0,1
+validation-sensor_failure-3101,validation,2,C_stage2,main@2.4,late,4.2,5,{},{},0,0
+validation-sensor_failure-3101,validation,2,C,main@2.4,missed,,5,{},{},0,0
+validation-sensor_failure-3101,validation,2,C_raw,main@2.4,missed,,5,{},{},0,0
+validation-sensor_failure-3101,validation,4,C_stage2,main@2.4,late,4.2,5,{},{},0,0
+validation-sensor_failure-3101,validation,4,C,main@2.4,late,4.2,5,{},{},0,0
+validation-sensor_failure-3101,validation,4,C_raw,main@2.4,late,4.2,5,{},{},0,0
+validation-sensor_failure-3101,validation,8,C_stage2,main@2.4,late,4.2,5,{},{},0,0
+validation-sensor_failure-3101,validation,8,C,main@2.4,late,4.2,5,{},{},0,0
+validation-sensor_failure-3101,validation,8,C_raw,main@2.4,late,4.2,5,{},{},0,0
+validation-approaching-3102,validation,2,C_stage2,main@2.2,late,3.4,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+validation-approaching-3102,validation,2,C,main@2.2,missed,,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+validation-approaching-3102,validation,2,C_raw,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-approaching-3102,validation,4,C_stage2,main@2.2,late,3.4,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+validation-approaching-3102,validation,4,C,main@2.2,late,3.4,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+validation-approaching-3102,validation,4,C_raw,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-approaching-3102,validation,8,C_stage2,main@2.2,late,3.4,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+validation-approaching-3102,validation,8,C,main@2.2,late,3.4,0,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 3}","{""emitted"": 1}",0,1
+validation-approaching-3102,validation,8,C_raw,main@2.2,late,3.2,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3102,validation,2,C,main@0.4,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""notification_budget"": 1}",0,0
+validation-crossing-3102,validation,2,C_raw,main@0.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3102,validation,4,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crossing-3102,validation,8,C_raw,main@0.4,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3102,validation,2,C_stage2,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+validation-crowded-3102,validation,2,C,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3102,validation,2,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3102,validation,4,C_stage2,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+validation-crowded-3102,validation,4,C,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3102,validation,4,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+validation-crowded-3102,validation,8,C_stage2,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+validation-crowded-3102,validation,8,C,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+validation-crowded-3102,validation,8,C_raw,main@2.2,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+validation-poor_depth-3102,validation,2,C_raw,main@2.2,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+validation-poor_depth-3102,validation,4,C_raw,main@2.2,missed,,0,"{""risk_below_threshold"": 5}",{},0,3
+validation-poor_depth-3102,validation,8,C_raw,main@2.2,missed,,0,"{""risk_below_threshold"": 5}",{},0,3
+validation-partial_occlusion-3102,validation,2,C_stage2,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,2,C,main@2.2,missed,,5,{},{},0,0
+validation-partial_occlusion-3102,validation,2,C_raw,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,4,C_stage2,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,4,C,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,4,C_raw,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,8,C_stage2,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,8,C,main@2.2,late,3.4,5,{},{},0,0
+validation-partial_occlusion-3102,validation,8,C_raw,main@2.2,late,3.4,5,{},{},0,0
+validation-intermittent-3102,validation,2,C,main@2.2,missed,,1,"{""emitted"": 1, ""risk_below_threshold"": 3}","{""notification_budget"": 1}",0,0
+validation-intermittent-3102,validation,2,C_raw,main@2.2,late,3.2,1,"{""risk_below_threshold"": 4}",{},0,0
+validation-intermittent-3102,validation,4,C_raw,main@2.2,late,3.2,1,"{""risk_below_threshold"": 4}",{},0,0
+validation-intermittent-3102,validation,8,C_raw,main@2.2,late,3.2,1,"{""risk_below_threshold"": 4}",{},0,0
+validation-sensor_failure-3102,validation,2,C_stage2,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,2,C,main@2.2,missed,,5,{},{},0,0
+validation-sensor_failure-3102,validation,2,C_raw,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,4,C_stage2,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,4,C,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,4,C_raw,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,8,C_stage2,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,8,C,main@2.2,late,4.2,5,{},{},0,0
+validation-sensor_failure-3102,validation,8,C_raw,main@2.2,late,4.2,5,{},{},0,0
+heldout-crossing-3200,heldout,2,C_stage2,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,2,C,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,2,C_raw,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,4,C_stage2,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,4,C,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,4,C_raw,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,8,C_stage2,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,8,C,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3200,heldout,8,C_raw,main@0.2,late,1.6,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,2,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,2,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,2,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,4,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,4,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,4,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,8,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,8,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3200,heldout,8,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3200,heldout,2,C,main@1.8,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3200,heldout,2,C_raw,main@1.8,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3200,heldout,4,C,main@1.8,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-poor_depth-3200,heldout,4,C_raw,main@1.8,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-poor_depth-3200,heldout,8,C,main@1.8,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-poor_depth-3200,heldout,8,C_raw,main@1.8,late,3.4,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-partial_occlusion-3200,heldout,2,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,2,C,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,2,C_raw,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,4,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,4,C,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,4,C_raw,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,8,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,8,C,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3200,heldout,8,C_raw,main@1.8,late,3.4,5,{},{},0,1
+heldout-intermittent-3200,heldout,2,C_raw,main@1.8,late,2.8,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-intermittent-3200,heldout,4,C_raw,main@1.8,late,2.8,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-intermittent-3200,heldout,8,C_raw,main@1.8,late,2.8,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3200,heldout,2,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,2,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,2,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,4,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,4,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,4,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,8,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,8,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3200,heldout,8,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-crowded-3201,heldout,2,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,2,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,2,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,4,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,4,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,4,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,8,C_stage2,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,8,C,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3201,heldout,8,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3201,heldout,2,C_raw,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,1
+heldout-poor_depth-3201,heldout,4,C_raw,main@1.8,late,3.0,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,1
+heldout-poor_depth-3201,heldout,8,C_raw,main@1.8,late,3.0,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,2
+heldout-partial_occlusion-3201,heldout,2,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,2,C,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,2,C_raw,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,4,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,4,C,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,4,C_raw,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,8,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,8,C,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3201,heldout,8,C_raw,main@1.8,late,3.4,5,{},{},0,0
+heldout-intermittent-3201,heldout,2,C_raw,main@1.8,missed,,3,"{""risk_below_threshold"": 2}",{},0,0
+heldout-intermittent-3201,heldout,4,C_raw,main@1.8,late,4.0,3,"{""risk_below_threshold"": 2}",{},0,0
+heldout-intermittent-3201,heldout,8,C_raw,main@1.8,late,4.0,3,"{""risk_below_threshold"": 2}",{},0,0
+heldout-sensor_failure-3201,heldout,2,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,2,C,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,2,C_raw,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,4,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,4,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,4,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,8,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,8,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3201,heldout,8,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-crossing-3202,heldout,2,C_stage2,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,2,C,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,2,C_raw,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,4,C_stage2,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,4,C,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,4,C_raw,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,8,C_stage2,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,8,C,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3202,heldout,8,C_raw,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3202,heldout,2,C_stage2,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,1
+heldout-poor_depth-3202,heldout,2,C,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,1
+heldout-poor_depth-3202,heldout,2,C_raw,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,1
+heldout-poor_depth-3202,heldout,4,C_stage2,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+heldout-poor_depth-3202,heldout,4,C,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,2
+heldout-poor_depth-3202,heldout,4,C_raw,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,2
+heldout-poor_depth-3202,heldout,8,C_stage2,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+heldout-poor_depth-3202,heldout,8,C,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+heldout-poor_depth-3202,heldout,8,C_raw,main@1.8,missed,,0,"{""emitted"": 1, ""risk_below_threshold"": 4}","{""emitted"": 1}",0,3
+heldout-partial_occlusion-3202,heldout,2,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3202,heldout,2,C,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3202,heldout,2,C_raw,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3202,heldout,4,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3202,heldout,4,C,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3202,heldout,4,C_raw,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3202,heldout,8,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3202,heldout,8,C,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3202,heldout,8,C_raw,main@1.8,late,3.4,5,{},{},0,1
+heldout-intermittent-3202,heldout,2,C,main@1.8,late,2.8,2,"{""emitted"": 1, ""risk_below_threshold"": 2}","{""active_higher_or_equal_priority"": 1}",0,0
+heldout-intermittent-3202,heldout,2,C_raw,main@1.8,late,2.8,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-intermittent-3202,heldout,4,C,main@1.8,late,2.8,2,"{""emitted"": 1, ""risk_below_threshold"": 2}","{""active_higher_or_equal_priority"": 1}",0,0
+heldout-intermittent-3202,heldout,4,C_raw,main@1.8,late,2.8,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-intermittent-3202,heldout,8,C,main@1.8,late,2.8,2,"{""emitted"": 1, ""risk_below_threshold"": 2}","{""active_higher_or_equal_priority"": 1}",0,0
+heldout-intermittent-3202,heldout,8,C_raw,main@1.8,late,2.8,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3202,heldout,2,C_stage2,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,2,C,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,2,C_raw,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,4,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,4,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,4,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,8,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,8,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3202,heldout,8,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-crossing-3203,heldout,2,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3203,heldout,2,C_raw,main@0.2,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3203,heldout,4,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3203,heldout,4,C_raw,main@0.2,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3203,heldout,8,C_stage2,main@0.2,late,1.2,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3203,heldout,8,C_raw,main@0.2,late,1.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3203,heldout,2,C_stage2,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,2,C,main@1.8,missed,,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,2,C_raw,main@1.8,missed,,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,4,C_stage2,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,4,C,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,4,C_raw,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,8,C_stage2,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,8,C,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-crowded-3203,heldout,8,C_raw,main@1.8,late,3.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-poor_depth-3203,heldout,2,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3203,heldout,4,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3203,heldout,8,C_raw,main@1.8,late,2.8,0,"{""risk_below_threshold"": 5}",{},0,1
+heldout-partial_occlusion-3203,heldout,2,C_stage2,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3203,heldout,2,C,main@1.8,missed,,5,{},{},0,0
+heldout-partial_occlusion-3203,heldout,2,C_raw,main@1.8,missed,,5,{},{},0,0
+heldout-partial_occlusion-3203,heldout,4,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3203,heldout,4,C,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3203,heldout,4,C_raw,main@1.8,late,3.4,5,{},{},0,0
+heldout-partial_occlusion-3203,heldout,8,C_stage2,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3203,heldout,8,C,main@1.8,late,3.4,5,{},{},0,1
+heldout-partial_occlusion-3203,heldout,8,C_raw,main@1.8,late,3.4,5,{},{},0,1
+heldout-intermittent-3203,heldout,2,C,main@1.8,late,3.6,1,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 2}","{""active_higher_or_equal_priority"": 1}",0,0
+heldout-intermittent-3203,heldout,4,C,main@1.8,late,3.6,1,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 2}","{""active_higher_or_equal_priority"": 1}",0,0
+heldout-intermittent-3203,heldout,8,C,main@1.8,late,3.6,1,"{""cooldown"": 1, ""emitted"": 1, ""risk_below_threshold"": 2}","{""active_higher_or_equal_priority"": 1}",0,0
+heldout-sensor_failure-3203,heldout,2,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,2,C,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,2,C_raw,main@1.8,missed,,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,4,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,4,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,4,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,8,C_stage2,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,8,C,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-sensor_failure-3203,heldout,8,C_raw,main@1.8,late,4.2,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-approaching-3204,heldout,2,C_raw,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-approaching-3204,heldout,4,C_raw,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-approaching-3204,heldout,8,C_raw,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,2,C_stage2,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,2,C,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,2,C_raw,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,4,C_stage2,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,4,C,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,4,C_raw,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,8,C_stage2,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,8,C,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crossing-3204,heldout,8,C_raw,main@0.0,late,1.0,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,2,C_stage2,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,2,C,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,2,C_raw,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,4,C_stage2,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,4,C,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,4,C_raw,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,8,C_stage2,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,8,C,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-crowded-3204,heldout,8,C_raw,main@1.4,late,2.4,0,"{""risk_below_threshold"": 5}",{},0,0
+heldout-poor_depth-3204,heldout,2,C,main@1.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+heldout-poor_depth-3204,heldout,2,C_raw,main@1.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+heldout-poor_depth-3204,heldout,4,C,main@1.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+heldout-poor_depth-3204,heldout,4,C_raw,main@1.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+heldout-poor_depth-3204,heldout,8,C,main@1.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+heldout-poor_depth-3204,heldout,8,C_raw,main@1.4,missed,,0,"{""risk_below_threshold"": 5}",{},0,2
+heldout-partial_occlusion-3204,heldout,2,C_stage2,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,2,C,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,2,C_raw,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,4,C_stage2,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,4,C,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,4,C_raw,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,8,C_stage2,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,8,C,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-partial_occlusion-3204,heldout,8,C_raw,main@1.4,late,3.4,4,"{""risk_below_threshold"": 1}",{},0,0
+heldout-intermittent-3204,heldout,2,C_stage2,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,2,C,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,2,C_raw,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,4,C_stage2,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,4,C,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,4,C_raw,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,8,C_stage2,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,8,C,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-intermittent-3204,heldout,8,C_raw,main@1.4,late,2.4,1,"{""risk_below_threshold"": 4}",{},0,0
+heldout-sensor_failure-3204,heldout,2,C_stage2,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,2,C,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,2,C_raw,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,4,C_stage2,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,4,C,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,4,C_raw,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,8,C_stage2,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,8,C,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0
+heldout-sensor_failure-3204,heldout,8,C_raw,main@1.4,late,4.2,2,"{""risk_below_threshold"": 3}",{},0,0

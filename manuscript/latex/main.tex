@@ -27,7 +27,8 @@ at greater cue burden. Simpler context-dependent scoring also outperforms the fu
 uncertainty-aware stage on deadline failures. Calibration improves in aggregate while
 worsening under poor-depth and camera-motion conditions. These exploratory findings
 motivate failure-oriented evaluation rather than establish adaptive superiority.
-No real-recording, wearable-bench or participant evaluation is reported.
+No real-recording hazard-accuracy, wearable-bench or participant evaluation is reported.
+A supplement separately documents subsequent real-recording software integration.
 \end{abstract}
 \noindent\textbf{Keywords:} assistive spatial awareness; tactile scheduling; uncertainty;
 calibration; reproducible evaluation.
@@ -347,7 +348,7 @@ perception; supplied context does not establish environment classification.
 Synthetic determinism supports inspection but is only one tier of validation.
 
 \section{Limitations}
-There are no real images, actual perception/tracking, sensor calibration, moving-body
+The historical event study has no real images, actual perception/tracking, sensor calibration, moving-body
 geometry or full ego-motion. Templates repeat. Labels use a planar envelope and
 user-unvalidated horizon/deadline. Identity association is idealized; one cue may
 match multiple hazards. Conditional latency excludes misses. No human cost is measured.
@@ -372,7 +373,8 @@ and accessible participant work are required before wearable-effectiveness claim
 
 \section*{Reproducibility and research assistance}
 Code, configs, raw data, CSV, figures, the literature register and a regeneration
-script accompany this draft. No public repository, release license or DOI is asserted.
+script accompany this draft. Project repository: \url{https://github.com/ADITYADEV4145/EchoTouch}.
+The Phase3 extension remains local and unpublished; release licensing and DOI are unconfirmed.
 AI assistance supported discovery/extraction, drafting, code/figures and checks.
 Human authors must independently verify evidence, assume responsibility and adapt
 the disclosure to the venue. Layout compilation does not certify PDF accessibility.
@@ -382,4 +384,7 @@ the disclosure to the venue. Layout compilation does not certify PDF accessibili
 \clearpage
 \appendix
 \input{supplement.tex}
+\input{phase3_extension.tex}
+\input{phase4_extension.tex}
+\input{phase5_extension.tex}
 \end{document}

@@ -1,0 +1,52 @@
+\section{Subsequent deterministic spatial integration}
+\label{app:phase3}
+This supplement describes a later software extension, distinct from the historical
+synthetic study above. Its local source snapshots and versioned artifacts preserve
+that distinction; the historical result table has not been regenerated from the
+modified perception implementation.
+
+A pinned official-release YOLOX-Nano ONNX checkpoint executes on a development
+CPU. Registered TUM RGB-D images are associated within 20\,ms, and PNG depth is divided
+by 5000 with zero invalid. The source is the TUM benchmark of Sturm et al., IROS 2012
+(official dataset, format and license: \url{https://cvg.cit.tum.de/data/datasets/rgbd-dataset}).
+The selected archive is fr1/xyz; the development smoke subset contains 30 frame pairs
+at stride 3. It has no independent assistive-hazard labels. ROS-default projection
+parameters follow the dataset recommendation and are explicitly approximate.
+
+Box-relative depth summaries and conservative association produce estimated
+camera-relative tracks. A bounded scene holds current tracks, uncertainty proxies,
+depth-surface evidence and timestamped histories. Unknown camera motion starts a
+new coordinate epoch instead of accumulating a world map. Angular depth bins are
+marked sampled-prefix, sampled-surface or unknown. A sampled prefix is not a
+walkable surface, accessible route or empty physical volume.
+
+Observed obstructions, uncertain range changes, predicted approaches/crossings and
+perception failures have distinct event labels. Predictions require independently
+verified stationarity and consistent motion observations. Circle-entry time is
+separate from corridor-entry time. Directional suggestions remain unavailable
+without verified source health, motion, body alignment and ground support. These
+conditions are absent from the real replay; no mobility recommendation is validated.
+
+Identical snapshots feed A/B/C. A five-pattern virtual language adds bounded
+preferences, priority interruption, one-pattern-per-tick arbitration and an explicit
+notification ceiling including health. All motor states are simulated; source-error
+callbacks are not physical watchdog evidence. Pattern recognition and wrist/cane
+orientation require future approved evaluation.
+
+A separate exploratory study replays 130 synthetic sequences across eight variants
+and three equal allowed output ceilings (3120 runs). Calibration fits development
+labels only, withholding poor-depth and camera-motion families from fitting.
+The 50 held-out sequences contain 40 synthetic hazard episodes. At ceiling 4, A/B/C
+have 35/35/23 missed-or-late hazards; simpler C stage 2 has 20. C emits 177 total patterns,
+including 39 health patterns; C stage 2 emits 149, including 5 health patterns. Achieved
+counts differ despite common ceilings. Calibration worsens in the withheld families.
+This does not establish adaptive superiority or real-world efficacy. Family-level
+bootstrap intervals describe sensitivity to a fixed synthetic mixture, not frame
+independence or participant populations.
+
+The real integration smoke yields 198 estimated detections and 154 usable object-depth
+observations over 30 frames; these counts are not accuracy or recall. All 30 guidance
+outputs are unavailable. CPU profiling, source/weight/data hashes, raw decision traces
+and failure reports are separate local artifacts. No learned prioritizer or online
+personalization is justified by the available labels. Detailed implementation and
+annotation restrictions are in \texttt{docs/phase3/METHODS.md}.

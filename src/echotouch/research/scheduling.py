@@ -2,6 +2,7 @@
 
 import math
 from dataclasses import dataclass
+from time import perf_counter_ns
 
 from echotouch.research.calibration import ReliabilityCalibrator
 from echotouch.research.events import Cue, Decision, Snapshot, StepResult
@@ -78,6 +79,7 @@ class EventScheduler:
         self.active: dict[str, float] = {}
         self.history: dict[str, tuple[float, int]] = {}
         self.pending: dict[str, float] = {}
+        self.last_risk_ns = 0
 
     def step(self, snapshot: Snapshot) -> StepResult:
         now = snapshot.timestamp_s
@@ -86,6 +88,7 @@ class EventScheduler:
         self.previous_s = now
         fresh = tuple(t for t in snapshot.tracks if now - t.observed_s <= self.config.stale_s)
         decisions = [Decision(now, t.track_id, "stale") for t in snapshot.tracks if t not in fresh]
+        risk_start = perf_counter_ns()
         risks = (
             {
                 t.track_id: assess(t, snapshot.context, len(fresh), self.config, self.calibrator)
@@ -94,6 +97,7 @@ class EventScheduler:
             if self.algorithm == "C"
             else {}
         )
+        self.last_risk_ns = perf_counter_ns() - risk_start if self.algorithm == "C" else 0
         healthy = (
             snapshot.sensor_ok is not False
             and (bool(fresh) or not snapshot.tracks)

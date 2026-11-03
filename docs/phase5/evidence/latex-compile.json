@@ -1,0 +1,7 @@
+{
+  "path": "manuscript/latex",
+  "main": "main.tex",
+  "kind": "success",
+  "compiler": "Codex desktop editor compiler",
+  "scope": "Source compilation only; no PDF accessibility certification"
+}

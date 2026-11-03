@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "evidence": "real_recorded_rgbd input; estimated perception; simulated motors",
+  "recording_manifest_sha256": "624d4ec0b1da7df5b07461c993e026940df46f83e047c495e6bd896a7b463612",
+  "recording": {
+    "schema_version": 1,
+    "kind": "real_recorded_rgbd",
+    "dataset": "TUM RGB-D freiburg1_xyz",
+    "source": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset",
+    "license": "CC BY 4.0 unless otherwise stated; no override found for selected sequence",
+    "citation": "Sturm et al., A Benchmark for the Evaluation of RGB-D SLAM Systems, IROS 2012",
+    "archive_sha256": "a0236d97b8c30cd93b653656d2b6c293ff7c982a4130ef2a1a8beecdb124ef98",
+    "split": "development integration smoke only; not held-out evaluation",
+    "selection": {
+      "first_pairs": 30,
+      "stride": 3,
+      "max_association_s": 0.02
+    },
+    "registered": true,
+    "depth_units_per_m": 5000,
+    "depth_confidence": "binary validity proxy only, not measured/calibrated confidence",
+    "motion": "unknown; handheld moving camera, no object velocity or world map inferred",
+    "calibration_limit": "TUM ROS-default approximation; no metric accuracy certification",
+    "camera": {
+      "width": 640,
+      "height": 480,
+      "fx": 525.0,
+      "fy": 525.0,
+      "cx": 319.5,
+      "cy": 239.5,
+      "calibration_id": "TUM-recommended-ROS-default-approximation"
+    },
+    "hazard_annotations": null,
+    "frames": [
+      {
+        "timestamp_s": 1305031102.175304,
+        "depth_timestamp_s": 1305031102.160407,
+        "rgb": "rgb/1305031102.175304.png",
+        "depth": "depth/1305031102.160407.png",
+        "rgb_sha256": "331c3fd7a3d5eefb19e3da2026625aa221ca1991f5ae30ff96060e2e3e45e368",
+        "depth_sha256": "3d2b60049ced75b1c4f468ee1ff734650e4b31ca1a535698a02a1434f41eafae"
+      },
+      {
+        "timestamp_s": 1305031102.275326,
+        "depth_timestamp_s": 1305031102.295279,
+        "rgb": "rgb/1305031102.275326.png",
+        "depth": "depth/1305031102.295279.png",
+        "rgb_sha256": "a11f2cdbe8db9a88c22ec7996317f62a538d0b90ce3852e53f59a85965fb422f",
+        "depth_sha256": "dc59fc59500000a718cc8d083251c8a6993bc478f4602de6301b2dd4aa664c8c"
+      },
+      {
+        "timestamp_s": 1305031102.375329,
+        "depth_timestamp_s": 1305031102.394772,
+        "rgb": "rgb/1305031102.375329.png",
+        "depth": "depth/1305031102.394772.png",
+        "rgb_sha256": "b8a9632f8aa201a83293736538ec0917d908b5595fb0a308f2d1e6c917caaad5",
+        "depth_sha256": "fec3b5c20377f3c32c51238e4eb744532f60a279784a37005b37ced47d224765"
+      },
+      {
+        "timestamp_s": 1305031102.475318,
+        "depth_timestamp_s": 1305031102.494271,
+        "rgb": "rgb/1305031102.475318.png",
+        "depth": "depth/1305031102.494271.png",
+        "rgb_sha256": "b0ba51dedfe7de56904d29515185fc9c6337f36dccf116493501b62fd03ed171",
+        "depth_sha256": "53232cdd3fce4bafee048ee7d2ad0417b672b8c45ecc8673c920b36c86c14d6c"
+      },
+      {
+        "timestamp_s": 1305031102.575286,
+        "depth_timestamp_s": 1305031102.594158,
+        "rgb": "rgb/1305031102.575286.png",
+        "depth": "depth/1305031102.594158.png",
+        "rgb_sha256": "c36a30dee86645cf742d28d095ce6f58698181f2925a53a13f974cce2de0cfc0",
+        "depth_sha256": "a3fa32e4c950d2c1b583b66c0f103db172f4012aa6a6aea3cd3782463693c015"
+      },
+      {
+        "timestamp_s": 1305031102.711263,
+        "depth_timestamp_s": 1305031102.695165,
+        "rgb": "rgb/1305031102.711263.png",
+        "depth": "depth/1305031102.695165.png",
+        "rgb_sha256": "48be03e8e2b369d348559d4f94b26811ac156f0036798092ccc0429367d09688",
+        "depth_sha256": "154fedf6cd34fdb3ca90d844c6cf088011cbb4a6994f7d87d8bb6587c0d33bb3"
+      },
+      {
+        "timestamp_s": 1305031102.811232,
+        "depth_timestamp_s": 1305031102.794978,
+        "rgb": "rgb/1305031102.811232.png",
+        "depth": "depth/1305031102.794978.png",
+        "rgb_sha256": "3ce0ecff3a4f73d9022ccf69b70b0869a6b17bd8c3d286678aed4b27b8618493",
+        "depth_sha256": "c5b08e2ec72199fb1b56f9c0f22deb14d9fa119e1d5abef63f221024c004bbe3"
+      },
+      {
+        "timestamp_s": 1305031102.911185,
+        "depth_timestamp_s": 1305031102.926851,
+        "rgb": "rgb/1305031102.911185.png",
+        "depth": "depth/1305031102.926851.png",
+        "rgb_sha256": "e076a3d3948d88ac29908580a8a6b25c9974b7644888144f17a8dbce16b2befd",
+        "depth_sha256": "bf03f17c4697907d5bb38acc18cf1df08b61f9291e1ba9ebbea7a486d4cf9f71"
+      },
+      {
+        "timestamp_s": 1305031103.011215,
+        "depth_timestamp_s": 1305031103.027881,
+        "rgb": "rgb/1305031103.011215.png",
+        "depth": "depth/1305031103.027881.png",
+        "rgb_sha256": "3d18c899bf95580b29dc8afb32c26508146fb8ce3cdf801128192e41b38e6307",
+        "depth_sha256": "5d3d4846e7a83d5e59687f406cb6a5d9bf2de714216867a1babebccd1ea0f784"
+      },
+      {
+        "timestamp_s": 1305031103.11124,
+        "depth_timestamp_s": 1305031103.129109,
+        "rgb": "rgb/1305031103.111240.png",
+        "depth": "depth/1305031103.129109.png",
+        "rgb_sha256": "c3bb72891ecf24547d5f97f21aa1ce26ddee9cdb9d04e2afa6947e55e4edbe6b",
+        "depth_sha256": "4d37ebb05993890e6d7512fbf182f594655f4dcb5b36955786f3eeea858a2fe4"
+      },
+      {
+        "timestamp_s": 1305031103.21122,
+        "depth_timestamp_s": 1305031103.227845,
+        "rgb": "rgb/1305031103.211220.png",
+        "depth": "depth/1305031103.227845.png",
+        "rgb_sha256": "c4f69886f8922790f0b7c73df8296df2e2572ca87c8d75910b8ebb07ae7cbbc3",
+        "depth_sha256": "0205331c60cc05efcaacf890690a8899120be308eabc05408ef4608799b75ad7"
+      },
+      {
+        "timestamp_s": 1305031103.31121,
+        "depth_timestamp_s": 1305031103.32755,
+        "rgb": "rgb/1305031103.311210.png",
+        "depth": "depth/1305031103.327550.png",
+        "rgb_sha256": "ef7e35fd1c7b038dbdb2f17594c7e5b87c3863e6e2abad56c82964d9cf16f457",
+        "depth_sha256": "7ff74264151361d514299440a78def57725c433b12fc2f72118cdeb6d97c7025"
+      },
+      {
+        "timestamp_s": 1305031103.41126,
+        "depth_timestamp_s": 1305031103.428437,
+        "rgb": "rgb/1305031103.411260.png",
+        "depth": "depth/1305031103.428437.png",
+        "rgb_sha256": "06cf7c11d77cd7a0b20dff2f68b78c68a3d6228d043948e0ca94fe54fcf98626",
+        "depth_sha256": "ffd50fb7b38a06d17800446712093e4e58c6acbddc27dfe0f2a542aefe91761a"
+      },
+      {
+        "timestamp_s": 1305031103.543444,
+        "depth_timestamp_s": 1305031103.531502,
+        "rgb": "rgb/1305031103.543444.png",
+        "depth": "depth/1305031103.531502.png",
+        "rgb_sha256": "0a01c008a207232b037325c9a2007c1246d622448bf2be9102975214f9a6be86",
+        "depth_sha256": "5f8cc3df45ac355245d2af6411ba94b44cefa2bad90b9c2979f5d7d467f01de0"
+      },
+      {
+        "timestamp_s": 1305031103.643445,
+        "depth_timestamp_s": 1305031103.631376,
+        "rgb": "rgb/1305031103.643445.png",
+        "depth": "depth/1305031103.631376.png",
+        "rgb_sha256": "03d10b3983a93d8c2b8383a9aaea36e38fc06db482514a28cf5cb67923981522",
+        "depth_sha256": "4a68e9157c1e57cef4b225fb8e43a2000351081402d3cb02e01d7e86cd9b52d8"
+      },
+      {
+        "timestamp_s": 1305031103.743326,
+        "depth_timestamp_s": 1305031103.731542,
+        "rgb": "rgb/1305031103.743326.png",
+        "depth": "depth/1305031103.731542.png",
+        "rgb_sha256": "31ebca611b0bf41672edcfeca64ac1b8a3e7fa61e746f2d3f01c4ec95fd410a2",
+        "depth_sha256": "2bb3c30bb6f474f718972bda3d88a1554d27fd636b6125797ab05513c7dc73e7"
+      },
+      {
+        "timestamp_s": 1305031103.843251,
+        "depth_timestamp_s": 1305031103.830367,
+        "rgb": "rgb/1305031103.843251.png",
+        "depth": "depth/1305031103.830367.png",
+        "rgb_sha256": "273f56c181d4e3c627b5ab11862b709abd561b6a54257818e80e73d5387abf85",
+        "depth_sha256": "471eca30fa895109f592b8a8c84446e0ba00f76dbd41a8c948b00c88d6dc9efc"
+      },
+      {
+        "timestamp_s": 1305031103.943211,
+        "depth_timestamp_s": 1305031103.930503,
+        "rgb": "rgb/1305031103.943211.png",
+        "depth": "depth/1305031103.930503.png",
+        "rgb_sha256": "814eaaa7c6911a7289455bc26ecba1886843508b32fe9c207fc1084666b8a69d",
+        "depth_sha256": "79a0d07ae0e18c81fd41644599eba17fd601d6897504300e319c9a2f0d04ce35"
+      },
+      {
+        "timestamp_s": 1305031104.043249,
+        "depth_timestamp_s": 1305031104.030279,
+        "rgb": "rgb/1305031104.043249.png",
+        "depth": "depth/1305031104.030279.png",
+        "rgb_sha256": "3cad59c089378a46c7c36f2dae64db7c4994cb3c4d8b27a2b93b30f6a17b2804",
+        "depth_sha256": "b5ea63ae4c2ab3e83408ded90bce2d1046d339f09173d6a28f6ae782f1edca4b"
+      },
+      {
+        "timestamp_s": 1305031104.14323,
+        "depth_timestamp_s": 1305031104.131292,
+        "rgb": "rgb/1305031104.143230.png",
+        "depth": "depth/1305031104.131292.png",
+        "rgb_sha256": "69e605d483a2ed18f3236d66e63c0d16cb2cf02b4277990e662c5f3c0e2a57de",
+        "depth_sha256": "2f6fa8f313e45b812f50889ce98ec8c439fcf5aa00f0b4e64648c80944bea0b5"
+      },
+      {
+        "timestamp_s": 1305031104.275546,
+        "depth_timestamp_s": 1305031104.263335,
+        "rgb": "rgb/1305031104.275546.png",
+        "depth": "depth/1305031104.263335.png",
+        "rgb_sha256": "f0dedc93ea1c4bfd5a7e10164166921b9021643c26b14727fda35ab3e419bc51",
+        "depth_sha256": "9dff191c1c7f0d022a114588727c014b756dada3d74db1f8242e65d0465f4a2a"
+      },
+      {
+        "timestamp_s": 1305031104.375837,
+        "depth_timestamp_s": 1305031104.363345,
+        "rgb": "rgb/1305031104.375837.png",
+        "depth": "depth/1305031104.363345.png",
+        "rgb_sha256": "e7826e1c1de817db80094796eec3460d3f8395ba82304d57a1b732210983aafd",
+        "depth_sha256": "1763cfa17d1ddea726039f61947764d7659d0947aa3a7de2cceb1e8cdab16f0b"
+      },
+      {
+        "timestamp_s": 1305031104.475456,
+        "depth_timestamp_s": 1305031104.463413,
+        "rgb": "rgb/1305031104.475456.png",
+        "depth": "depth/1305031104.463413.png",
+        "rgb_sha256": "c5d13741d63bb62f35a562fab8fe46b66dac6d25e7d6d9d7278c05bf5a9ff1e3",
+        "depth_sha256": "39e9517fa83258c0590e99a7bb3f65e285dbd431ae9d68122d8237a2807f03fe"
+      },
+      {
+        "timestamp_s": 1305031104.575343,
+        "depth_timestamp_s": 1305031104.563149,
+        "rgb": "rgb/1305031104.575343.png",
+        "depth": "depth/1305031104.563149.png",
+        "rgb_sha256": "55b5ef44c2246a548f4d203613053ce3dd27fdbc59bbb424d6b673669a7ce7d7",
+        "depth_sha256": "6feceeda4d7c3ec1211864852cab7f10ecfc38733325e150939a63fa24d17c0f"
+      },
+      {
+        "timestamp_s": 1305031104.675525,
+        "depth_timestamp_s": 1305031104.659863,
+        "rgb": "rgb/1305031104.675525.png",
+        "depth": "depth/1305031104.659863.png",
+        "rgb_sha256": "8cd181ad4cdfc13ea745ed5ebcd701d5dbe5b68d6d8f0984dd2ac2abf227f28a",
+        "depth_sha256": "c6267d979f1bb453525dc8e1fb949b82b43859da57135cabffcf88a469501d6c"
+      },
+      {
+        "timestamp_s": 1305031104.775327,
+        "depth_timestamp_s": 1305031104.763178,
+        "rgb": "rgb/1305031104.775327.png",
+        "depth": "depth/1305031104.763178.png",
+        "rgb_sha256": "842f116c2208e9ce686ce9dcba8dac2a3da1e7f1c2b57533cd23991d869e73ed",
+        "depth_sha256": "47b119562f46166e66249292d5d7ab25873e9bc20a358578f5719eafff52f334"
+      },
+      {
+        "timestamp_s": 1305031104.87535,
+        "depth_timestamp_s": 1305031104.863256,
+        "rgb": "rgb/1305031104.875350.png",
+        "depth": "depth/1305031104.863256.png",
+        "rgb_sha256": "b26e681894f4d6371f3b06bbf09dd40dd62f833443c9ef534ce22f6a70ec0058",
+        "depth_sha256": "ebafaf7c58e29bc24cc80c2890523cec3cdbe5219f0d083edd859412283cee95"
+      },
+      {
+        "timestamp_s": 1305031104.975202,
+        "depth_timestamp_s": 1305031104.95975,
+        "rgb": "rgb/1305031104.975202.png",
+        "depth": "depth/1305031104.959750.png",
+        "rgb_sha256": "15b1cf3e2014a06e174022a611b3bb3e4e5da3ff129cb5d69a18d4bcc07dcd96",
+        "depth_sha256": "073fe541b5ebde7df6776bed39a1d0270bc43773848777ac97ad0cd325b7b9c5"
+      },
+      {
+        "timestamp_s": 1305031105.07532,
+        "depth_timestamp_s": 1305031105.062445,
+        "rgb": "rgb/1305031105.075320.png",
+        "depth": "depth/1305031105.062445.png",
+        "rgb_sha256": "be4601aec096caa647056845d78af22a90fbadd40c702311241cd3f25440af90",
+        "depth_sha256": "96ec4b41617d106adb63ef60105405061e4b0b46f53b978562912fcdb9420916"
+      },
+      {
+        "timestamp_s": 1305031105.175159,
+        "depth_timestamp_s": 1305031105.159979,
+        "rgb": "rgb/1305031105.175159.png",
+        "depth": "depth/1305031105.159979.png",
+        "rgb_sha256": "e86b4aa78bd7a6f19151db5685834ab542419dd9d0dee27cddc0e803ba84779d",
+        "depth_sha256": "b55505884a9b15c2484e7cf308625aa75cfd1a5253bc303b3d9e81b00728911c"
+      }
+    ]
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1
+  },
+  "source_sha256": "641921a6f0843bed16bcdf820af20e28fcc567bf438eafcc02976b1444a4c27d",
+  "source_snapshot_digest": "419808debdb30752701ab3ae3d70673c0ec7c18db4c059164a1d0070f219aaa1",
+  "lock_sha256": "8b89af1471684fd89c24fcbc0ace6a7b6d17f88c470cb5293e0fd750d177a516",
+  "preferences": {
+    "schema_version": 1,
+    "revision": "default-v1",
+    "intensity": 0.6,
+    "sensitivity": 1.0,
+    "notifications_per_minute": 30,
+    "pattern_duration_scale": 1.0,
+    "camera_motion_intensity": 0.5
+  },
+  "frames": 30,
+  "environment": {
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "python": "3.12.9",
+    "numpy": "2.5.4"
+  },
+  "startup_ms": 137.10525,
+  "process_peak_rss_bytes": 245219328,
+  "rss_scope": "whole Python process high-water mark; not model-only allocation",
+  "timing_scope": "sequential CPU compute; excludes PNG/JPEG/dashboard IO and BLE/motors",
+  "pipeline_median_ms": 30.8223545,
+  "pipeline_p95_ms": 41.17653779999998,
+  "detector_median_ms": 13.7531455,
+  "sequential_processing_fps": 26.034866978643922,
+  "detections": 198,
+  "metric_object_observations": 154,
+  "guidance_unavailable_frames": 30,
+  "hazard_precision": null,
+  "hazard_recall": null,
+  "label_limitation": "no independent hazard/box/ID annotations; predictions are not truth",
+  "systems": {
+    "A": {
+      "scheduled_cues": 24,
+      "emitted_patterns": 12,
+      "health_transitions": 0,
+      "nonzero_motor_frames": 24
+    },
+    "B": {
+      "scheduled_cues": 10,
+      "emitted_patterns": 5,
+      "health_transitions": 0,
+      "nonzero_motor_frames": 10
+    },
+    "C": {
+      "scheduled_cues": 24,
+      "emitted_patterns": 12,
+      "health_transitions": 0,
+      "nonzero_motor_frames": 24
+    }
+  }
+}

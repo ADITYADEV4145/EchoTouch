@@ -1,0 +1,66 @@
+\section{Phase 5: Astra Pro and UNO Q software integration}
+\label{sec:phase5}
+This extension changes the deployment target to the photographed Orbbec Astra Pro
+and Arduino UNO Q. Historical Phase3/4 results are retained. Four Adafruit PID1201
+motors, at least two distinct PID2305 driver packages and one PID2717 multiplexer
+are visible; a four-driver electrical assembly is not verified. No physical motor
+output, wiring change, MCU flash or participant evaluation was performed.
+
+\subsection{Acquisition and software method}
+The legacy camera exposes separate UVC color and OpenNI depth interfaces. An
+exact-name AVFoundation helper reads color without changing the active format;
+a vendor-header C++ bridge restricts depth to the observed product and a declared
+640 by480 mode. Raw units, invalid pixels, sequence gaps, clock domains and missing
+streams remain explicit. Host-arrival proximity is not exposure synchronization.
+Calibrated forward projection uses rectified intrinsics and a rigid depth-to-color
+transform, retaining the closest projected depth and leaving holes unknown. Actual
+camera registration and temporal validation have not been measured. Unregistered
+RGB supports only2D detections; no object distances are fabricated.
+
+The existing detector and A/B/C spatial runtime consume the same observations.
+A bounded latest-frame queue discards backlog; inference and source deadlines
+reject stale output. Recording stores raw arrays with checksums and separate stream
+metadata. The shared laboratory dashboard displays raw depth pixels separately
+from RGB boxes, unknown spatial evidence, scheduling decisions and virtual motors.
+Source archives and stage CSVs accompany runs. No learned priority model was fitted.
+
+UNO Q Linux is reached using the documented USB/ADB duplex shell workflow. A
+virtual-only JSONL service negotiates identity, nonce, session, version and a clock
+bracket; commands carry sequence and expiry. Host ACK deadlines, source freshness,
+service lease and stop handling are tested in software. These are not independent
+MCU or electrical watchdog guarantees. Physical mode is explicitly disabled.
+
+\subsection{Measured evidence and failures}
+A native color probe captured79 frames at1280 by720 over three seconds and a Python
+adapter probe returned a real color frame. FFmpeg configuration-lock errors and a
+later zero-frame live helper disconnect are retained. No real Astra depth stream
+or sustained live RGB-D inference is established on this Mac. The depth bridge
+passes strict C++ syntax checking against vendor headers; target linking and the
+ARM64 vendor ABI remain unverified.
+
+A recorded TUM smoke run processed30 RGB-D frames, produced198 detections and
+reported no runtime errors. Median software interval was59.8091ms, p95 was101.9255ms;
+throughput was12.005fps. Initialization was406.071ms including a discarded214.814ms
+zero-image warmup. The software interval excludes dashboard encoding and disk writes;
+throughput includes those costs and shutdown. Nested stage timings are not additive.
+This is one recording on the Mac CPU, not an Astra accuracy or UNO inference test.
+
+An actual UNO Q USB run received100 Linux-service acknowledgments: median1.1543ms,
+p95 2.5117ms, p99 4.8280ms and maximum5.0383ms. The initial exec-out transport attempt
+timed out and remains archived. Repeated commands from one board are descriptive
+samples, not independent devices or physical motor onset measurements.
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/phase5/software_latency.pdf}
+\caption{Separate measured replay and USB runs. No live-depth or motor-latency
+claim is supported; raw input and measurement scopes differ.}
+\end{figure}
+
+\subsection{Pending evaluation and limitations}
+Independent known-distance/hazard annotations, matched-budget recorded A/B/C
+comparisons, sustained camera capture, actual calibration, MCU/electrical cutoff,
+power, thermal and enclosure tests remain planned. No new precision, recall,
+p-value or usability result is available. Recording/session-level analysis must
+avoid treating frames as independent subjects. The exact UNO Q manufacturer radio
+separation requirement must be satisfied before choosing a cane mount. Interface
+implementation and virtual tests support a software demonstration, not a validated
+mobility aid or a claim of superior scheduling effectiveness.

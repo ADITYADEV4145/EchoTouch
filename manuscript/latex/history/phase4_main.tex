@@ -1,0 +1,389 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,tabularx,longtable}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.3em}
+\newcommand{\notperformed}[1]{\par\noindent\textbf{Not performed:} #1\par}
+\title{EchoTouch: Uncertainty-Aware Prioritization of Tactile Feedback for Real-Time Assistive Spatial Awareness}
+\author{Author names and affiliations to be confirmed}
+\date{Research draft --- exploratory synthetic-event evidence\\Literature and venue checks: November 2, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Assistive spatial displays must select information without overwhelming their users.
+We investigate interpretable scheduling of directional tactile notifications using
+a reproducible synthetic-event engine. Distance-threshold and fixed-priority policies
+are compared with staged motion-, context- and uncertainty-aware scoring. Twenty-one
+variants replay identical inputs across 200 generated sequences; 100 held-out
+instances contain 80 hazard episodes. The full candidate emits 29.93 cues per minute,
+versus 163.65 and 64.42 for default baselines, but misses one hazard and has 45 missed
+or late events. A development-selected distance baseline has fewer deadline failures
+at greater cue burden. Simpler context-dependent scoring also outperforms the full
+uncertainty-aware stage on deadline failures. Calibration improves in aggregate while
+worsening under poor-depth and camera-motion conditions. These exploratory findings
+motivate failure-oriented evaluation rather than establish adaptive superiority.
+No real-recording hazard-accuracy, wearable-bench or participant evaluation is reported.
+A supplement separately documents subsequent real-recording software integration.
+\end{abstract}
+\noindent\textbf{Keywords:} assistive spatial awareness; tactile scheduling; uncertainty;
+calibration; reproducible evaluation.
+
+\section{Introduction}
+Wearable spatial sensing and tactile displays can communicate information that is
+not available through vision. Their usefulness depends on more than recognizing
+nearby objects. The system must decide which observations matter, how to represent
+uncertainty and when another cue adds useful information. A high-frequency stream
+can repeat detections without establishing that a person can interpret the feedback.
+
+This concern is established. Tactile sensory substitution has a long
+history~\cite{bach1969,jones2008}. Physical wearable sensing and haptic navigation
+have been evaluated~\cite{wang2017,katz2018,barontini2021}. Van Erp and colleagues
+studied overload and filtered obstacle displays~\cite{vanerp2017}, then measured
+walking/distraction effects on tactile working memory~\cite{vanerp2020}. EchoTouch
+does not claim novelty for depth-to-touch mapping, limiting displayed obstacles,
+prioritizing directions or four actuators.
+
+Our narrower question is: for fixed observations and output constraints, how do
+policies trade notification burden against missed or late events, and when does
+uncertainty help or harm? Classifier confidence is not automatically calibrated
+collision risk, particularly under shift~\cite{guo2017,ovadia2019}. The present
+contribution is an inspectable implementation, controlled synthetic comparisons
+and failure analysis, not an established new algorithm family or demonstrated
+user benefit. Real perception, wrist recognition and target-device operation
+remain separate validation requirements.
+
+\section{Related Work}
+\subsection{Review procedure and coverage}
+We conducted a structured rapid scoping review of assistive wearables, camera/RGB-D
+assistance, sensory substitution, tactile design, alarms/overload, uncertainty,
+edge processing and personalization. One assistant performed search/extraction
+using primary pages, institutional records and author versions. The register has
+21 papers: 20 verified peer-reviewed records, including one design review, and one
+identified preprint. This is not an exhaustive systematic review. Abstract/preview
+records support bounded claims, with missing fields marked unverified. The register
+records full references, questions, hardware, algorithms, datasets, participants,
+metrics, findings, limitations and relevance.
+
+\subsection{Wearable assistance and spatial perception}
+ALVU connects time-of-flight ranging to a tactile strap~\cite{katz2018}. Wang et al.
+combine vision, motion planning and tactile navigation/object finding~\cite{wang2017}.
+Lin et al. combine RGB-D, semantics and instructions, using a powerful external
+computer~\cite{lin2019}; laptop feasibility does not establish embedded deployment.
+Barontini et al. emphasize end-user involvement in RGB-D/haptic guidance~\cite{barontini2021}.
+Gao et al. integrate adaptive compression, cross-modal perception, ARM/FPGA processing
+and auditory/tactile hazard information~\cite{gao2025}. Adaptive assistive processing
+and wearable spatial feedback therefore precede EchoTouch.
+
+RGB-D benchmarks address other ground-truth questions. SUN RGB-D supplies object/
+scene annotations~\cite{song2015}; TUM supplies synchronized spatial data and camera
+trajectories for SLAM~\cite{sturm2012}. Neither is automatically a temporal assistive
+hazard benchmark. Rights, acquisition and new annotations are prerequisites to
+recorded-data evaluation.
+
+\subsection{Tactile design, overload and alarms}
+Tactile-design guidance identifies perceptual benefits and constraints~\cite{jones2008}.
+Nearest-per-direction and front-priority filtering are direct precedents~\cite{vanerp2017}.
+Later memory results~\cite{vanerp2020} do not validate a universal two-cue wrist limit.
+Smartphone patterns~\cite{khusro2022} and the GuideTouch preprint~\cite{kozlov2026}
+motivate recognition tests rather than assuming channel separation implies comprehension.
+Dynamic tactile warnings affect driving responses~\cite{meng2015}; alarm reliability
+affects operator behavior~\cite{bliss1995}. Neither establishes that fewer simulated
+cues reduce fatigue or improve blind pedestrian mobility.
+
+\subsection{Uncertainty and personalized feedback}
+Calibration differs from accuracy~\cite{guo2017}, and observation noise differs from
+model uncertainty~\cite{kendall2017}. Selective classification trades risk for
+coverage~\cite{geifman2017}; its guarantees do not transfer to a heuristic scheduler,
+where withholding a warning has a cost. Shift requires separate evaluation~\cite{ovadia2019}.
+Personalization is established in robotic interaction~\cite{hazra2024}. Zhang et al.'s
+UMAP 2026 paper explicitly studies uncertainty-aware vibrotactile preference
+learning~\cite{zhang2026}. Preference, perception and collision uncertainty differ.
+EchoTouch implements neither a preference learner nor Bayesian perception.
+
+\subsection{Research gap}
+This review does not establish that no similar scheduler exists. A defensible
+direction is a reproducible analysis of timing--burden tradeoffs under degraded
+sensing, including unknown states and calibration failures. The current B is not
+an exact reproduction of published tactile filtering. Closest-policy replication
+and wider citation screening remain necessary before claiming archival novelty.
+
+\section{System Overview}
+The planned platform uses a VENTUNO Q/OAK-D S2 chest device and wireless four-motor
+wristband. This integrated wearable was not evaluated. Current software has two
+paths: a minimal synthetic RGB-D sector simulator and the metric-track event engine
+studied here. There is no evaluated trained detector, image-to-track adapter, real
+BLE output or on-device learning.
+
+The engine validates snapshots, assesses geometry/quality, ranks eligible tracks,
+combines directions and emits logical pulses. Health transitions are separate.
+It is not an actuator waveform model. Identities, classes, context and approximate
+motion are generator-supplied, not camera-inferred.
+
+\section{Proposed Method}
+\subsection{Input and output}
+At monotonic time $t$, observation $i$ contains
+\begin{equation}
+o_i(t)=(\mathrm{id}_i,\mathbf p_i,\mathbf v_i,q_i,\sigma_i,a_i,k_i,t_i).
+\end{equation}
+Here $\mathbf p_i=(x_i,z_i)$ is right/forward position (meters), $\mathbf v_i$ optional
+relative velocity, $q_i\in[0,1]$ confidence, $\sigma_i$ noise scale, $a_i$ persistence,
+$k_i$ class and $t_i$ observation time. Motion reliability, context and sensor health
+are explicit. Forward position must be positive; age above .5 s is stale.
+Snapshot times must increase.
+
+Cues contain start time, direction, duration, urgency and internal IDs. Bearing
+$\operatorname{atan2}(x,z)$ is partitioned at $-30^\circ,0^\circ,30^\circ$.
+All policies allow two sector cues per step, a .2 s output gap and .15 s pulses.
+These are experimental constraints, not validated perceptual/safety requirements.
+
+\subsection{Motion and score}
+Let $d_i=\|\mathbf p_i\|$. Reliable constant-velocity diagnostics include closing speed
+$\max(0,-\mathbf p_i^\top\mathbf v_i/d_i)$ and closest approach
+\begin{equation}
+t_i^*=\max\left(0,-\frac{\mathbf p_i^\top\mathbf v_i}{\|\mathbf v_i\|^2}\right),
+\qquad m_i=\|\mathbf p_i+t_i^*\mathbf v_i\|,
+\end{equation}
+with zero-speed handling. With $A=\mathbf v_i^\top\mathbf v_i$,
+$B=\mathbf p_i^\top\mathbf v_i$, $C=\|\mathbf p_i\|^2-R^2$, entry into radius $R=.6$ m is
+\begin{equation}
+\tau_i=(-B-\sqrt{B^2-AC})/A.
+\end{equation}
+Inside the envelope, entry is zero. Outside, no future entry is reported for zero
+speed, nonclosing motion or negative discriminant. Prediction is disabled for
+missing/unreliable velocity, camera-motion context, effective reliability below
+.6 or noise scale above .35 m. These are model-based estimates, not physical risk
+probabilities.
+
+The fixed terms are
+\begin{align}
+P_i&=\max(0,1-\ell_i/4), & M_i&=\max(0,1-\tau_i/4),\\
+F_i&=\max(0,1-|x_i|/\max(z_i,.1)), & T_i&=\min(a_i/1,1),\\
+K_i&=w(k_i)/4, & S_i^0&=.45P_i+.35M_i+.08F_i+.07T_i+.05K_i.
+\end{align}
+Unavailable entry gives $M_i=0$. Class priorities are vehicle 4, person 3, obstacle
+2 and furniture/unknown 1. Stage 1 uses $\ell_i=d_i$, effective $q_i=1$.
+Stage 2 changes crowded proximity/motion weights to .35/.45, applies density
+penalty $\min(.01\max(n_t-3,0),.08)$, and shifts eligibility thresholds by
+$-.03$ in sparse and $+.06$ in crowded context.
+
+\subsection{Uncertainty}
+Stage 3 uses $\ell_i=\max(0,d_i-2\sigma_i)$, multiplies the weighted score by
+$(.5+.5\widehat q_i)$ before density penalty, then clips to $[0,1]$.
+This range margin is not a calibrated confidence bound. Reliability below .2
+or scale above 1 m makes the candidate unusable with an explicit unknown state.
+
+A frozen five-bin table is fitted on development-only synthetic correctness:
+genuine-actor position error within .25 m is correct; injected detections are
+incorrect. For $s_b$ correct out of $n_b$ in bin $b$,
+\begin{equation}\widehat q_b=(s_b+1)/(n_b+2).\end{equation}
+Unseen bins retain raw confidence. This Beta-smoothed estimate concerns observation
+correctness, not hazard probability; it need not be monotonic. No predicted labels
+become automatic training truth.
+
+\subsection{Scheduling and baselines}
+Candidates enter at score .52 and remain active at .38, adjusted by context.
+Usable urgency overrides admit close/imminent tracks: level 2 for
+$\ell_i\leq .65$ m or $\tau_i\leq1$ s, otherwise level 1 for
+$\ell_i\leq1$ m or $\tau_i\leq2$ s. Active state expires with freshness.
+
+Repeated tracks have 1.2 s cooldown unless urgency rises. Waiting eligible tracks
+become overdue after .8 s. Ranking uses urgency, overdue flag, score, range and ID;
+aging provides no service guarantee under higher-urgency overload. Same-sector
+tracks combine into one cue. Deferral requires renewed presence/eligibility,
+not later replay of stale buffered cues. Sensor failure suppresses proximity and
+clears pending/active state. No source-silence wall-clock watchdog is implemented.
+
+A selects tracks within 2 m by distance. B uses the same range test and fixed
+priority $2w(k_i)+b(d_i)$, with $b=2$ within 1 m and $b=1$ otherwise, then distance
+and ID; refresh is .6 s. Sweeps test simpler alternatives. Shared cue constraints
+are identical; temporal policy differences are intentional experimental variables.
+
+\subsection{Objective, complexity and hypotheses}
+The intended scheduling problem is
+\begin{equation}
+\min_\pi\;\alpha N_{\rm cue}(\pi)+\beta N_{\rm redundant}(\pi)
+\quad\text{s.t.}\quad r_{\rm miss}(\pi)\leq\epsilon,\quad r_{\rm late}(\pi)\leq\delta.
+\end{equation}
+This is not solved or guaranteed by the heuristic. Margins and tradeoff weights
+require independent task/user justification; none is validated. Future tests should
+ask whether burden falls at an agreed timing/recall margin, uncertainty improves
+worst-stratum outcomes, and motion distinguishes collisions from passing objects.
+They are future confirmatory hypotheses, not retrospectively registered successes.
+
+For $n$ tracks and $h$ retained state entries, features are $O(n)$ and ranking
+$O(n\log n)$. The evaluated stale-track code uses tuple membership within a loop,
+giving $O(n^2)$ worst-case checks. Total time is $O(n^2+n\log n+h)$ and state
+$O(n+h)$ excluding offline logs. Expiration bounds duration of state, not ID count
+without an input-rate bound. No optimization is retroactively claimed.
+
+\section{Experimental Setup}
+\subsection{Data and labels}
+Ten families cover stationary, approaching, crossing, crowded, sparse, poor-depth,
+partial-occlusion, intermittent-detection, camera-motion and sensor-failure cases.
+Each sequence lasts 8 s at 5 Hz. There are 50 development, 50 validation and
+100 held-out sequences: 5/5/10 seeds per family. Templates repeat across splits,
+so held-out seeds are not unseen environments. All 21 variants receive identical
+observations, verified by hashes. No unfavorable sequence or run is excluded.
+
+Labels use separate true trajectories. A hazard is positive-forward truth with
+either future entry into the .6 m envelope within 3 s (sampled at .02 s) or central
+occupancy $|x|\leq .6$ m and $0<z\leq1$ m. Boundaries are quantized to observation
+ticks; deadline is onset plus .8 s capped at end. These conventions are independent
+of alert thresholds but are not validated warning requirements.
+
+Observations add noise, spurious tracks, missing detections and sensor failure.
+Identity, categories, persistence and approximate velocity remain generator-derived.
+Camera motion is simplified jitter, not a full body/camera model.
+
+\subsection{Metrics and comparisons}
+A cue matches actor ID, true direction and active hazard interval. Recall counts
+hazards with any match; precision counts emitted sector cues with a match.
+Different units preclude F1. A combined cue can match several hazards without
+evidence a user distinguishes them. Redundancy means no new matched event and a
+previous matched cue within 1 s. Missing detections stay misses, not zero latency.
+Latency is conditional on detection; deadline failures include misses and late cues.
+Empty denominators remain null.
+
+Cue rate uses full exposure; motor duty uses clipped pulse unions. Health is separate.
+Wall time measures quality checks, risk and scheduling, excluding perception, IO,
+transport and human response. Power and physical latency are unmeasured.
+
+We retain all stages, sweeps and ten single-feature ablations. Geometry/sector
+encoding can remain in score ablations. Raw-confidence C is the calibration
+ablation. A/B alternatives use development-only lexicographic selection by deadline
+misses, misses, false cues, cue count and deterministic tie-break. Weights are not
+retuned after held-out inspection. This is exploratory, not independently preregistered.
+
+\subsection{Statistics and reproducibility}
+We average paired differences within each family and resample ten family means
+4000 times with a fixed seed. Percentile intervals describe sensitivity to this
+artificial mixture. Hand-designed templates and shared seed streams are not a
+random population sample. Frames and repeated runs are not subjects. No p-values,
+clinical noninferiority or external generalization are claimed.
+
+The archive retains inputs, truth, decisions, reasons, configs, raw timing, CSV,
+lock and source/analysis hashes. Local verification used Python 3.12.9/NumPy 2.5.4
+on macOS arm64; 58 tests and Phase 0 checks passed at the evidence snapshot.
+The manuscript table is generated from integrity-checked CSV.
+
+\notperformed{Recorded-data evaluation. No real archive is acquired or scored;
+candidate permissions and independent annotation requirements remain open.}
+\notperformed{Bench evaluation. Target-device latency, power, thermals, runtime/BLE
+compatibility, stop and watchdog operation remain unmeasured.}
+\notperformed{Participant evaluation. No EchoTouch ethics determination, cohort,
+recognition, workload, trust or mobility outcomes are reported.}
+
+\section{Results}
+\subsection{Synthetic timing--burden tradeoffs}
+Held-out data contain 80 hazard episodes. Table~\ref{tab:results} includes defaults,
+a development-selected threshold and simpler stages. C emits fewer cues than A/B,
+but misses one event where A misses none. Its 45 missed-or-late hazards improve
+on defaults but exceed the 21 for a higher-output 3 m baseline. Preserved timing
+at a justified output budget is not established.
+\begin{table}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{generated/results_table.tex}}
+\caption{Measured synthetic held-out results. Precision counts cues; recall counts
+hazards. Latency is conditional on detection. Late/missed includes every miss.
+The 3 m threshold is development-selected.}
+\label{tab:results}
+\end{table}
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{images/tradeoffs.pdf}
+\caption{Archived stages, ablations and sweeps. Lower-left means fewer cues and
+missed-or-late hazards under synthetic labels, not measured workload or safety.}
+\end{figure}
+
+\subsection{Adverse stages and calibration}
+Stage 2 has 39 missed-or-late hazards and 27.98 cues/min versus Stage 3's 45 and
+29.93. Removing density changes neither aggregate endpoint. Removing confidence
+effects reduces deadline failures by five; removing motion increases them by 23.
+These coupled heuristic comparisons do not isolate causal feature effects.
+
+Pooled held-out Brier improves from .1150 to .0976. However, poor-depth Brier worsens
+from .6085 to .6801 and camera-motion Brier from .5868 to .6531. A global table can
+favor dominant easy observations while failing difficult strata; pooled improvement
+does not justify deployment.
+\begin{figure}[htbp]
+\centering\includegraphics[width=.82\linewidth]{images/calibration.pdf}
+\caption{Synthetic observation-correctness Brier. Better pooled values coexist with
+worse poor-depth and camera-motion strata. This is not hazard calibration.}
+\end{figure}
+
+\subsection{Failures, sensitivity and computation}
+All default policies have ten missed-or-late hazards in the sensor-failure family.
+C retains crossing, crowd, poor-depth and occlusion failures. Logs retain rejection,
+cooldown, capacity and direction-association outcomes. Suppression cannot reconstruct
+absent observations.
+
+C minus default A has mean deadline-failure difference $-.16$ per sequence, with
+template-mixture interval $[-.39,.01]$. Against 3 m A it is $+.24$ with $[.10,.41]$.
+These are not population significance intervals. All contrasts remain archived.
+
+The median across sequences of within-sequence p95 step time is 5.89, 5.18 and
+12.81 microseconds for A, B and C. These host wall timings are not pooled tail
+bounds or integrated real-time latency. The reliability table is 60 serialized
+JSON bytes; its host timings and raw step samples are archived. No target-device
+acceleration or battery claim follows.
+
+\section{Discussion}
+Reducing repetition is straightforward; the scientific question is what useful
+information is lost and how people interpret the stream. Larger thresholds improve
+synthetic deadlines but create more unmatched/repeated cues. Without a justified
+warning requirement and human cost model, no frontier point is an established optimum.
+
+Adverse Stage 3 outcomes matter. Confidence can delay an event while uncertainty
+margins increase alerts. Pooled synthetic calibration does not resolve this conflict.
+New data should compare simpler Stage 2, context-conditioned reliability and explicit
+unknown-state policies while retaining withheld hazards in failure analysis.
+Automatic learning from uncertain predictions is unjustified.
+
+Closest published filters need replication. Torso evidence does not establish wrist
+perception; supplied context does not establish environment classification.
+Synthetic determinism supports inspection but is only one tier of validation.
+
+\section{Limitations}
+The historical event study has no real images, actual perception/tracking, sensor calibration, moving-body
+geometry or full ego-motion. Templates repeat. Labels use a planar envelope and
+user-unvalidated horizon/deadline. Identity association is idealized; one cue may
+match multiple hazards. Conditional latency excludes misses. No human cost is measured.
+
+The noise scale is not a covariance model; histogram reliability is neither
+collision probability nor epistemic inference. Overrides/correlated features limit
+ablation interpretation. Aging has no unconditional fairness bound. Source-silence
+and motor watchdogs are absent. Host timing does not prove a real-time wearable.
+
+The review is rapid, singly extracted and access-limited. Novelty is unverified.
+Authors, affiliations, licensing and an artifact DOI are unconfirmed. No participant
+outcome, approval identifier or quotation is supplied. This experimental aid is not
+a certified safety system or replacement for established mobility practices.
+
+\section{Conclusion}
+The candidate emits fewer cues than default policies in this synthetic study,
+but superior timing and universal reliability are not established. Simpler stages
+and threshold sweeps expose adverse comparisons; pooled calibration conceals degraded
+strata. The defensible outcome is a reproducible exploratory analysis and narrower
+question. Independent recordings, closest-policy replication, device measurements
+and accessible participant work are required before wearable-effectiveness claims.
+
+\section*{Reproducibility and research assistance}
+Code, configs, raw data, CSV, figures, the literature register and a regeneration
+script accompany this draft. Project repository: \url{https://github.com/ADITYADEV4145/EchoTouch}.
+The Phase3 extension remains local and unpublished; release licensing and DOI are unconfirmed.
+AI assistance supported discovery/extraction, drafting, code/figures and checks.
+Human authors must independently verify evidence, assume responsibility and adapt
+the disclosure to the venue. Layout compilation does not certify PDF accessibility.
+
+\clearpage
+\input{references.tex}
+\clearpage
+\appendix
+\input{supplement.tex}
+\input{phase3_extension.tex}
+\input{phase4_extension.tex}
+\end{document}

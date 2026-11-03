@@ -1,0 +1,349 @@
+"""Complete software entrypoint: offline/live → A/B/C → explicit virtual output/UNO.
+
+Physical mode is unavailable until electrical, MCU and independent watchdog tests
+are completed. It cannot silently fall back to virtual actuation.
+"""
+
+import argparse
+import csv
+import json
+import resource
+import threading
+import time
+from collections import defaultdict, deque
+from contextlib import ExitStack
+from pathlib import Path
+
+import numpy as np
+
+from echotouch.camera import arguments, source
+from echotouch.edge.runtime import TimedDetector
+from echotouch.evidence import freeze_package
+from echotouch.live import (
+    Dashboard,
+    DetectorDeadline,
+    LatestObservations,
+    LivePipeline,
+    json_default,
+)
+from echotouch.sensors.orbbec import Observation, Registration, Sample
+from echotouch.sensors.recording import replay
+from echotouch.tactile import Preferences
+from echotouch.uno import AdbJSONTransport, UnoClient
+from echotouch.vision.detector import YoloXNano
+from echotouch.vision.recording import PNGRecording
+
+MODEL_SHA = "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
+
+
+def _run(args, detector_enabled=True):
+    with ExitStack() as resources:
+        if getattr(args, "mode", "live-virtual") == "live-physical":
+            raise RuntimeError(
+                "Physical mode disabled: verified wiring, one-motor tests, MCU output "
+                "and independent watchdog evidence required"
+            )
+        if args.output is None:
+            raise ValueError("new output directory required")
+        args.output.mkdir(parents=True, exist_ok=False)
+        startup = time.perf_counter_ns()
+        source_digest = freeze_package(args.output)
+        algorithm = getattr(args, "algorithm", "C")
+        detector = None
+        model = {}
+        if detector_enabled:
+            actual = YoloXNano(args.model, MODEL_SHA)
+            model = actual.provenance
+            timed = TimedDetector(actual)
+            warm_start = time.perf_counter_ns()
+            timed.detect(np.zeros((416, 416, 3), np.uint8))
+            model["warmup_ms"] = (time.perf_counter_ns() - warm_start) / 1e6
+            model["warmup_scope"] = "discarded synthetic initialization input; not a measured scene"
+            detector = DetectorDeadline(timed)
+        preferences = Preferences(notifications_per_minute=getattr(args, "budget", 30))
+        registration = (
+            Registration.load(args.calibration) if getattr(args, "calibration", None) else None
+        )
+        pipeline = LivePipeline(detector, registration, preferences)
+        summary = {
+            "recording": {
+                "dataset": "live Astra Pro or explicitly selected offline replay",
+                "license": "private laboratory capture; no independent labels",
+                "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence",
+            },
+            "model": model,
+            "source_sha256": source_digest,
+            "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+            "mode": getattr(args, "mode", "live-virtual"),
+            "physical_output": False,
+        }
+        dashboard = Dashboard(args.output, summary)
+        resources.callback(dashboard.close)
+        port = dashboard.serve(args.port)
+        print(f"Dashboard http://127.0.0.1:{port} ; physical output DISABLED", flush=True)
+        if getattr(args, "record", False):
+            dashboard.set_recording(True)
+        node = None
+        if getattr(args, "adb", None):
+            if not args.uno_device or not args.uno_service:
+                raise ValueError("explicit UNO device/service required")
+            node = UnoClient(AdbJSONTransport(args.adb, args.uno_device, args.uno_service))
+            resources.callback(node.close)
+            summary["uno"] = node.connect()
+        stop = threading.Event()
+        latest = LatestObservations()
+        errors = []
+        offline = getattr(args, "mode", "live-virtual") == "offline-virtual"
+        camera = None
+        recorded = None
+        if offline:
+            if getattr(args, "manifest", None):
+                recording = PNGRecording(args.manifest)
+                recorded = iter(recording)
+                summary["recording"] = {
+                    k: recording.metadata.get(k)
+                    for k in ("dataset", "license", "calibration_limit")
+                }
+            elif getattr(args, "observation_recording", None):
+                recorded = iter(replay(args.observation_recording))
+            else:
+                raise ValueError("offline requires --manifest or --observation-recording")
+        else:
+            camera = source(args)
+            resources.callback(camera.close)
+            camera.start()
+
+            def acquire():
+                while not stop.is_set():
+                    start = time.perf_counter_ns()
+                    try:
+                        observation = camera.read()
+                    except Exception as exc:
+                        if not stop.is_set():
+                            errors.append(f"acquisition:{type(exc).__name__}:{exc}")
+                        stop.set()
+                        return
+                    latest.put((observation, time.perf_counter_ns() - start))
+
+            threading.Thread(target=acquire, daemon=True).start()
+        # UNO command calls and the source watchdog are serialized; no concurrent RPCs.
+        node_lock = threading.Lock()
+
+        def guarded_watchdog():
+            while not stop.wait(0.02):
+                if node:
+                    with node_lock:
+                        try:
+                            node.tick()
+                        except Exception as exc:
+                            errors.append(f"uno_watchdog:{type(exc).__name__}")
+                            stop.set()
+
+        threading.Thread(target=guarded_watchdog, daemon=True).start()
+        timings = defaultdict(lambda: deque(maxlen=4096))
+        frames = 0
+        detections = 0
+        depth_frames = 0
+        statuses = defaultdict(int)
+        start_wall = time.monotonic()
+        cpu = resource.getrusage(resource.RUSAGE_SELF)
+        init_ns = time.perf_counter_ns() - startup
+        try:
+            with (args.output / "trace.jsonl").open("x") as trace:
+                while not stop.is_set() and time.monotonic() - start_wall < args.duration:
+                    compute_start = time.perf_counter_ns()
+                    offline_frame = None
+                    if offline:
+                        try:
+                            value = next(recorded)
+                        except StopIteration:
+                            break
+                        if getattr(args, "manifest", None):
+                            offline_frame = value
+                            observation = Observation(
+                                Sample(value.rgb, value.timestamp_s, frames, None),
+                                Sample(
+                                    value.depth_m.copy(),
+                                    value.timestamp_s,
+                                    frames,
+                                    None,
+                                    1.0,
+                                ),
+                                1,
+                                "offline_registered_recording",
+                                "recording_registration_declared",
+                                0,
+                            )
+                        else:
+                            observation = value
+                        acquisition_ns = time.perf_counter_ns() - compute_start
+                    else:
+                        item = latest.latest()
+                        if item is None:
+                            time.sleep(0.002)
+                            continue
+                        observation, acquisition_ns = item
+                        stamps = [
+                            s.host_s for s in (observation.rgb, observation.depth) if s is not None
+                        ]
+                        if not 0 <= time.monotonic() - min(stamps) < 0.25:
+                            raise TimeoutError("stale queued camera frame")
+                    source_ms = (
+                        time.monotonic_ns() // 1000000 if offline else int(min(stamps) * 1000)
+                    )
+                    row = (
+                        pipeline.offline(offline_frame, recording.camera)
+                        if offline_frame is not None
+                        else pipeline.process(observation)
+                    )
+                    if not offline and time.monotonic_ns() // 1000000 - source_ms >= 250:
+                        raise TimeoutError("post-perception source deadline")
+                    row["timing_ns"]["camera_acquisition_ns"] = acquisition_ns
+                    row["uno"] = {"status": "not_connected", "physical_output": False}
+                    if node:
+                        command_start = time.perf_counter_ns()
+                        with node_lock:
+                            if node.last_ack is None:
+                                node.command("arm", source_ms)
+                            messages = row["systems"][algorithm]["transport"]
+                            selected = next(
+                                (m["pattern"] for m in messages if m["reason"] == "emitted"), None
+                            )
+                            ack = node.command(
+                                "pattern" if selected else "heartbeat", source_ms, selected
+                            )
+                        row["uno"] = ack
+                        row["timing_ns"]["host_to_uno_roundtrip_ns"] = (
+                            time.perf_counter_ns() - command_start
+                        )
+                        if "processing_ns" in ack:
+                            row["timing_ns"]["uno_processing_ns"] = ack["processing_ns"]
+                    row["timing_ns"]["end_to_end_software_ns"] = (
+                        time.perf_counter_ns() - compute_start
+                    )
+                    row["selected_scheduler"] = algorithm
+                    for stage, ns in row["timing_ns"].items():
+                        timings[stage].append(ns / 1e6)
+                    frames += 1
+                    detections += len(row["detections"])
+                    depth_frames += observation.depth is not None
+                    statuses[row.get("spatial_status", row["sensor_status"])] += 1
+                    metrics = {
+                        "processed_frames": frames,
+                        "fps": frames / max(time.monotonic() - start_wall, 0.001),
+                        "queue_drops": latest.dropped,
+                        "queue_drop_percent": 100 * latest.dropped / max(latest.seen, 1),
+                        "source_sequence_gaps": observation.dropped,
+                        "uno": "USB virtual-only" if node else "not connected",
+                        "algorithm": algorithm,
+                        "software_latency_ms": row["timing_ns"]["end_to_end_software_ns"] / 1e6,
+                    }
+                    dashboard.update(observation, row, metrics)
+                    trace.write(json.dumps(row, default=json_default, allow_nan=False) + "\n")
+                    trace.flush()
+        except Exception as exc:
+            errors.append(f"pipeline:{type(exc).__name__}:{exc}")
+        finally:
+            stop.set()
+            if node:
+                with node_lock:
+                    node.close()
+            if camera:
+                camera.close()
+            dashboard.health = "stopped: " + (";".join(errors) if errors else "run complete")
+            dashboard.close()
+        duration = time.monotonic() - start_wall
+        end_cpu = resource.getrusage(resource.RUSAGE_SELF)
+        rows = [
+            {
+                "stage": k,
+                "n_window": len(v),
+                "median_ms": float(np.median(v)),
+                "p90_ms": float(np.percentile(v, 90)),
+                "p95_ms": float(np.percentile(v, 95)),
+                "p99_ms": float(np.percentile(v, 99)),
+                "max_ms": max(v),
+            }
+            for k, v in timings.items()
+            if v
+        ]
+        if rows:
+            with (args.output / "latency.csv").open("x", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+                writer.writeheader()
+                writer.writerows(rows)
+        summary.update(
+            frames=frames,
+            rgb_detections=detections,
+            depth_frames=depth_frames,
+            states=dict(statuses),
+            errors=errors,
+            initialization_ms=init_ns / 1e6,
+            duration_s=duration,
+            throughput_fps=frames / max(duration, 0.001),
+            queue_drops=latest.dropped,
+            queue_drop_percent=100 * latest.dropped / max(latest.seen, 1),
+            process_peak_rss_raw=end_cpu.ru_maxrss,
+            rss_units="bytes macOS; KiB Linux",
+            process_cpu_percent=100
+            * ((end_cpu.ru_utime - cpu.ru_utime) + (end_cpu.ru_stime - cpu.ru_stime))
+            / max(duration, 0.001),
+            timing_window="last 4096 samples/stage; nested totals must not be added twice",
+            hardware_motor_latency=None,
+            hazard_accuracy=None,
+            limits=(
+                "No independent real hazard labels. USB descriptors/virtual ACKs do "
+                "not prove physical haptics. Unaligned RGB boxes never receive depth "
+                "distances."
+            ),
+        )
+        (args.output / "summary.json").write_text(
+            json.dumps(summary, indent=2, allow_nan=False) + "\n"
+        )
+        print(json.dumps(summary, indent=2, allow_nan=False))
+        return summary
+
+
+def run(args, detector_enabled=True):
+    existed = args.output is not None and args.output.exists()
+    try:
+        return _run(args, detector_enabled)
+    except Exception as exc:
+        if not existed and args.output is not None and args.output.exists():
+            with (args.output / "FAILED.json").open("x") as stream:
+                json.dump(
+                    {"error": type(exc).__name__, "message": str(exc), "physical_output": False},
+                    stream,
+                    indent=2,
+                )
+        raise
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    arguments(parser)
+    parser.add_argument(
+        "--mode",
+        choices=["offline-virtual", "live-virtual", "live-physical"],
+        default="live-virtual",
+    )
+    parser.add_argument("--manifest", type=Path)
+    parser.add_argument("--observation-recording", type=Path)
+    parser.add_argument("--calibration", type=Path)
+    parser.add_argument("--record", action="store_true")
+    parser.add_argument("--model", type=Path, default=Path("data/phase3/yolox_nano.onnx"))
+    parser.add_argument("--algorithm", choices=list("ABC"), default="C")
+    parser.add_argument("--budget", type=int, default=30)
+    parser.add_argument("--adb", type=Path)
+    parser.add_argument("--uno-device")
+    parser.add_argument("--uno-service")
+    args = parser.parse_args()
+    if not 0 < args.duration <= 3600:
+        parser.error("duration must be 0..3600 seconds")
+    report = run(args)
+    if report["errors"]:
+        raise SystemExit(2)
+
+
+if __name__ == "__main__":
+    main()

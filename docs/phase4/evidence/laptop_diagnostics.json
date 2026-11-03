@@ -1,0 +1,27 @@
+{
+  "os": "Darwin",
+  "architecture": "arm64",
+  "packages": {
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94",
+    "depthai": null,
+    "bleak": null
+  },
+  "architecture_match": true,
+  "os_match": false,
+  "model_hash_match": true,
+  "actual_ventuno_identity": "not inspected",
+  "target_activation_allowed": false,
+  "remaining_gates": [
+    "actual board identity and OS image",
+    "DepthAI target wheel/udev/USB3 power",
+    "output-specific camera calibration",
+    "approved BLE controller/security stack",
+    "verified ERM voltage/current/EN circuit",
+    "cooling and >=20 cm radio separation",
+    "independent host/device watchdogs",
+    "bench electrical and thermal tests"
+  ],
+  "warning": "diagnostics do not certify target/runtime/USB/BLE functionality"
+}

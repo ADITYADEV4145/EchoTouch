@@ -1,0 +1,48 @@
+{
+  "heldout_budget4_transitions": [
+    {
+      "stage2": "late",
+      "stage3": "late",
+      "hazards": 18
+    },
+    {
+      "stage2": "late",
+      "stage3": "timely",
+      "hazards": 1
+    },
+    {
+      "stage2": "missed",
+      "stage3": "missed",
+      "hazards": 1
+    },
+    {
+      "stage2": "timely",
+      "stage3": "late",
+      "hazards": 3
+    },
+    {
+      "stage2": "timely",
+      "stage3": "missed",
+      "hazards": 1
+    },
+    {
+      "stage2": "timely",
+      "stage3": "timely",
+      "hazards": 16
+    }
+  ],
+  "failed_event_rows_all_splits_budgets_and_three_systems": 574,
+  "heldout_stage3_budget4_reason_event_counts": {
+    "scheduler": {
+      "risk_below_threshold": 19,
+      "emitted": 3,
+      "cooldown": 1
+    },
+    "delivery": {
+      "emitted": 1,
+      "active_higher_or_equal_priority": 2
+    }
+  },
+  "interpretation": "reasons overlap; these are observations, not exclusive causal labels",
+  "independence": "fixed synthetic families/new seeds; 30 frames from ONE recording; no p-values"
+}
