@@ -1,0 +1,362 @@
+{
+  "kind": "official vendor/runtime documentation; not device measurements",
+  "checked_on": "2026-11-03",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.arduino.cc/tutorials/ventuno-q/user-manual/",
+      "final_url": "https://docs.arduino.cc/tutorials/ventuno-q/user-manual/",
+      "title": null,
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 68996,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.arduino.cc/tutorials/ventuno-q/power-specifications/",
+      "final_url": "https://docs.arduino.cc/tutorials/ventuno-q/power-specifications/",
+      "title": null,
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 34327,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S3",
+      "url": "https://docs.luxonis.com/hardware/products/OAK-D%20S2",
+      "final_url": "https://docs.luxonis.com/hardware/products/OAK-D%20S2",
+      "title": "OAK-D S2",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 3732,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S4",
+      "url": "https://docs.arduino.cc/hardware/ventuno-q/",
+      "final_url": "https://docs.arduino.cc/hardware/ventuno-q/",
+      "title": null,
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 3576,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S5",
+      "url": "https://docs.arduino.cc/resources/datasheets/ABX00181-datasheet.pdf",
+      "final_url": "https://docs.arduino.cc/resources/datasheets/ABX00181-datasheet.pdf",
+      "title": "localhost:8123/ABX00181/dvfrc-datasheet.html",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 89682,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S6",
+      "url": "https://github.com/luxonis/depthai-hardware/raw/refs/heads/master/DM9098_OAK-D-S2/Datasheet/OAK-D-S2_Datasheet.pdf",
+      "final_url": "https://raw.githubusercontent.com/luxonis/oak-hardware/refs/heads/master/DM9098_OAK-D-S2/Datasheet/OAK-D-S2_Datasheet.pdf",
+      "title": null,
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 5160,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S7",
+      "url": "https://docs.luxonis.com/software-v3/depthai/depthai-components/",
+      "final_url": "https://docs.luxonis.com/software-v3/depthai/depthai-components/",
+      "title": "Host Nodes",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 11902,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S8",
+      "url": "https://docs.luxonis.com/software-v3/depthai/depthai-components/device/",
+      "final_url": "https://docs.luxonis.com/software-v3/depthai/depthai-components/device",
+      "title": "Device",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 14638,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S9",
+      "url": "https://docs.luxonis.com/software-v3/ai-inference/conversion/",
+      "final_url": "https://docs.luxonis.com/software-v3/ai-inference/conversion",
+      "title": "Conversion",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 3145,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S10",
+      "url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+      "final_url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+      "title": "Qualcomm - QNN",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 31919,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S11",
+      "url": "https://docs.edgeimpulse.com/hardware/boards/arduino-ventuno-q",
+      "final_url": "https://docs.edgeimpulse.com/hardware/boards/arduino-ventuno-q",
+      "title": "Arduino VENTUNO Q - Edge Impulse Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 7930,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S12",
+      "url": "https://github.com/luxonis/depthai-python",
+      "final_url": "https://github.com/luxonis/depthai-python",
+      "title": "GitHub - luxonis/depthai-python: DepthAI Python Library",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 7089,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S13",
+      "url": "https://docs.luxonis.com/software-v3/depthai/",
+      "final_url": "https://docs.luxonis.com/software-v3/depthai",
+      "title": "DepthAI",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 4504,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S14",
+      "url": "https://aihub.qualcomm.com/models?chipsets=qualcomm-qcs8275",
+      "final_url": "https://aihub.qualcomm.com/models?chipsets=qualcomm-qcs8275",
+      "title": "Qualcomm AI Hub",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 1119,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S15",
+      "url": "https://docs.qualcomm.com/doc/80-80022-15B/topic/qairt.html?product=895724676033554725&facet=AI+Developer+Workflow&latest=true",
+      "final_url": "https://docs.qualcomm.com/doc/80-80022-15B/topic/qairt.html?product=895724676033554725&facet=AI%20Developer%20Workflow&version=2.0-rc3",
+      "title": "Use Qualcomm AI Runtime SDK to optimize an AI model - AI Developer Workflow - Qualcomm® Linux Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 429,
+      "coverage": "limited extracted content"
+    },
+    {
+      "id": "S16",
+      "url": "https://docs.edgeimpulse.com/hardware/deployments/run-qualcomm-im-sdk-gstreamer",
+      "final_url": "https://docs.edgeimpulse.com/hardware/deployments/run-qualcomm-im-sdk-gstreamer",
+      "title": "Run Qualcomm IM SDK GStreamer pipeline - Edge Impulse Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 51382,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S17",
+      "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+      "final_url": "https://104.68.114.141/lit/ds/symlink/drv2605l.pdf",
+      "title": "DRV2605L\t 2- to 5.2-V\t Haptic Driver for LRA and ERM\t with Effect Library and Smart-Loop\t Architecture datasheet (Rev. D)",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 158925,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S18",
+      "url": "https://www.ti.com/lit/ds/symlink/tca9548a.pdf",
+      "final_url": "https://23.42.200.122/lit/ds/symlink/tca9548a.pdf",
+      "title": "TCA9548A Low-Voltage 8-Channel I2 C Switch with Reset datasheet (Rev. H)",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 64190,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S19",
+      "url": "https://docs.zephyrproject.org/latest/boards/nordic/nrf52840dk/doc/index.html",
+      "final_url": "https://docs.zephyrproject.org/latest/boards/nordic/nrf52840dk/doc/index.html",
+      "title": "nRF52840 DK — Zephyr Project Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 13761,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S20",
+      "url": "https://www.nordicsemi.com/Products/nRF52840",
+      "final_url": "https://www.nordicsemi.com/Products/nRF52840",
+      "title": "nRF52840 - Nordic Semiconductor",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 3451,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S21",
+      "url": "https://github.com/luxonis/depthai-hardware/tree/master/DM9098_OAK-D-S2",
+      "final_url": "https://github.com/luxonis/oak-hardware/tree/master/DM9098_OAK-D-S2",
+      "title": "oak-hardware/DM9098_OAK-D-S2 at master · luxonis/oak-hardware",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 940,
+      "coverage": "limited extracted content"
+    },
+    {
+      "id": "S22",
+      "url": "https://shop.luxonis.com/products/oak-d-s2",
+      "final_url": "https://shop.luxonis.com/products/oak-d-s2",
+      "title": "OAK-D S2",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 829,
+      "coverage": "limited extracted content"
+    },
+    {
+      "id": "S23",
+      "url": "https://docs.qualcomm.com/doc/80-80022-15B/topic/qairt-install.html?product=895724676033554725&facet=AI%20Developer%20Workflow&version=2.0-rc3#qairt-install",
+      "final_url": "https://docs.qualcomm.com/doc/80-80022-15B/topic/qairt-install.html?product=895724676033554725&facet=AI%20Developer%20Workflow&version=2.0-rc3#qairt-install",
+      "title": "Install Qualcomm AI Runtime SDK - AI Developer Workflow - Qualcomm® Linux Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 5101,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S24",
+      "url": "https://docs.qualcomm.com/doc/80-63442-10/topic/index_QNN.html",
+      "final_url": "https://docs.qualcomm.com/nav/home/index_QNN.html?product=924033590759186372",
+      "title": "⌂ - Qualcomm AI Runtime (QAIRT) SDK - Qualcomm® AI Runtime SDK (QAIRT) Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 149,
+      "coverage": "login-gated"
+    },
+    {
+      "id": "S25",
+      "url": "https://github.com/luxonis/depthai-core",
+      "final_url": "https://github.com/luxonis/depthai-core",
+      "title": "GitHub - luxonis/depthai-core: DepthAI C++ Library",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 17617,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S26",
+      "url": "https://docs.luxonis.com/software/depthai/manual-install/",
+      "final_url": "https://docs.luxonis.com/software/depthai/manual-install/",
+      "title": "Manual DepthAI installation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 14266,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S27",
+      "url": "https://bluez.readthedocs.io/en/latest/gatt-api/",
+      "final_url": "https://bluez.readthedocs.io/en/latest/gatt-api/",
+      "title": "Gatt api - bluez",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 18081,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S28",
+      "url": "https://bleak.readthedocs.io/en/latest/backends/linux.html",
+      "final_url": "https://bleak.readthedocs.io/en/latest/backends/linux.html",
+      "title": "Linux backend — bleak 3.0.2 documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 7814,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S29",
+      "url": "https://github.com/luxonis/oak-hardware/tree/master/DM9098_OAK-D-S2/Mechanical",
+      "final_url": "https://github.com/luxonis/oak-hardware/tree/master/DM9098_OAK-D-S2/Mechanical",
+      "title": "oak-hardware/DM9098_OAK-D-S2/Mechanical at master · luxonis/oak-hardware",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 596,
+      "coverage": "limited extracted content"
+    },
+    {
+      "id": "S30",
+      "url": "https://github.com/luxonis/oak-hardware/tree/master/DM9098_OAK-D-S2/3D_Models",
+      "final_url": "https://github.com/luxonis/oak-hardware/tree/master/DM9098_OAK-D-S2/3D_Models",
+      "title": "oak-hardware/DM9098_OAK-D-S2/3D_Models at master · luxonis/oak-hardware",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 596,
+      "coverage": "limited extracted content"
+    },
+    {
+      "id": "S31",
+      "url": "https://docs.qualcomm.com/doc/80-80022-15B/topic/qairt-setup.html?product=895724676033554725&facet=AI%20Developer%20Workflow&version=2.0-rc3",
+      "final_url": "https://docs.qualcomm.com/doc/80-80022-15B/topic/qairt-setup.html?product=895724676033554725&facet=AI%20Developer%20Workflow&version=2.0-rc3",
+      "title": "Set up Qualcomm AI Runtime SDK - AI Developer Workflow - Qualcomm® Linux Documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 4527,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S32",
+      "url": "https://www.qualcomm.com/internet-of-things/products/iq8-series/iq-8275",
+      "final_url": "https://www.qualcomm.com/internet-of-things/products/iq8-series/iq-8275",
+      "title": "IQ-8275",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 9513,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S33",
+      "url": "https://docs.luxonis.com/hardware/platform/rvc/rvc2/",
+      "final_url": "https://docs.luxonis.com/hardware/platform/rvc/rvc2/",
+      "title": "Robotics Vision Core 2",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 5658,
+      "coverage": "extracted primary text; figures not inspected"
+    },
+    {
+      "id": "S34",
+      "url": "https://bleak.readthedocs.io/en/latest/installation.html",
+      "final_url": "https://bleak.readthedocs.io/en/latest/installation.html",
+      "title": "Installation — bleak 3.0.2 documentation",
+      "checked_on": "2026-11-03",
+      "method": "TinyFish fetch_content",
+      "retrieved_characters": 898,
+      "coverage": "limited extracted content"
+    }
+  ],
+  "retrieval_errors": [
+    {
+      "url": "https://aihub.qualcomm.com/jobs/jgnzxrjkg",
+      "error": "page_not_found",
+      "status": 404
+    },
+    {
+      "url": "https://www.bluez.org/",
+      "error": "target_unreachable"
+    }
+  ],
+  "retrieval_notes": [
+    "Multiple URLs used fetch_content; batch_create/batch_status were not exposed. No website automation ran.",
+    "Full source text was read transiently; linked PDFs/drawings require independent visual verification.",
+    "Optional manufacturer STL download was not executed: automatic permission review timed out. CAD fit is not claimed."
+  ]
+}

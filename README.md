@@ -8,6 +8,13 @@ reliability calibration, ten scenario families, baseline sweeps and feature abla
 See the [measured report](results/research_engine/REPORT.md) and [exact methods](docs/RESEARCH_ENGINE_METHODS.md).
 Stage 3 is not validated for deployment: simpler rules outperform it on some timing outcomes.
 
+## Edge deployment track
+
+Start with the [compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md) and
+[integration plan](docs/deployment/INTEGRATION_PLAN.md). Product specifications are
+separate from physical verification; the current board datasheet body-separation
+requirement blocks a validated chest-mounted design. Research code remains unchanged.
+
 ## Current manuscript and literature review
 
 The [LaTeX research draft](manuscript/latex/main.tex) reports the measured synthetic

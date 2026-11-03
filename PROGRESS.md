@@ -1,5 +1,14 @@
 # Progress — spatial research engine and Phase 0 history
 
+## Qualcomm deployment track — Phase A (2026-11-03)
+
+Completed official-document compatibility research and an integration plan separate
+from the research engine. No physical compatibility is established. Current Arduino
+datasheet body-separation instructions block chest mounting pending clarification;
+Debian availability, Bluetooth version and power tables contain source conflicts.
+The matrix identifies runtime, DepthAI ABI/USB and BLE bench gates. Remaining phases
+are designs or software-only work until hardware is available and measured.
+
 ## Literature and manuscript extension (2026-11-03)
 
 Completed a structured rapid scoping review with 21 detailed paper records (20

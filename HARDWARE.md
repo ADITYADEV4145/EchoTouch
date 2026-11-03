@@ -1,5 +1,12 @@
 # Hardware evidence and feasibility gates
 
+**Current product-specific review (2026-11-03):** see
+[deployment compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md). The current
+Arduino datasheet specifies at least 20 cm device-to-user separation: chest mounting
+is blocked pending clarification/integration assessment. The expanded matrix also
+records conflicting OS, Bluetooth and input-power details. Historical notes below
+do not override current manufacturer instructions.
+
 Checked 2026-11-02 using official documents. These are vendor specifications, not
 EchoTouch measurements. No connected-device inspection or electrical validation was performed.
 
