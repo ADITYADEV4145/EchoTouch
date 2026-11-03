@@ -6,8 +6,9 @@ Completed official-document compatibility research and an integration plan separ
 from the research engine. No physical compatibility is established. Current Arduino
 datasheet body-separation instructions block chest mounting pending clarification;
 Debian availability, Bluetooth version and power tables contain source conflicts.
-The matrix identifies runtime, DepthAI ABI/USB and BLE bench gates. Remaining phases
-are designs or software-only work until hardware is available and measured.
+The matrix identifies runtime, DepthAI ABI/USB and BLE bench gates. Phase B compute allocation and Phase C optimization/measurement protocols are
+documented. These are designs, not validated runtime or model results; paired
+accuracy, latency, memory, power and thermal experiments remain unperformed.
 
 ## Literature and manuscript extension (2026-11-03)
 
