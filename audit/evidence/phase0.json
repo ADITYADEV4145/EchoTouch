@@ -1,0 +1,64 @@
+{
+  "generated_at_utc": "2026-11-03T07:32:19.622876+00:00",
+  "cases": {
+    "approach": {
+      "frames": 60,
+      "alerts": 40,
+      "status": 0,
+      "scheduler_median_ns": 1000.0,
+      "scheduler_p95_ns": 1592.2999999999995,
+      "report_sha256": "743907e1be4abd2fb9728d0d2338367bf38ea4575dd63ebeb5e65400f86dc263"
+    },
+    "retreat": {
+      "frames": 60,
+      "alerts": 21,
+      "status": 0,
+      "scheduler_median_ns": 459.0,
+      "scheduler_p95_ns": 1389.5999999999992,
+      "report_sha256": "b69c800a4fb9bcd46be54123914c6f50973ae0815f6fae27c1e1c4524bc0309b"
+    },
+    "empty": {
+      "frames": 60,
+      "alerts": 0,
+      "status": 0,
+      "scheduler_median_ns": 458.0,
+      "scheduler_p95_ns": 641.699999999999,
+      "report_sha256": "cc21aed51ebbc5676d7ca60fbe3493f8c0b7283d330c8d1e401f278ce3dd6c61"
+    },
+    "multiple": {
+      "frames": 60,
+      "alerts": 61,
+      "status": 0,
+      "scheduler_median_ns": 1000.0,
+      "scheduler_p95_ns": 1588.1499999999999,
+      "report_sha256": "cbee7c1d65d3674e0ebee8199a8f13b11af51f4638dd5d8e56e722275603a342"
+    },
+    "dropout": {
+      "frames": 60,
+      "alerts": 0,
+      "status": 1,
+      "scheduler_median_ns": 250.0,
+      "scheduler_p95_ns": 383.2999999999995,
+      "report_sha256": "92915608b76a10d0354b76f593bd7375012da38b8d5d0483e790f362eefe8463"
+    },
+    "noisy": {
+      "frames": 60,
+      "alerts": 41,
+      "status": 0,
+      "scheduler_median_ns": 1000.0,
+      "scheduler_p95_ns": 1691.9999999999986,
+      "report_sha256": "9644b1fc5366d38956055bc4803a0976561b20a44f27586b381bedc31c385c76"
+    },
+    "replay": {
+      "frames": 60,
+      "alerts": 61,
+      "status": 0,
+      "scheduler_median_ns": 1000.0,
+      "scheduler_p95_ns": 1591.3499999999995,
+      "report_sha256": "92e2a6dfff7584afb6697ab25d77b066005f707032dae1e991115828de41feb2"
+    }
+  },
+  "lock_sha256": "a5070380ca8b408ec80cf3e946c6d03781a89dd90b7c21abe3bf23317f05cb9a",
+  "interpretation": "Synthetic contract verification only; no measured assistive benefit.",
+  "audit_note": "Software fixture/replay verification only; generated in temporary directory; archived originals unchanged."
+}

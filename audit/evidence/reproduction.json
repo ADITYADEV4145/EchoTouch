@@ -1,0 +1,30 @@
+{
+  "audited_commit": "0e42db363b13fcf4f29020bd0212daa48952d1a8",
+  "kind": "same-implementation computational replication, not independent method validation",
+  "sequences": 200,
+  "runs": 4200,
+  "variants": 21,
+  "environment": {
+    "python": "3.12.9",
+    "numpy": "2.5.4",
+    "platform": "macOS-26.5-arm64-arm-64bit"
+  },
+  "non_timing_metric_rows_identical": true,
+  "analysis_tables_non_timing_identical": {
+    "heldout_summary.csv": true,
+    "family_summary.csv": true,
+    "calibration_summary.csv": true,
+    "heldout_family_calibration.csv": true,
+    "paired_template_intervals.csv": true
+  },
+  "deterministic_artifact_hashes_identical": {
+    "inputs.jsonl.gz": true,
+    "annotations.jsonl.gz": true,
+    "calibrator.json": true,
+    "effective_configs.json": true
+  },
+  "frozen_research_files_unchanged": true,
+  "figures_regenerated": true,
+  "figure_limit": "figure data/tables repeat; no PDF metadata or visual identity assertion",
+  "timing_limit": "new wall timings vary; original measurements and hashes retained"
+}

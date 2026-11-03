@@ -12,3 +12,4 @@ manuscript/latex/build/
 .tex-cache/
 tmp/pdfs/
 deployment/local/
+audit/local/

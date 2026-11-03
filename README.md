@@ -8,6 +8,13 @@ reliability calibration, ten scenario families, baseline sweeps and feature abla
 See the [measured report](results/research_engine/REPORT.md) and [exact methods](docs/RESEARCH_ENGINE_METHODS.md).
 Stage 3 is not validated for deployment: simpler rules outperform it on some timing outcomes.
 
+## Current audit
+
+The [prioritized audit](docs/audit/2026-11-03_AUDIT.md) identifies readiness blockers
+and reproduced interface/freshness gaps. [Audit tools and evidence](audit/README.md)
+repeat the 4200-run study without changing original results. These checks are not
+independent human review or physical-device validation.
+
 ## Edge deployment track
 
 Start with the [compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md) and

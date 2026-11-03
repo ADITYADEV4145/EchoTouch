@@ -1,5 +1,17 @@
 # Progress — spatial research engine and Phase 0 history
 
+## Research/engineering audit (2026-11-03)
+
+Audited baseline 0e42db3 with source inspection, synthetic adversarial probes and
+primary-source rechecks. Reproduced 4200 runs and all checked non-timing metrics/
+analysis tables in a separate ignored output directory; original evidence is intact.
+129 local tests, Ruff, offline lock and installed-package checks pass. Read-only
+GitHub records now verify both baseline workflows, including Python 3.11–3.14.
+The report distinguishes critical physical-integration gates from high/medium
+method/interface gaps; malformed motion flags and delayed ACK freshness gaps are
+reproduced, not fixed. No code/config/result was altered to improve findings.
+This same-assistant audit is not independent human review. See docs/audit/ and audit/.
+
 ## Qualcomm deployment track — Phase A (2026-11-03)
 
 Completed official-document compatibility research and an integration plan separate

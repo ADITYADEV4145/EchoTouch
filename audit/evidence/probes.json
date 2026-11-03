@@ -1,0 +1,155 @@
+{
+  "audited_commit": "0e42db363b13fcf4f29020bd0212daa48952d1a8",
+  "kind": "software audit observations, not physical hardware tests",
+  "motion_flag": {
+    "evidence": "software reproduction with malformed synthetic input",
+    "outcomes": {
+      "False": {
+        "ttc_s": null,
+        "score": 0.2838125
+      },
+      "'false'": {
+        "ttc_s": 2.4000000000000004,
+        "score": 0.4168125
+      }
+    },
+    "non_boolean_reliability_accepted": true
+  },
+  "invalid_id": {
+    "track_accepted_numeric_id": true,
+    "downstream_failure": "invalid cue sector, IDs or urgency"
+  },
+  "health_transition": {
+    "first_health": "sensor_unknown",
+    "empty_tracks_health": "sensor_recovered",
+    "interpretation": "global recovery inferred from empty detections; no independent recovery evidence"
+  },
+  "delayed_ack": {
+    "evidence": "virtual-clock callback-stall reproduction, not physical timing",
+    "ack_received_ms": 260,
+    "source_ttl_ms": 250,
+    "ack_timeout_ms": 100,
+    "accepted": true,
+    "host_armed": true,
+    "host_closed": false,
+    "wrist_logically_active": true,
+    "interpretation": "ACK handler checks packet TTL but not stale source or elapsed ACK timeout"
+  },
+  "early_warning": {
+    "evidence": "handcrafted synthetic endpoint fixture",
+    "cue_ms_before_onset": 100,
+    "metrics": {
+      "hazards": 1,
+      "detected": 0,
+      "missed": 1,
+      "deadline_misses": 1,
+      "cues": 1,
+      "true_cues": 0,
+      "false_cues": 1,
+      "redundant_cues": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "alerts_per_min": 20.0,
+      "mean_latency_s": null,
+      "motor_duty": 0.012500000000000002
+    },
+    "interpretation": "active-interval definition rejects early warnings; utility is unvalidated"
+  },
+  "context_ablation": {
+    "no_context_ttc_in_camera_motion": null,
+    "no_context_ttc_in_unknown": 2.4000000000000004,
+    "interpretation": "camera-motion context guard survives the named context ablation"
+  },
+  "depth_outlier": {
+    "evidence": "toy registered depth array, not stereo-camera validation",
+    "before": [
+      {
+        "sector": 0,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      },
+      {
+        "sector": 1,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      },
+      {
+        "sector": 2,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      },
+      {
+        "sector": 3,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      }
+    ],
+    "after": [
+      {
+        "sector": 0,
+        "distance_m": 0.05,
+        "valid_fraction": 1.0
+      },
+      {
+        "sector": 1,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      },
+      {
+        "sector": 2,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      },
+      {
+        "sector": 3,
+        "distance_m": 3.0,
+        "valid_fraction": 1.0
+      }
+    ],
+    "interpretation": "one valid-depth outlier dominates minimum; frozen Frame arrays remain mutable"
+  },
+  "integrity_under_python_optimization": {
+    "evidence": "integrity-check test on disposable copy; numeric results unmodified",
+    "normal_returncode": 1,
+    "normal_rejected_hash": true,
+    "optimized_returncode": 0,
+    "optimized_stdout": "Prepared 21 verified literature entries and checked manuscript result table"
+  },
+  "archive": {
+    "files": 106,
+    "internally_invalid": [],
+    "different_from_current_tree": [
+      "ARCHITECTURE.md",
+      "DECISIONS.md",
+      "HARDWARE.md",
+      "LIMITATIONS.md",
+      "PROGRESS.md",
+      "README.md"
+    ],
+    "includes_deployment": false,
+    "interpretation": "valid historical research snapshot, not complete current deployment package"
+  },
+  "corpus": {
+    "sequences": 200,
+    "bad_motion_flags_in_archived_corpus": 0,
+    "unique_hash_per_sequence": true,
+    "heldout_hazards_by_family": {
+      "stationary": 10,
+      "approaching": 10,
+      "crossing": 10,
+      "crowded": 10,
+      "sparse": 0,
+      "poor_depth": 10,
+      "partial_occlusion": 10,
+      "intermittent": 10,
+      "camera_motion": 0,
+      "sensor_failure": 10
+    },
+    "heldout_health_transitions_excluded_from_cue_rate": {
+      "A": 20,
+      "B": 20,
+      "C": 226
+    }
+  },
+  "frozen_research_files_unchanged": true
+}

@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-11-03",
+  "method": "TinyFish fetch_content; targeted source recheck, not a systematic review",
+  "sources": [
+    {
+      "url": "https://www.frontiersin.org/journals/ict/articles/10.3389/fict.2017.00023/full",
+      "title": "Frontiers | Obstacle Detection Display for Visually Impaired: Coding of Direction, Distance, and Height on a Vibrotactile Waist Band",
+      "coverage": "retrieved primary text; no independent human extraction"
+    },
+    {
+      "url": "https://arxiv.org/html/2604.20210v2",
+      "title": "Vibrotactile Preference Learning: Uncertainty-AwarePreference Learning for Personalized Vibration Feedback",
+      "coverage": "retrieved primary text; no independent human extraction"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-025-58085-x",
+      "title": "A wearable obstacle avoidance device for visually impaired individuals with cross-modal learning - Nature Communications",
+      "coverage": "retrieved primary text; no independent human extraction"
+    },
+    {
+      "url": "https://docs.arduino.cc/resources/datasheets/ABX00181-datasheet.pdf",
+      "title": "localhost:8123/ABX00181/dvfrc-datasheet.html",
+      "coverage": "retrieved primary text; no independent human extraction"
+    }
+  ],
+  "retrieval_errors": [],
+  "additional_query": "assistive navigation haptic feedback adaptive priority uncertainty alert scheduling tactile obstacle filtering",
+  "search_scope_limit": "One supplementary search plus selected closest sources; absence of a retrieved match is not evidence of novelty."
+}
