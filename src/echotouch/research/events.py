@@ -22,8 +22,10 @@ class Track:
     motion_reliable: bool = True
 
     def __post_init__(self) -> None:
-        if not self.track_id or not self.category:
-            raise ValueError("track ID and category cannot be empty")
+        if not all(isinstance(value, str) and value for value in (self.track_id, self.category)):
+            raise ValueError("track ID and category must be nonempty strings")
+        if type(self.motion_reliable) is not bool:
+            raise ValueError("motion_reliable must be an explicit boolean")
         if len(self.position_m) != 2 or not all(map(math.isfinite, self.position_m)):
             raise ValueError("position must be finite (right, forward) meters")
         if self.position_m[1] <= 0:
@@ -52,12 +54,14 @@ class Snapshot:
     timestamp_s: float
     tracks: tuple[Track, ...]
     context: str = "unknown"
-    sensor_ok: bool = True
+    # None means no independent health assertion, not confirmed recovery. A true
+    # value must come from the acquisition/quality boundary for this timestamp.
+    sensor_ok: bool | None = None
 
     def __post_init__(self) -> None:
         finite(self.timestamp_s, "timestamp")
-        if type(self.sensor_ok) is not bool:
-            raise ValueError("sensor_ok must be an explicit boolean")
+        if self.sensor_ok is not None and type(self.sensor_ok) is not bool:
+            raise ValueError("sensor_ok must be an explicit boolean or None (unverified)")
         if self.context not in {"unknown", "sparse", "crowded", "camera_motion"}:
             raise ValueError("unsupported context")
         ids = [t.track_id for t in self.tracks]

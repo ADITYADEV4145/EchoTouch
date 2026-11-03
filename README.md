@@ -8,6 +8,14 @@ reliability calibration, ten scenario families, baseline sweeps and feature abla
 See the [measured report](results/research_engine/REPORT.md) and [exact methods](docs/RESEARCH_ENGINE_METHODS.md).
 Stage 3 is not validated for deployment: simpler rules outperform it on some timing outcomes.
 
+## Phase 2 development
+
+[Phase 2 plan](docs/PHASE2_PLAN.md) retains the submitted hardware and proposes a
+removable upper-cane enclosure, with no mounting compliance claim. The four audited
+correctness fixes pass their [Phase 2A acceptance checks](docs/phase2/PHASE2A_REPORT.md).
+Historical results and manuscript tables remain tied to their original implementation.
+New work stays local pending explicit push approval.
+
 ## Current audit
 
 The [prioritized audit](docs/audit/2026-11-03_AUDIT.md) identifies readiness blockers
@@ -20,7 +28,8 @@ independent human review or physical-device validation.
 Start with the [compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md) and
 [integration plan](docs/deployment/INTEGRATION_PLAN.md). Product specifications are
 separate from physical verification; the current board datasheet body-separation
-requirement blocks a validated chest-mounted design. Research code remains unchanged. The [isolated deployment prototype](deployment/README.md)
+requirement remains an integration gate for the proposed cane configuration. The
+historical research evidence is preserved. The [isolated deployment prototype](deployment/README.md)
 includes a tested virtual wristband protocol and an unrun hardware-test ledger.
 
 ## Current manuscript and literature review

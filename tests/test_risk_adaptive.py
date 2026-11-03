@@ -86,7 +86,7 @@ def test_sensor_failure_and_recovery_shared_all_algorithms():
         failed = scheduler.step(Snapshot(0, (t(),), sensor_ok=False))
         assert failed.health == "sensor_unknown"
         assert not failed.cues
-        recovered = scheduler.step(Snapshot(1, (t(now=1),)))
+        recovered = scheduler.step(Snapshot(1, (t(now=1),), sensor_ok=True))
         assert recovered.health == "sensor_recovered"
         assert recovered.cues
 

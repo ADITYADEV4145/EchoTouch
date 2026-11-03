@@ -279,6 +279,7 @@ def test_wrong_and_late_ack_and_single_pending():
     with pytest.raises(RuntimeError):
         host.prepare(Op.HEARTBEAT, 3)
     assert not host.acknowledge(ack.pack(), 50)
+    assert host.closed and not host.armed
     stop = host.tick(50)
     assert Command.unpack(stop).op == Op.STOP
 

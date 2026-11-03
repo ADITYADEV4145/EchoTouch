@@ -4,9 +4,12 @@ This script never reruns experiments or changes their artifacts. Run from any di
 with the locked EchoTouch Python environment.
 """
 
+import argparse
 import csv
 import hashlib
 import json
+import re
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -38,7 +41,39 @@ def read_csv(path: Path) -> list[dict]:
         return list(csv.DictReader(stream))
 
 
+def require(condition: bool, message: str) -> None:
+    if not condition:
+        raise ValueError(message)
+
+
+def measured_source_digest(root: Path, ref: str | None = None) -> str:
+    """Verify historical implementation without claiming it is the current source."""
+    digest = hashlib.sha256()
+    if ref is None:
+        for path in sorted([*root.glob("src/**/*.py"), *root.glob("scripts/*.py")]):
+            digest.update(str(path.relative_to(root)).encode())
+            digest.update(path.read_bytes())
+    else:
+        require(re.fullmatch(r"[0-9a-f]{40}", ref) is not None, "use a full measured commit SHA")
+        names = subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", ref, "--", "src", "scripts"],
+            cwd=root,
+            text=True,
+        ).splitlines()
+        names = sorted(
+            p for p in names if p.endswith(".py") and (p.startswith("src/") or p.count("/") == 1)
+        )
+        require(bool(names), "no measured sources in commit")
+        for name in names:
+            digest.update(name.encode())
+            digest.update(subprocess.check_output(["git", "show", f"{ref}:{name}"], cwd=root))
+    return digest.hexdigest()
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--measured-source-ref", help="full historical implementation commit SHA")
+    args = parser.parse_args()
     records = json.loads((REVIEW / "literature_register.json").read_text())["records"]
     required = {
         "id",
@@ -58,7 +93,7 @@ def main() -> None:
         "limitations",
         "relevance",
     }
-    assert len({r["id"] for r in records}) == len(records)
+    require(len({r["id"] for r in records}) == len(records), "duplicate literature IDs")
     PAPER.mkdir(exist_ok=True)
     (PAPER / "generated").mkdir(exist_ok=True)
     details, matrix, bibliography, bibtex = [], [], [], []
@@ -73,9 +108,9 @@ def main() -> None:
         ]
     )
     for r in records:
-        assert required <= r.keys(), r["id"]
-        assert r["url"].startswith("https://"), r["id"]
-        assert all(r[key] for key in required), r["id"]
+        require(required <= r.keys(), r["id"])
+        require(r["url"].startswith("https://"), r["id"])
+        require(all(r[key] for key in required), r["id"])
         authors = "; ".join(r["authors"])
         reference = f"{authors} ({r['year']}). {r['title']}. {r['venue']}"
         for key, label in (("volume", "vol."), ("issue", "issue"), ("pages", "pages/article")):
@@ -182,18 +217,23 @@ def main() -> None:
     for manifest in ("provenance.json", "analysis_provenance.json"):
         evidence = json.loads((RESULTS / manifest).read_text())
         for name, expected in evidence["artifacts"].items():
-            assert hashlib.sha256((RESULTS / name).read_bytes()).hexdigest() == expected, name
+            require(hashlib.sha256((RESULTS / name).read_bytes()).hexdigest() == expected, name)
     measurement = json.loads((RESULTS / "provenance.json").read_text())
-    source = hashlib.sha256()
-    for path in sorted([*ROOT.glob("src/**/*.py"), *ROOT.glob("scripts/*.py")]):
-        source.update(str(path.relative_to(ROOT)).encode())
-        source.update(path.read_bytes())
-    assert source.hexdigest() == measurement["source_sha256"], "measured source changed"
-    assert (
-        hashlib.sha256((ROOT / "uv.lock").read_bytes()).hexdigest() == measurement["lock_sha256"]
-    ), "measured dependency lock changed"
+    require(
+        measured_source_digest(ROOT, args.measured_source_ref) == measurement["source_sha256"],
+        "measured source changed; explicitly select the historical measured commit",
+    )
+    lock_bytes = (
+        subprocess.check_output(["git", "show", f"{args.measured_source_ref}:uv.lock"], cwd=ROOT)
+        if args.measured_source_ref
+        else (ROOT / "uv.lock").read_bytes()
+    )
+    require(
+        hashlib.sha256(lock_bytes).hexdigest() == measurement["lock_sha256"],
+        "measured dependency lock changed",
+    )
     for image in (PAPER / "images").glob("*.pdf"):
-        assert image.read_bytes() == (RESULTS / "figures" / image.name).read_bytes(), image.name
+        require(image.read_bytes() == (RESULTS / "figures" / image.name).read_bytes(), image.name)
     summary = {r["system"]: r for r in read_csv(RESULTS / "heldout_summary.csv")}
     table = [
         r"\begin{tabular}{lrrrrrr}",
@@ -248,7 +288,8 @@ def main() -> None:
         json.dumps(provenance, indent=2) + "\n"
     )
     print(
-        f"Prepared {len(records)} verified literature entries and checked manuscript result table"
+        f"Prepared {len(records)} verified literature entries and checked historical manuscript "
+        f"result table; measured source: {args.measured_source_ref or 'current tree'}"
     )
 
 

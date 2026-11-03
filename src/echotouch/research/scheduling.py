@@ -95,15 +95,20 @@ class EventScheduler:
             else {}
         )
         healthy = (
-            snapshot.sensor_ok
+            snapshot.sensor_ok is not False
             and (bool(fresh) or not snapshot.tracks)
             and all(r.usable for r in risks.values())
         )
+        # Object quality can invalidate health, but disappearance or good detections
+        # cannot establish source recovery. Only an independent assertion can clear
+        # the unknown latch; a validated healthy empty scene is a legitimate recovery.
+        if not self.previous_health and snapshot.sensor_ok is not True:
+            healthy = False
         health = None
         if healthy != self.previous_health:
             health = "sensor_recovered" if healthy else "sensor_unknown"
         self.previous_health = healthy
-        if not snapshot.sensor_ok:
+        if snapshot.sensor_ok is False:
             self.pending.clear()
             self.active.clear()
             decisions.extend(Decision(now, t.track_id, "sensor_unreliable") for t in fresh)

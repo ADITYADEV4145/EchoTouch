@@ -1,5 +1,6 @@
 """Execute and verify Phase 0 fixtures; preserve actual raw reports, no hazard claims."""
 
+import argparse
 import hashlib
 import json
 import subprocess
@@ -13,13 +14,18 @@ OUTPUT = ROOT / "results" / "phase0"
 
 
 def main() -> None:
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    output = parser.parse_args().output
+    if output.resolve() == OUTPUT.resolve():
+        parser.error("historical results are read-only; specify --output results/local/<new-run>")
+    output.mkdir(parents=True, exist_ok=False)
     summary = {"generated_at_utc": datetime.now(UTC).isoformat(), "cases": {}}
     expected = {"approach": 40, "retreat": 21, "empty": 0, "multiple": 61, "dropout": 0}
     with tempfile.TemporaryDirectory() as temporary:
         recording = Path(temporary) / "scene.npz"
         for name in (*expected, "noisy", "replay"):
-            path = OUTPUT / f"{name}.json"
+            path = output / f"{name}.json"
             command = [
                 sys.executable,
                 "-m",
@@ -43,7 +49,7 @@ def main() -> None:
                 assert report["status_count"] == 1
                 assert len(report["pulses"]) == 8
             if name == "replay":
-                original = json.loads((OUTPUT / "multiple.json").read_text())
+                original = json.loads((output / "multiple.json").read_text())
                 for field in ("alerts", "status", "pulses", "input_sha256"):
                     assert report[field] == original[field], field
             summary["cases"][name] = {
@@ -58,7 +64,7 @@ def main() -> None:
     summary["interpretation"] = (
         "Synthetic contract verification only; no measured assistive benefit."
     )
-    (OUTPUT / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    (output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2))
 
 

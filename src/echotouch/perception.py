@@ -1,4 +1,4 @@
-"""Interpretable depth reduction only; no detector, tracking or calibrated uncertainty."""
+"""Spatially supported depth reduction; no detector or calibrated uncertainty."""
 
 from dataclasses import dataclass
 
@@ -27,6 +27,24 @@ def observe(frame: Frame, config: Config) -> tuple[Observation, ...]:
             & (frame.confidence[:, indices] >= config.min_confidence)
         )
         coverage = float(valid.mean())
-        distance = float(depth[valid].min()) if coverage >= config.min_valid_fraction else None
+        distance = None
+        if coverage >= config.min_valid_fraction:
+            # Only compare within this sector; never borrow support across an alert
+            # direction. Padding contributes no valid samples, including at edges.
+            values = np.where(valid, depth, np.nan)
+            windows = np.lib.stride_tricks.sliding_window_view(
+                np.pad(values, 1, constant_values=np.nan), (3, 3)
+            )
+            tolerance = np.maximum(config.depth_support_tolerance_m, 0.05 * np.abs(values))
+            with np.errstate(invalid="ignore"):
+                supported = (
+                    np.sum(
+                        np.abs(windows - values[..., None, None]) <= tolerance[..., None, None],
+                        axis=(-2, -1),
+                    )
+                    >= config.depth_support_pixels
+                ) & valid
+            if np.any(supported):
+                distance = float(values[supported].min())
         observations.append(Observation(sector, distance, coverage))
     return tuple(observations)

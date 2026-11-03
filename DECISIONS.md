@@ -1,5 +1,19 @@
 # Decisions
 
+Phase 2A, 2026-11-03:
+
+- Preserve historical experiments/manuscript exports; verify their measured source
+  by full Git SHA after implementation changes. Replay checks now require fresh
+  output paths. New results are versioned separately.
+- Reject nonboolean motion flags and nonstring IDs/categories at the boundary.
+- Latch unknown health until independently asserted recovery; omitted health is None.
+- Require local depth support before using a sector minimum; document thin-object loss.
+- Check source/ACK expiry inside ACK callbacks and retain one pending STOP on closure.
+- Treat upper-cane mounting as the new proposal, retain the submitted hardware, and
+  make no unapproved controller substitution or assumed IMU addition.
+- The new Phase 2 directive overrides automatic push instructions. Commit completed
+  phases locally under the configured user identity; do not push without approval.
+
 Research-engine extension, 2026-11-02:
 
 11. Preserve Phase 0 and add typed metric-event A/B/C. No claim of real perception,

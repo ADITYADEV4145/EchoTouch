@@ -1,5 +1,10 @@
 # Architecture and contracts
 
+Phase 2 starts from the audited implementation. The proposed physical mounting is
+now an upper-cane removable enclosure, not a validated chest badge. Hardware quantities
+and submitted boards remain fixed; no motion sensor or wrist controller is assumed.
+See [Phase 2 acceptance](docs/PHASE2_PLAN.md) and [correctness report](docs/phase2/PHASE2A_REPORT.md).
+
 The separate [deployment architecture](docs/deployment/ARCHITECTURE.md) allocates
 OAK, Linux CPU, optional Qualcomm inference and wrist firmware responsibilities.
 It is a gated bench design; no adapter changes the working research path.
@@ -53,8 +58,10 @@ as read-only while processing. No implicit cross-thread ownership is provided.
 
 Four contiguous horizontal column groups have nearly equal width. In each group,
 finite positive depth with confidence ≥0.5 is eligible. At least 50% eligible pixels
-are required by default. The minimum eligible depth is used, intentionally sensitive
-to small obstacles and outliers. This reduces each sector to `Observation(sector,
+are required by default. Since Phase 2A the minimum must also have three
+depth-consistent pixels in a same-sector 3×3 neighborhood. Tolerance is max(0.05 m,
+5% of depth). This rejects isolated near pixels but can miss sub-support obstacles.
+The archived Phase 0 used the unrestricted minimum. This reduces each sector to `Observation(sector,
 distance_m|None, valid_fraction)`. It is not an object detector or a bearing estimator.
 
 Every valid sector at distance ≤2m produces a proximity event on every input frame.
@@ -71,6 +78,12 @@ Status patterns can overlap proximity patterns; they have no arbitration, acknow
 or recognition evidence. Already emitted pulses finish even when a sensor recovers.
 
 ## Future boundaries (design only)
+
+Since Phase 2A, `Snapshot.sensor_ok=None` means no independent source assertion.
+An unknown health state only recovers on explicit true health plus usable fresh
+observations when present. Detection disappearance alone never establishes recovery.
+The virtual host checks ACK and source deadlines at ACK admission and queues a STOP
+on closure; physical stop delivery remains unimplemented and unverified.
 
 Track message: ID, timestamp, position/bearing convention, velocity, covariance,
 depth validity, confidence and last-seen time. Risk candidate: track ID, urgency,

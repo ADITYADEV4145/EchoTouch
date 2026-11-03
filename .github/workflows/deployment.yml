@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: astral-sh/setup-uv@v6
         with:
           version: '0.10.2'
@@ -19,4 +21,4 @@ jobs:
       - run: uv run --frozen --all-extras ruff format --check deployment
       - run: uv run --frozen --all-extras python -m deployment.demo --output deployment/local/ci-trace.json
       - run: uv run --frozen --all-extras python -m deployment.bench validate --ledger deployment/results/hardware_not_run.json
-      - run: uv run --frozen --all-extras python manuscript/tools/prepare_sources.py
+      - run: uv run --frozen --all-extras python manuscript/tools/prepare_sources.py --measured-source-ref 0e42db363b13fcf4f29020bd0212daa48952d1a8

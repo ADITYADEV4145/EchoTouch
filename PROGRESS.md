@@ -1,5 +1,20 @@
 # Progress — spatial research engine and Phase 0 history
 
+## Phase 2A correctness (2026-11-03)
+
+Completed four scoped fixes after 23 failing regression cases (four controls passed):
+strict motion/ID fields, deadline-aware ACK admission with queued STOP, explicit
+source-health recovery, and local support for sector depth. Complete suite: 158 pass;
+Ruff, offline lock and dependencies pass. Seven Phase 0 replay checks pass in fresh
+output. Full 4200-run CI-equivalent replay has equal non-timing metrics; transport
+normal-case trace matches. Historical artifacts remain unchanged. Depth reduction
+640×480 local CPU median/p95 21.154/22.221 ms excludes inference and is not target
+hardware evidence. See docs/phase2/PHASE2A_REPORT.md for tests, measurements and limits.
+
+New user directive supersedes chest mounting with a proposed upper-cane enclosure,
+retains submitted hardware/quantities, prohibits unapproved additions and pushes.
+No mounting, radio, motor, cane or human validation exists. Proceed to 2B incrementally.
+
 ## Research/engineering audit (2026-11-03)
 
 Audited baseline 0e42db3 with source inspection, synthetic adversarial probes and

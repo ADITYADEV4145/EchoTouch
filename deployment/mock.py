@@ -323,6 +323,7 @@ class Host:
         self.pending: Pending | None = None
         self.armed = False
         self.closed = False
+        self.stop_pending: bytes | None = None
 
     def _time(self, now: int) -> None:
         if type(now) is not int or now < self.now:
@@ -331,6 +332,8 @@ class Host:
 
     def observe(self, now: int) -> None:
         self._time(now)
+        if self.last_source_ms is not None and not self._fresh(now) and not self.closed:
+            self.stop_pending = self.shutdown(now)
         self.last_source_ms = now
 
     def _fresh(self, now: int) -> bool:
@@ -371,8 +374,22 @@ class Host:
 
     def acknowledge(self, payload: bytes, now: int) -> bool:
         self._time(now)
-        ack = Acknowledgment.unpack(payload)
+        if self.closed:
+            return False
         pending = self.pending
+        if not self._fresh(now) or (
+            pending is not None
+            and (
+                future_ms(pending.command.expires_ms, now + self.offset) <= 0
+                or now - pending.sent_ms >= self.ack_timeout_ms
+            )
+        ):
+            # An incoming callback must not depend on tick having run on time.
+            # Queue one STOP for the transport loop; rejection alone cannot stop
+            # an already-actuating remote wrist.
+            self.stop_pending = self.shutdown(now)
+            return False
+        ack = Acknowledgment.unpack(payload)
         if (
             pending is None
             or ack.session != self.session
@@ -387,6 +404,9 @@ class Host:
 
     def tick(self, now: int) -> bytes | None:
         self._time(now)
+        if self.stop_pending is not None:
+            payload, self.stop_pending = self.stop_pending, None
+            return payload
         if self.closed:
             return None
         pending = self.pending

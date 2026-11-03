@@ -1,5 +1,14 @@
 # Current limitations
 
+Phase 2A corrects the audited motion-flag, ACK-admission, recovery-evidence and
+isolated-depth defects in software. Historical results describe the earlier source;
+see [behavioral changes](docs/phase2/PHASE2A_REPORT.md). Spatial support can miss
+one/two-pixel obstacles and cannot reject every depth cluster. Explicit source-health
+assertions still require a trustworthy acquisition implementation. Queued STOP is
+not physical delivery or actuation evidence. The proposed upper-cane mount needs
+radio separation, motion, optical, weight, thermal and mobility verification; it
+does not inherit validation from a chest-mounted concept.
+
 - All reported evaluation is synthetic. No real recordings, user study, measured
   hardware power, actual tactile recognition or assistive benefit is established.
 - The event engine receives oracle IDs/categories/context and noisy velocities

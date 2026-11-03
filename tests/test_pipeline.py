@@ -45,9 +45,9 @@ def test_low_confidence_and_coverage():
     assert observe(f, Config(min_valid_fraction=0.5))[0].distance_m is None
 
 
-def test_minimum_depth_does_not_average_away_small_obstacle():
+def test_supported_depth_does_not_average_away_small_obstacle():
     f = frame()
-    f.depth_m[0, 0] = 0.4
+    f.depth_m[:3, 0] = 0.4
     assert observe(f, Config())[0].distance_m == pytest.approx(0.4)
 
 

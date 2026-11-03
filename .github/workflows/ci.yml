@@ -17,6 +17,6 @@ jobs:
       - run: uv run --frozen --all-extras ruff check .
       - run: uv run --frozen --all-extras ruff format --check .
       - run: uv run --frozen --all-extras echotouch-demo --output results/local/ci-demo.json
-      - run: uv run --frozen --all-extras python scripts/verify_phase0.py
+      - run: uv run --frozen --all-extras python scripts/verify_phase0.py --output results/local/phase0-ci
       - run: uv run --frozen --all-extras python scripts/evaluate_research.py --output results/local/research-ci
       - run: uv run --frozen --all-extras python scripts/analyze_research.py --output results/local/research-ci
