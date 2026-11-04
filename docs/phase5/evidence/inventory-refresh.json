@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-03",
+  "starting_commit": "d9b1906",
+  "current_host": {
+    "os": "Darwin",
+    "release": "25.5.0",
+    "architecture": "arm64",
+    "python": "3.12.9",
+    "usb": [],
+    "errors": []
+  },
+  "current_adb_devices": [],
+  "device_availability": "User will connect in lab tomorrow; not currently detected",
+  "historical_phase4": {
+    "tests": 245,
+    "matched_runs": 1170,
+    "calibration_runs": 1560,
+    "deployment_fallback_enabled": false,
+    "frames": 30,
+    "states": {
+      "degraded_camera_body_alignment_unverified": 27,
+      "degraded_wrist_rate_limited": 3
+    },
+    "motion_states": {
+      "initializing": 1,
+      "supported": 29
+    },
+    "guidance": "unavailable; body alignment/ground not verified",
+    "target_board_tested": false
+  },
+  "artifact_sha256": {
+    "docs/phase4/evidence/tests.txt": "94c8f6d8a0ceeb1defde661505ed7c35b506c4c841cc409f29eb2f9dc56c6a1c",
+    "results/phase4_regression_v3/summary.json": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f",
+    "results/phase4_calibration_v2/summary.json": "347836bca4efced5abc9de5dd6bcdb53493b53dc9d79e412a1a0699f3668ce73",
+    "results/phase4_recorded_v7/summary.json": "b578307c417ce1fd1e2c5b443b08af02bc048ed532f233a70e0032cdf7de29a2"
+  },
+  "physical_actions": []
+}

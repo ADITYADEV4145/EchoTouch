@@ -285,3 +285,14 @@ Hardware integration, sustained actual streams/registration, MCU bridge/electric
 cutoff, independent labels and power/thermal/mechanical work remain. Full handoff:
 docs/phase5/SOFTWARE_HANDOFF.md. Latest AGENTS instructions authorize commits/sync
 using the configured human identity; earlier no-commit notes are historical.
+
+## Phase 5A inventory refresh and lab preparation (2026-11-03)
+
+Rechecked Phase4 artifacts against the new directive. Their reported counts are
+supported, but the no-commit status is historical: d9b1906 already synchronized
+the software/evidence. New HARDWARE_INVENTORY, COMPATIBILITY_MATRIX and
+BRINGUP_CHECKLIST distinguish prior device tests from current access. Fresh
+unsandboxed USB scan and ADB list contain no test devices; user will reconnect in
+the lab tomorrow. Exact PCB revisions, firmware, complete driver quantity and
+physical power remain unverified. New directive text stops during Phase5B; remaining
+sections requested. No circuit, image, MCU firmware or physical output changed.
