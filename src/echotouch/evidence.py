@@ -12,7 +12,13 @@ def freeze_package(output):
     paths = {
         p for pattern in ("**/*.py", "**/*.html") for p in package.glob(pattern) if p.is_file()
     }
-    for directory in (root / "deployment/phase5", root / "phase5", root / "configs/phase6"):
+    for directory in (
+        root / "deployment/phase5",
+        root / "phase5",
+        root / "configs/phase6",
+        root / "configs/phase7",
+        root / "phase7",
+    ):
         if directory.exists():
             paths.update(
                 p

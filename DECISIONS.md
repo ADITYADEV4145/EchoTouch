@@ -116,3 +116,15 @@ one buffer delivered about19.2 FPS, versus about30.1 with two and30.1 with four;
 request two. Property setters remain advisory. Preserve the unsuccessful bulk-pipe
 run and do not attribute its FPS shortfall to IPC alone. Explicit recording has
 frame/byte bounds and no default image retention. RGB-only never arms the UNO.
+
+## Phase 7 provider, tracking and failure evidence
+
+Use explicit installed provider discovery, checksum/tensor verification and no
+implicit accelerator claim. Actual target has CPU/Azure, no QNN. Keep Nano1 as
+reference; expose Nano2 as a measured profile after matched-input comparison with
+Nano/Tiny. Do not enable quantization without compatible weights and independent
+accuracy/calibration data. Reuse Tracker through depth-unavailable observations
+rather than replace metric tracking. Treat flow, association and confirmation as
+uncalibrated diagnostics. Actual Tiny deadline failure revealed capture-success
+CLI reporting; final status now distinguishes unavailable inference and exits
+nonzero while capture can continue. Preserve zero-confirmation live results.

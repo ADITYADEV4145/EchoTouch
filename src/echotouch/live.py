@@ -2,6 +2,7 @@
 
 import json
 import threading
+import time
 from dataclasses import asdict
 from enum import Enum
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -19,6 +20,7 @@ from echotouch.sensors.transport import LatestObservations  # noqa: F401 — com
 from echotouch.spatial_runtime import SpatialRuntime
 from echotouch.tactile import Preferences, VirtualWrist, dispatch
 from echotouch.vision.contracts import CameraMotion
+from echotouch.vision.rgb_scene import RGBScene
 from echotouch.web.template import dashboard_template
 
 
@@ -73,6 +75,7 @@ class LivePipeline:
         self.wrists = {k: VirtualWrist(self.preferences) for k in "ABC"}
         self.previous = -1.0
         self.epoch = None
+        self.rgb_scene = RGBScene()
 
     def _degraded(self, now, reason, detections=()):
         systems = {}
@@ -122,12 +125,19 @@ class LivePipeline:
         self.previous = now
         detections = ()
         inference_start = perf_counter_ns()
+        perception_status = "ok" if self.detector is not None else "detector_disabled"
         if observation.rgb is not None and self.detector is not None:
-            detections = self.detector.detect(observation.rgb.image)
+            try:
+                if hasattr(self.detector, "frame_context"):
+                    self.detector.frame_context(observation.rgb.sequence, observation.rgb.image)
+                detections = self.detector.detect(observation.rgb.image)
+            except Exception as exc:
+                perception_status = f"inference_unavailable:{type(exc).__name__}: {exc}"
+        inference_finished = time.monotonic()
         detector_ns = perf_counter_ns() - inference_start
-        reason = observation.status
+        reason = observation.status if perception_status == "ok" else perception_status
         frame = None
-        if self.registration:
+        if self.registration and perception_status in ("ok", "detector_disabled"):
             try:
                 frame = self.registration.frame(observation)
             except ValueError as exc:
@@ -143,7 +153,8 @@ class LivePipeline:
             {"detector_total_ns": detector_ns, "pipeline_compute_ns": row["pipeline_ns"]}
         )
         actual = getattr(self.detector, "detector", None)
-        row["timing_ns"].update(getattr(actual, "last_timings", {}))
+        if perception_status == "ok":
+            row["timing_ns"].update(getattr(actual, "last_timings", {}))
         row["image"] = "/rgb.jpg"
         row["sensor_status"] = observation.status
         row["pairing"] = observation.pairing
@@ -153,6 +164,20 @@ class LivePipeline:
             "available_camera_relative" if frame is not None else "abstained"
         )
         row["physical_output"] = False
+        if observation.rgb is not None:
+            provenance = getattr(self.detector, "provenance", {})
+            try:
+                row["perception"] = self.rgb_scene.update(
+                    observation, detections, provenance, perception_status, inference_finished
+                )
+            except Exception as exc:
+                reason = f"rgb_analysis_unavailable:{type(exc).__name__}: {exc}"
+                row["perception"] = self.rgb_scene.unavailable(observation, provenance, reason)
+            row["timing_ns"].update(self.rgb_scene.last_timings)
+            if perception_status == "ok":
+                row["timing_ns"].update(getattr(self.detector, "last_timings", {}))
+        row["pipeline_ns"] = perf_counter_ns() - start
+        row["timing_ns"]["pipeline_compute_ns"] = row["pipeline_ns"]
         return row
 
     def offline(self, frame, camera):

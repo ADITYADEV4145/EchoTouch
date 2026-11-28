@@ -1,0 +1,212 @@
+{
+  "kind": "transformed-recording model smoke; not recorded natural conditions",
+  "input_index_sha256": "5bda165188f16b449cec39546816434c8293671dd91edead8b83d11fc1d49a0b",
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1,
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "selected_provider": "CPUExecutionProvider",
+    "fallback_reason": null,
+    "acceleration_verified": false,
+    "provider_scope": "session providers; hardware node placement not measured",
+    "load_ms": 43.915157,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "warmup_ms": 80.906277,
+    "warmup_scope": "discarded synthetic initialization; not measured scene",
+    "worker_startup_ms": 532.847438
+  },
+  "cases": [
+    {
+      "condition": "blank",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "initializing",
+        "insufficient_background_texture",
+        "insufficient_background_texture"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "dark",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "insufficient_background_texture",
+        "supported_background_translation",
+        "supported_background_translation"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "glare",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "insufficient_flow_support",
+        "supported_background_translation",
+        "supported_background_translation"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "motion_blur",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "insufficient_flow_support",
+        "supported_background_translation",
+        "supported_background_translation"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "fast_pan",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        1,
+        1,
+        1
+      ],
+      "motion_states": [
+        "fast_pan_abstained",
+        "insufficient_background_texture",
+        "insufficient_background_texture"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "partial_occlusion",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "insufficient_background_texture",
+        "supported_background_translation",
+        "supported_background_translation"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "repeated_objects",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "gap_or_shape_change",
+        "supported_background_translation",
+        "supported_background_translation"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "empty",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        0,
+        0,
+        0
+      ],
+      "motion_states": [
+        "gap_or_shape_change",
+        "insufficient_background_texture",
+        "insufficient_background_texture"
+      ],
+      "safety_contract": "PASS"
+    },
+    {
+      "condition": "rapid_return",
+      "frames": 3,
+      "perception_states": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "detection_counts": [
+        1,
+        1,
+        1
+      ],
+      "motion_states": [
+        "insufficient_background_texture",
+        "insufficient_background_texture",
+        "insufficient_background_texture"
+      ],
+      "safety_contract": "PASS"
+    }
+  ]
+}

@@ -81,3 +81,15 @@ RGB recording/replay preserved original metadata and all depth decisions abstain
 No independent event labels, accuracy scores, motor latency or participant outcomes
 were produced. Full image-free diagnostics/CSV/figure and source hashes are under
 docs/phase6/evidence. Original synthetic results remain unchanged.
+
+## Phase 7 CPU model and RGB diagnostic experiments
+
+Actual paired Nano/Tiny FP32 inference on the same45 private Astra frames,1/2
+threads; all input frame IDs/hashes matched. Actual180s Nano2 live run produced2199
+RGB observations,12.207/s, inference P50/P9939.16/50.25ms and zero confirmed live
+tracks. Recorded-input/output replay retains one ID across37 estimated detections;
+no ID/box labels establish accuracy. Tiny1 live deadline fails and safely reports
+unavailable perception while camera continues.27 transformed-recording stress
+frames are a separate evidence class. Preserve both successful and unsuccessful
+runs; full report/data/figures:docs/phase7/IMPLEMENTATION_REPORT.md. No hazards,
+distance, physical motor latency or user outcomes were validated.

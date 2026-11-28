@@ -148,3 +148,16 @@ shared dashboard. Faults discard queued frames and invalidate stale display stat
 No parallel application or additional acquisition queue is introduced. Observation
 input_kind distinguishes live and recorded RGB; missing depth forces distance
 abstention and suppresses all UNO arm/pattern commands from RGB-only processing.
+
+## Phase 7 RGB perception boundary
+
+The existing YOLOX416 decoder and conservative Tracker are reused. A persistent
+inference process owns its model session, with a bounded shared pixel slot and
+one request in flight. Runtime faults terminate that worker, export unavailable
+perception and leave Phase6 acquisition independent. The new RGB v1 diagnostic
+observation is additive to LivePipeline rows. Its Tracker receives BoxObservation
+with no metric position, so image-space identities never enter the metric hazard
+scene. A separate background-flow diagnostic exposes uncertain pixel motion;
+distance/metric velocity/TTC remain null. Existing registered RGB-D tracking,
+scene memory and A/B/C scheduling are preserved. The optional shared dashboard
+shows diagnostics; headless mode performs no image encoding.

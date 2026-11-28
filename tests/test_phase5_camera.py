@@ -167,6 +167,17 @@ def test_depth_loss_clears_scene_history():
     assert not pipeline.runtime.perception.tracker.states
 
 
+def test_registered_preview_without_detector_retains_depth_processing():
+    rgb, depth = samples()
+    obs = Observation(
+        rgb, depth, 1, "rgb_depth_unregistered", "host_arrival_close_exposure_unverified", 0
+    )
+    row = LivePipeline(registration=calibration()).process(obs)
+    assert row["distance_decisions"] == "available_camera_relative"
+    assert row["scene"]["regions"] and not row["scene"]["objects"]
+    assert row["depth_available"] and not row["physical_output"]
+
+
 def test_bounded_latest_and_late_inference_discard():
     import time
 

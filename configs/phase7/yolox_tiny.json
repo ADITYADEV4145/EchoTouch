@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "model_id": "YOLOX-Tiny-ONNX-release-0.1.1rc0",
+  "path": "data/phase7/yolox_tiny.onnx",
+  "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+  "provider": "CPUExecutionProvider",
+  "allow_cpu_fallback": false,
+  "threads": 1,
+  "threshold": 0.3,
+  "load_timeout_s": 15,
+  "inference_timeout_s": 0.2
+}

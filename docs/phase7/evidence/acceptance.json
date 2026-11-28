@@ -1,0 +1,72 @@
+[
+  {
+    "gate": "real_rgb_to_model",
+    "status": "PASS",
+    "evidence": "Actual board sustained run,105-frame interim smoke and81-frame final persistent release"
+  },
+  {
+    "gate": "structured_existing_interfaces",
+    "status": "PASS",
+    "evidence": "Additive typed RGB v1; existing metric pipeline/schedulers preserved"
+  },
+  {
+    "gate": "actual_recording_tracking",
+    "status": "PASS",
+    "evidence": "Functionality:37 detections under one ID; no independent identity accuracy"
+  },
+  {
+    "gate": "edge_case_coverage",
+    "status": "PASS",
+    "evidence": "Injected faults and27 actual-model transformed-recording frames; no natural-condition accuracy claim"
+  },
+  {
+    "gate": "target_performance",
+    "status": "PASS",
+    "evidence": "Four matched45-frame cases and180s live run"
+  },
+  {
+    "gate": "no_fabricated_metrics",
+    "status": "PASS",
+    "evidence": "Null metric fields and empty metric scene for every verified RGB row"
+  },
+  {
+    "gate": "physical_output_gated",
+    "status": "PASS",
+    "evidence": "Software inhibition only; no physical motor verification"
+  },
+  {
+    "gate": "phase6_regression",
+    "status": "PASS",
+    "evidence": "Inherited tests and two actual camera tests pass"
+  },
+  {
+    "gate": "actual_inference_loss",
+    "status": "PASS",
+    "evidence": "Owned inference worker killed; camera continues"
+  },
+  {
+    "gate": "accelerated_execution",
+    "status": "NOT TESTED",
+    "evidence": "QNN unavailable; CPU used; Azure presence is not NPU evidence"
+  },
+  {
+    "gate": "quantization",
+    "status": "NOT TESTED",
+    "evidence": "No quantized model/calibration/accuracy validation"
+  },
+  {
+    "gate": "real_system_oom_endurance",
+    "status": "NOT TESTED",
+    "evidence": "MemoryError injection/worker death and180s run do not qualify whole-system OOM or endurance"
+  },
+  {
+    "gate": "independent_identity_motion_accuracy",
+    "status": "NOT TESTED",
+    "evidence": "No independent labels; live confirmation0"
+  },
+  {
+    "gate": "depth_physical_motors_participants",
+    "status": "NOT TESTED",
+    "evidence": "Unresolved separate hardware and research gates"
+  }
+]

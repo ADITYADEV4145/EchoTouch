@@ -1,0 +1,11 @@
+{
+  "release_directory": "/home/arduino/projects/EchoTouch-phase7-1700924dce20",
+  "source_digest": "1700924dce208376367d07ae6bab400663e20681ada5e7c0c9f1c8e523649346",
+  "source_archive_sha256": "cbeacfa98d2aac9b8ccdb3765e06fa344537ad92e6050e3e8ddc25cd2a94f602",
+  "environment": "Explicit symlink to existing /home/arduino/projects/EchoTouch/.venv; no environment upgrade",
+  "frames": 81,
+  "perception_success": true,
+  "physical_output": false,
+  "startup_enabled": false,
+  "original_checkout_modified": false
+}

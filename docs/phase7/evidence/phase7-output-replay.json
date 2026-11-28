@@ -1,0 +1,38 @@
+{
+  "recording": {
+    "dataset": "live Astra Pro or explicitly selected offline replay",
+    "license": "private laboratory capture; no independent labels",
+    "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence"
+  },
+  "model": {
+    "model_id": "recorded-output",
+    "selected_provider": "replay",
+    "ground_truth": false
+  },
+  "source_sha256": "612e63c4f024d439062e2334f114c90b7504be81f3867d5e8cb087651f1f5bf4",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "offline-virtual",
+  "physical_output": false,
+  "frames": 45,
+  "rgb_detections": 37,
+  "depth_frames": 0,
+  "states": {
+    "rgb_only_depth_unavailable": 45
+  },
+  "perception_states": {
+    "ok": 45
+  },
+  "errors": [],
+  "initialization_ms": 42.58016,
+  "duration_s": 0.5303058800000144,
+  "throughput_fps": 84.85668686155012,
+  "queue_drops": 0,
+  "queue_drop_percent": 0.0,
+  "process_peak_rss_raw": 60460,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 268.39227202232064,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}

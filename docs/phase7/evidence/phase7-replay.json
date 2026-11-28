@@ -1,0 +1,59 @@
+{
+  "recording": {
+    "dataset": "live Astra Pro or explicitly selected offline replay",
+    "license": "private laboratory capture; no independent labels",
+    "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence"
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1,
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "selected_provider": "CPUExecutionProvider",
+    "fallback_reason": null,
+    "acceleration_verified": false,
+    "provider_scope": "session providers; hardware node placement not measured",
+    "load_ms": 43.773842,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "warmup_ms": 108.20581,
+    "warmup_scope": "discarded synthetic initialization; not measured scene",
+    "worker_startup_ms": 484.591417
+  },
+  "source_sha256": "612e63c4f024d439062e2334f114c90b7504be81f3867d5e8cb087651f1f5bf4",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "offline-virtual",
+  "physical_output": false,
+  "frames": 45,
+  "rgb_detections": 37,
+  "depth_frames": 0,
+  "states": {
+    "rgb_only_depth_unavailable": 45
+  },
+  "perception_states": {
+    "ok": 45
+  },
+  "errors": [],
+  "initialization_ms": 528.863538,
+  "duration_s": 4.386315340001602,
+  "throughput_fps": 10.259180316931698,
+  "queue_drops": 0,
+  "queue_drop_percent": 0.0,
+  "process_peak_rss_raw": 61680,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 45.19444787568046,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}

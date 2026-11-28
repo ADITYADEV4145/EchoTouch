@@ -1,0 +1,5 @@
+{
+  "error": "RuntimeError",
+  "message": "RuntimeError: provider QNNExecutionProvider unavailable; installed=['AzureExecutionProvider', 'CPUExecutionProvider']",
+  "physical_output": false
+}

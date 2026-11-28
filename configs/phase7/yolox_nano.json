@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+  "path": "data/phase3/yolox_nano.onnx",
+  "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "provider": "CPUExecutionProvider",
+  "allow_cpu_fallback": false,
+  "threads": 1,
+  "threshold": 0.3,
+  "load_timeout_s": 15,
+  "inference_timeout_s": 0.2
+}

@@ -325,3 +325,40 @@ docs/phase6/IMPLEMENTATION_REPORT.md; reproduction:docs/phase6/BRINGUP.md.
 Actual depth/registration, MCU/electrical/physical motors/BLE, accelerator,
 power/thermal/endurance/CAD and participant evaluation remain open. Phase6
 validates the RGB acquisition/virtual-processing scope, not the complete wearable.
+
+## Phase 7 — real RGB inference, image tracking and faults (2026-11-27–28)
+
+Local295-test baseline rerun. Extended existing YOLOX adapter, Tracker/BoxObservation,
+LivePipeline/run and dashboard; retained metric scene/schedulers and Phase6 capture.
+Added explicit provider/config/checksum/contracts, bounded persistent inference
+process, replay output alignment, RGB v1 schema, conservative image tracking and
+separate relative image-flow diagnostics. RGB metrics remain null; physical output
+is disabled. Model failure degrades perception while camera acquisition continues.
+
+Final315 local tests pass (3 real-device skips);313 board tests pass (5 hardware/
+optional-TUM skips). Two actual camera tests and one actual inference-worker-loss
+test pass separately. Lint/format/JS syntax, Phase0 and1170 historical runs pass.
+No models, private RGB or private detection traces are committed.
+
+Actual board CPU/Azure providers only, no QNN. Matched45-frame Nano/Tiny tests:
+Nano1/2 inference median65.68/38.84ms; Tiny1/2 median239.05/133.37ms. Actual
+Nano2 live180s:2199 observations,12.207/s; inference P50/P9939.16/50.25ms,
+no camera/inference faults, bounded queue with3152 application drops. One real
+recorded identity spans37 estimated detections, but live run has zero confirmed
+tracks and no independent accuracy labels. Interim105-frame live
+smoke passes; final persistent release processes81 frames after compatibility fixes. Tiny1 deadline failure preserved and corrected CLI now exits2 with
+perception_success false; capture continues. Unavailable QNN request fails explicitly.
+27 actual-model transformed-recording stress frames keep safety gates; not natural
+condition accuracy tests. Memory/thermal telemetry is finite and unqualified.
+
+Implementation, source/evidence manifests, acceptance gates, limitations and exact
+commands:docs/phase7/IMPLEMENTATION_REPORT.md, MODELS.md and REPRODUCE.md.
+Depth/registration, physical electronics, QNN/quantization, independent annotations,
+endurance and participant validation remain open. Original board checkout untouched;
+no owned inference/camera processes remain.
+
+Phase7 final compatibility review restores detector-free registered preview and
+omits stale inference timing on failed rows. Final315 local /313 board tests pass.
+Persistent release: /home/arduino/projects/EchoTouch-phase7-1700924dce20, source
+digest1700924dce208376367d07ae6bab400663e20681ada5e7c0c9f1c8e523649346.
+Its81-frame real RGB smoke passes; startup remains manual, physical output disabled.

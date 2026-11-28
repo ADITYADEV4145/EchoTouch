@@ -17,22 +17,21 @@ from pathlib import Path
 import numpy as np
 
 from echotouch.camera import arguments, settings, source
-from echotouch.edge.runtime import TimedDetector
 from echotouch.evidence import freeze_package
 from echotouch.live import (
     Dashboard,
-    DetectorDeadline,
     LatestObservations,
     LivePipeline,
     json_default,
 )
 from echotouch.sensors.orbbec import Observation, Registration, Sample
 from echotouch.sensors.recording import replay
-from echotouch.sensors.stream import RGBStream
+from echotouch.sensors.stream import RGBStream, process_usage
 from echotouch.tactile import Preferences
 from echotouch.uno import AdbJSONTransport, UnoClient
-from echotouch.vision.detector import YoloXNano
+from echotouch.vision.backend import IsolatedDetector, ModelConfig, ReplayDetector
 from echotouch.vision.recording import PNGRecording
+from echotouch.vision.telemetry import thermal_snapshot
 
 MODEL_SHA = "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
 
@@ -53,15 +52,38 @@ def _run(args, detector_enabled=True):
         algorithm = getattr(args, "algorithm", "C")
         detector = None
         model = {}
-        if detector_enabled:
-            actual = YoloXNano(args.model, MODEL_SHA)
-            model = actual.provenance
-            timed = TimedDetector(actual)
-            warm_start = time.perf_counter_ns()
-            timed.detect(np.zeros((416, 416, 3), np.uint8))
-            model["warmup_ms"] = (time.perf_counter_ns() - warm_start) / 1e6
-            model["warmup_scope"] = "discarded synthetic initialization input; not a measured scene"
-            detector = DetectorDeadline(timed)
+        replay_outputs = getattr(args, "detection_replay", None)
+        if replay_outputs:
+            if getattr(args, "mode", None) != "offline-virtual" or not getattr(
+                args, "observation_recording", None
+            ):
+                raise ValueError("detection replay requires offline observation recording")
+            replay_log = resources.enter_context(replay_outputs.open())
+            detector = ReplayDetector(json.loads(line)["perception"] for line in replay_log)
+            model = detector.provenance
+        elif detector_enabled:
+            config = (
+                ModelConfig.load(args.model_config)
+                if getattr(args, "model_config", None)
+                else ModelConfig(path=str(args.model))
+            )
+            overrides = {
+                name: getattr(args, option)
+                for option, name in (
+                    ("provider", "provider"),
+                    ("inference_threads", "threads"),
+                    ("inference_timeout", "inference_timeout_s"),
+                )
+                if getattr(args, option, None) is not None
+            }
+            if getattr(args, "allow_cpu_fallback", False):
+                overrides["allow_cpu_fallback"] = True
+            from dataclasses import replace
+
+            config = replace(config, **overrides)
+            detector = IsolatedDetector(config)
+            resources.callback(detector.close)
+            model = detector.provenance
         preferences = Preferences(notifications_per_minute=getattr(args, "budget", 30))
         registration = (
             Registration.load(args.calibration) if getattr(args, "calibration", None) else None
@@ -155,6 +177,8 @@ def _run(args, detector_enabled=True):
         detections = 0
         depth_frames = 0
         statuses = defaultdict(int)
+        perception_statuses = defaultdict(int)
+        last_perception_status = "no_observations"
         start_wall = time.monotonic()
         cpu = resource.getrusage(resource.RUSAGE_SELF)
         init_ns = time.perf_counter_ns() - startup
@@ -193,9 +217,13 @@ def _run(args, detector_enabled=True):
                         if managed:
                             now = time.monotonic()
                             if now >= next_diagnostic:
-                                diagnostics.write(
-                                    json.dumps(camera.snapshot(), allow_nan=False) + "\n"
+                                diagnostic = camera.snapshot()
+                                proc = getattr(detector, "process", None)
+                                diagnostic["inference_worker"] = (
+                                    process_usage(proc.pid) if proc and proc.is_alive() else None
                                 )
+                                diagnostic["thermal"] = thermal_snapshot()
+                                diagnostics.write(json.dumps(diagnostic, allow_nan=False) + "\n")
                                 diagnostics.flush()
                                 next_diagnostic = now + getattr(args, "diagnostic_interval", 1)
                             try:
@@ -243,6 +271,10 @@ def _run(args, detector_enabled=True):
                             continue
                         raise TimeoutError("post-perception source deadline")
                     row["timing_ns"]["camera_acquisition_ns"] = acquisition_ns
+                    if not offline:
+                        row["timing_ns"]["input_to_observation_ns"] = int(
+                            (time.monotonic() - min(stamps)) * 1e9
+                        )
                     row["uno"] = {"status": "not_connected", "physical_output": False}
                     if node and observation.depth is not None:
                         command_start = time.perf_counter_ns()
@@ -272,12 +304,16 @@ def _run(args, detector_enabled=True):
                             "frame_id": observation.rgb.sequence,
                             "depth_available": False,
                         }
+                    if "perception" in row:
+                        row["perception"]["camera_diagnostics"] = row.get("camera")
                     row["timing_ns"]["end_to_end_software_ns"] = (
                         time.perf_counter_ns() - compute_start
                     )
                     row["selected_scheduler"] = algorithm
                     for stage, ns in row["timing_ns"].items():
                         timings[stage].append(ns / 1e6)
+                    last_perception_status = row.get("perception", {}).get("status", "legacy")
+                    perception_statuses[last_perception_status] += 1
                     frames += 1
                     detections += len(row["detections"])
                     depth_frames += observation.depth is not None
@@ -294,6 +330,12 @@ def _run(args, detector_enabled=True):
                     }
                     if managed:
                         metrics["camera"] = camera.snapshot()
+                    if detector is not None:
+                        proc = getattr(detector, "process", None)
+                        metrics["inference_worker"] = (
+                            process_usage(proc.pid) if proc and proc.is_alive() else None
+                        )
+                        metrics["perception_status"] = row.get("perception", {}).get("status")
                     dashboard.update(observation, row, metrics)
                     trace.write(json.dumps(row, default=json_default, allow_nan=False) + "\n")
                     trace.flush()
@@ -304,6 +346,8 @@ def _run(args, detector_enabled=True):
             if node:
                 with node_lock:
                     node.close()
+            if detector:
+                detector.close()
             if camera:
                 camera.close()
                 if managed:
@@ -335,6 +379,9 @@ def _run(args, detector_enabled=True):
             rgb_detections=detections,
             depth_frames=depth_frames,
             states=dict(statuses),
+            perception_states=dict(perception_statuses),
+            perception_status=last_perception_status,
+            perception_success=(last_perception_status in ("ok", "legacy")) if detector else None,
             errors=errors,
             initialization_ms=init_ns / 1e6,
             duration_s=duration,
@@ -390,6 +437,12 @@ def main():
     parser.add_argument("--calibration", type=Path)
     parser.add_argument("--record", action="store_true")
     parser.add_argument("--model", type=Path, default=Path("data/phase3/yolox_nano.onnx"))
+    parser.add_argument("--detection-replay", type=Path)
+    parser.add_argument("--model-config", type=Path)
+    parser.add_argument("--provider")
+    parser.add_argument("--allow-cpu-fallback", action="store_true")
+    parser.add_argument("--inference-threads", type=int)
+    parser.add_argument("--inference-timeout", type=float)
     parser.add_argument("--algorithm", choices=list("ABC"), default="C")
     parser.add_argument("--budget", type=int, default=30)
     parser.add_argument("--adb", type=Path)
@@ -401,7 +454,7 @@ def main():
     except (ValueError, TypeError) as exc:
         parser.error(str(exc))
     report = run(args)
-    if report["errors"]:
+    if report["errors"] or not report["frames"] or report.get("perception_success") is False:
         raise SystemExit(2)
 
 

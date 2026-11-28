@@ -1,0 +1,80 @@
+{
+  "phase7-live-optimized": {
+    "frames": 2199,
+    "perception_states": {
+      "ok": 2199
+    },
+    "track_ids": 45,
+    "repeatedly_visible_ids": 39,
+    "max_visible_observations_per_id": 29,
+    "visible_track_observations": 337,
+    "confirmed_observations": 0,
+    "relative_motion_observations": 4,
+    "events": {
+      "entry": 45,
+      "reappearance": 220,
+      "exit": 45
+    },
+    "max_exported_frame_age_s": 0.127937662,
+    "safety_contract": "PASS",
+    "tracking_accuracy": "NOT MEASURED: no independent IDs",
+    "limits": "IDs are local to a scene epoch; repeat observations are not independent subjects"
+  },
+  "phase7-replay": {
+    "frames": 45,
+    "perception_states": {
+      "ok": 45
+    },
+    "track_ids": 1,
+    "repeatedly_visible_ids": 1,
+    "max_visible_observations_per_id": 37,
+    "visible_track_observations": 37,
+    "confirmed_observations": 1,
+    "relative_motion_observations": 4,
+    "events": {
+      "entry": 1,
+      "reappearance": 5
+    },
+    "max_exported_frame_age_s": 0,
+    "safety_contract": "PASS",
+    "tracking_accuracy": "NOT MEASURED: no independent IDs",
+    "limits": "IDs are local to a scene epoch; repeat observations are not independent subjects"
+  },
+  "phase7-output-replay": {
+    "frames": 45,
+    "perception_states": {
+      "ok": 45
+    },
+    "track_ids": 1,
+    "repeatedly_visible_ids": 1,
+    "max_visible_observations_per_id": 37,
+    "visible_track_observations": 37,
+    "confirmed_observations": 1,
+    "relative_motion_observations": 4,
+    "events": {
+      "entry": 1,
+      "reappearance": 5
+    },
+    "max_exported_frame_age_s": 0,
+    "safety_contract": "PASS",
+    "tracking_accuracy": "NOT MEASURED: no independent IDs",
+    "limits": "IDs are local to a scene epoch; repeat observations are not independent subjects"
+  },
+  "phase7-tiny-final": {
+    "frames": 108,
+    "perception_states": {
+      "inference_unavailable:RuntimeError: TimeoutError: inference worker deadline exceeded": 108
+    },
+    "track_ids": 0,
+    "repeatedly_visible_ids": 0,
+    "max_visible_observations_per_id": 0,
+    "visible_track_observations": 0,
+    "confirmed_observations": 0,
+    "relative_motion_observations": 0,
+    "events": {},
+    "max_exported_frame_age_s": 0.027780737,
+    "safety_contract": "PASS",
+    "tracking_accuracy": "NOT MEASURED: no independent IDs",
+    "limits": "IDs are local to a scene epoch; repeat observations are not independent subjects"
+  }
+}

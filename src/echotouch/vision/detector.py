@@ -7,6 +7,7 @@ This adapter is independently implemented; it does not imply Qualcomm support.
 import hashlib
 import math
 from pathlib import Path
+from time import perf_counter_ns
 
 import numpy as np
 
@@ -108,20 +109,57 @@ def decode(
 
 
 class YoloXNano:
-    def __init__(self, path: Path, sha256: str, threshold: float = 0.3) -> None:
+    def __init__(
+        self,
+        path: Path,
+        sha256: str,
+        threshold: float = 0.3,
+        *,
+        provider="CPUExecutionProvider",
+        allow_cpu_fallback=False,
+        threads=1,
+    ) -> None:
         import onnxruntime as ort
 
+        start = perf_counter_ns()
         ort.disable_telemetry_events()
+        if path.stat().st_size > 64 * 1024 * 1024:
+            raise ValueError("model exceeds 64MiB deployment budget")
         if hashlib.sha256(path.read_bytes()).hexdigest() != sha256:
             raise ValueError("model SHA256 mismatch")
         if not 0 < threshold <= 1:
             raise ValueError("invalid detector threshold")
+        if type(threads) is not int or not 1 <= threads <= 8:
+            raise ValueError("inference threads must be 1..8")
+        available = ort.get_available_providers()
+        selected, fallback = provider, None
+        if provider not in available:
+            if not allow_cpu_fallback or "CPUExecutionProvider" not in available:
+                raise RuntimeError(f"provider {provider} unavailable; installed={available}")
+            selected, fallback = "CPUExecutionProvider", f"{provider} unavailable"
         options = ort.SessionOptions()
-        options.intra_op_num_threads = 1
+        options.intra_op_num_threads = threads
         options.inter_op_num_threads = 1
-        self.session = ort.InferenceSession(
-            str(path), sess_options=options, providers=["CPUExecutionProvider"]
-        )
+        if selected != "CPUExecutionProvider" and not allow_cpu_fallback:
+            options.add_session_config_entry("session.disable_cpu_ep_fallback", "1")
+        try:
+            self.session = ort.InferenceSession(
+                str(path), sess_options=options, providers=[selected]
+            )
+            if selected not in self.session.get_providers():
+                raise RuntimeError("requested provider missing from initialized session")
+        except Exception as exc:
+            if selected == "CPUExecutionProvider" or not allow_cpu_fallback:
+                raise
+            fallback = f"{selected} initialization failed: {type(exc).__name__}"
+            cpu_options = ort.SessionOptions()
+            cpu_options.intra_op_num_threads = threads
+            cpu_options.inter_op_num_threads = 1
+            self.session = ort.InferenceSession(
+                str(path), sess_options=cpu_options, providers=["CPUExecutionProvider"]
+            )
+            selected = "CPUExecutionProvider"
+        self.session.disable_fallback()
         inputs = self.session.get_inputs()
         outputs = self.session.get_outputs()
         if (
@@ -130,7 +168,11 @@ class YoloXNano:
             or inputs[0].type != "tensor(float)"
         ):
             raise ValueError("unsupported model input contract")
-        if len(outputs) != 1 or outputs[0].shape != [1, 3549, 85]:
+        if (
+            len(outputs) != 1
+            or outputs[0].shape != [1, 3549, 85]
+            or outputs[0].type != "tensor(float)"
+        ):
             raise ValueError("unsupported model output contract")
         self.input_name = inputs[0].name
         self.threshold = threshold
@@ -142,7 +184,14 @@ class YoloXNano:
             "input": "RGB→BGR, bilinear top-left letterbox114, float32 0..255 CHW",
             "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
             "score_threshold": threshold,
-            "threads": 1,
+            "threads": threads,
+            "available_providers": available,
+            "requested_provider": provider,
+            "selected_provider": selected,
+            "fallback_reason": fallback,
+            "acceleration_verified": False,
+            "provider_scope": "session providers; hardware node placement not measured",
+            "load_ms": (perf_counter_ns() - start) / 1e6,
         }
 
     def detect(self, rgb: np.ndarray) -> tuple[Detection, ...]:

@@ -101,3 +101,16 @@ safety. The driver-buffer comparison has one short run per condition and no
 randomization; it is engineering diagnosis, not a statistically validated benchmark.
 Depth opening/registration, calibrated geometry, physical motors, wearable fit,
 accelerator execution and participant benefit remain separate unvalidated gates.
+
+## Phase 7 perception qualification
+
+CPU execution is measured; QNN/NPU and quantized inference are unavailable/untested.
+The45-frame model comparison has one fixed-order run per case; no accuracy/identity
+labels or independent-subject statistics. Live tracking produced zero confirmed
+observations; persistence is not reliable identity validation. Background translation
+cannot resolve foreground dominance, rotation, zoom or parallax. Relative image
+motion supplies no calibrated metric distance, velocity or TTC. Parent RSS grew
+131072bytes in the last30 telemetry samples of the180s run; no leak-free or
+long-duration stability claim. Thermal zones are unqualified telemetry, not wearable
+thermal safety. Whole-system OOM, participant benefit, depth and physical haptics
+remain separate gates. The synthetic overlay is an illustration, not camera proof.

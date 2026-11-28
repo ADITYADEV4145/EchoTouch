@@ -1,0 +1,32 @@
+{
+  "samples": 174,
+  "interpretation": "Finite run; diagnostic samples roughly1s apart. Thermal zones are unqualified telemetry, not a temperature safety certification.",
+  "parent": {
+    "warmup": "discard first10 diagnostic samples",
+    "min_bytes": 66744320,
+    "max_bytes": 68911104,
+    "final30_min_bytes": 68780032,
+    "final30_max_bytes": 68911104,
+    "final30_delta_bytes": 131072
+  },
+  "capture": {
+    "warmup": "discard first10 diagnostic samples",
+    "min_bytes": 50343936,
+    "max_bytes": 50343936,
+    "final30_min_bytes": 50343936,
+    "final30_max_bytes": 50343936,
+    "final30_delta_bytes": 0
+  },
+  "inference": {
+    "warmup": "discard first10 diagnostic samples",
+    "min_bytes": 116322304,
+    "max_bytes": 116469760,
+    "final30_min_bytes": 116469760,
+    "final30_max_bytes": 116469760,
+    "final30_delta_bytes": 0
+  },
+  "max_reported_zone_range_c": [
+    29.92,
+    33.6
+  ]
+}

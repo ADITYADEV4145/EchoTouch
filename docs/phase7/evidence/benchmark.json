@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "input_index_sha256": "5bda165188f16b449cec39546816434c8293671dd91edead8b83d11fc1d49a0b",
+  "cases": [
+    {
+      "config": {
+        "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+        "path": "data/phase3/yolox_nano.onnx",
+        "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+        "provider": "CPUExecutionProvider",
+        "allow_cpu_fallback": false,
+        "threads": 1,
+        "threshold": 0.3,
+        "load_timeout_s": 15,
+        "inference_timeout_s": 2
+      },
+      "errors": [],
+      "machine": "Linux-6.8.0-1078-qcom-aarch64-with-glibc2.39",
+      "worker": {
+        "pid": 124862,
+        "current_rss_bytes": 113790976,
+        "peak_rss_bytes": 113790976,
+        "cpu_time_s": 5.56
+      },
+      "provenance": {
+        "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+        "model_bytes": 3659407,
+        "runtime": "1.31.1",
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+        "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+        "score_threshold": 0.3,
+        "threads": 1,
+        "available_providers": [
+          "AzureExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "requested_provider": "CPUExecutionProvider",
+        "selected_provider": "CPUExecutionProvider",
+        "fallback_reason": null,
+        "acceleration_verified": false,
+        "provider_scope": "session providers; hardware node placement not measured",
+        "load_ms": 43.328306,
+        "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+        "warmup_ms": 108.346285,
+        "warmup_scope": "discarded synthetic initialization; not measured scene",
+        "worker_startup_ms": 504.628134
+      },
+      "elapsed_s": 4.66062262700143,
+      "frames": 45,
+      "timing_ms": {
+        "inference_worker_roundtrip_ns": {
+          "p50": 76.796145,
+          "p90": 78.39155360000001,
+          "p95": 78.94435320000001,
+          "p99": 81.04270544
+        },
+        "decode_ns": {
+          "p50": 3.510919,
+          "p90": 3.6149914,
+          "p95": 3.6319597999999997,
+          "p99": 3.7265756800000003
+        },
+        "inference_ns": {
+          "p50": 65.681623,
+          "p90": 66.5270966,
+          "p95": 66.82323000000001,
+          "p99": 68.35231516
+        },
+        "pipeline_compute_ns": {
+          "p50": 79.58389,
+          "p90": 89.6890744,
+          "p95": 90.57936099999999,
+          "p99": 104.60643544000006
+        },
+        "detector_total_ns": {
+          "p50": 76.807916,
+          "p90": 78.4047304,
+          "p95": 78.9705926,
+          "p99": 81.06791152000001
+        },
+        "rgb_motion_ns": {
+          "p50": 1.511607,
+          "p90": 8.5116726,
+          "p95": 10.042299199999997,
+          "p99": 23.14351956000004
+        },
+        "rgb_tracking_ns": {
+          "p50": 0.1075,
+          "p90": 0.2817798,
+          "p95": 0.33750779999999997,
+          "p99": 0.3707772800000001
+        },
+        "preprocessing_ns": {
+          "p50": 6.1908,
+          "p90": 6.99066,
+          "p95": 7.521938199999999,
+          "p99": 7.687462200000001
+        },
+        "total_ns": {
+          "p50": 79.598786,
+          "p90": 89.758168,
+          "p95": 90.6242054,
+          "p99": 104.63885740000006
+        }
+      }
+    },
+    {
+      "config": {
+        "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+        "path": "data/phase3/yolox_nano.onnx",
+        "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+        "provider": "CPUExecutionProvider",
+        "allow_cpu_fallback": false,
+        "threads": 2,
+        "threshold": 0.3,
+        "load_timeout_s": 15,
+        "inference_timeout_s": 2
+      },
+      "errors": [],
+      "machine": "Linux-6.8.0-1078-qcom-aarch64-with-glibc2.39",
+      "worker": {
+        "pid": 124945,
+        "current_rss_bytes": 113979392,
+        "peak_rss_bytes": 113979392,
+        "cpu_time_s": 6.82
+      },
+      "provenance": {
+        "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+        "model_bytes": 3659407,
+        "runtime": "1.31.1",
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+        "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+        "score_threshold": 0.3,
+        "threads": 2,
+        "available_providers": [
+          "AzureExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "requested_provider": "CPUExecutionProvider",
+        "selected_provider": "CPUExecutionProvider",
+        "fallback_reason": null,
+        "acceleration_verified": false,
+        "provider_scope": "session providers; hardware node placement not measured",
+        "load_ms": 45.45892,
+        "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+        "warmup_ms": 116.100412,
+        "warmup_scope": "discarded synthetic initialization; not measured scene",
+        "worker_startup_ms": 494.731953
+      },
+      "elapsed_s": 4.246443435999026,
+      "frames": 45,
+      "timing_ms": {
+        "inference_worker_roundtrip_ns": {
+          "p50": 51.302484,
+          "p90": 54.2229352,
+          "p95": 57.86887379999998,
+          "p99": 63.52472056000001
+        },
+        "decode_ns": {
+          "p50": 3.447012,
+          "p90": 3.6662926,
+          "p95": 3.7836046,
+          "p99": 3.8801265600000003
+        },
+        "inference_ns": {
+          "p50": 38.835728,
+          "p90": 42.1595524,
+          "p95": 45.235671399999994,
+          "p99": 49.91743404
+        },
+        "pipeline_compute_ns": {
+          "p50": 60.841858,
+          "p90": 65.4935736,
+          "p95": 69.51936319999999,
+          "p99": 72.12705760000001
+        },
+        "detector_total_ns": {
+          "p50": 51.353733,
+          "p90": 54.2548726,
+          "p95": 57.90280139999999,
+          "p99": 63.54948056000001
+        },
+        "rgb_motion_ns": {
+          "p50": 5.189139,
+          "p90": 8.562808,
+          "p95": 9.184762599999999,
+          "p99": 10.324109080000003
+        },
+        "rgb_tracking_ns": {
+          "p50": 0.335519,
+          "p90": 0.4584242,
+          "p95": 0.47370579999999995,
+          "p99": 0.49472448
+        },
+        "preprocessing_ns": {
+          "p50": 6.131426,
+          "p90": 7.8538950000000005,
+          "p95": 8.2149348,
+          "p99": 9.378059280000004
+        },
+        "total_ns": {
+          "p50": 60.908785,
+          "p90": 65.56354160000001,
+          "p95": 69.5783946,
+          "p99": 72.23819436000001
+        }
+      }
+    },
+    {
+      "config": {
+        "model_id": "YOLOX-Tiny-ONNX-release-0.1.1rc0",
+        "path": "data/phase7/yolox_tiny.onnx",
+        "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+        "provider": "CPUExecutionProvider",
+        "allow_cpu_fallback": false,
+        "threads": 1,
+        "threshold": 0.3,
+        "load_timeout_s": 15,
+        "inference_timeout_s": 2
+      },
+      "errors": [],
+      "machine": "Linux-6.8.0-1078-qcom-aarch64-with-glibc2.39",
+      "worker": {
+        "pid": 125034,
+        "current_rss_bytes": 146202624,
+        "peak_rss_bytes": 146202624,
+        "cpu_time_s": 13.5
+      },
+      "provenance": {
+        "model_sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+        "model_bytes": 20219662,
+        "runtime": "1.31.1",
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+        "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+        "score_threshold": 0.3,
+        "threads": 1,
+        "available_providers": [
+          "AzureExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "requested_provider": "CPUExecutionProvider",
+        "selected_provider": "CPUExecutionProvider",
+        "fallback_reason": null,
+        "acceleration_verified": false,
+        "provider_scope": "session providers; hardware node placement not measured",
+        "load_ms": 81.998412,
+        "model_id": "YOLOX-Tiny-ONNX-release-0.1.1rc0",
+        "warmup_ms": 290.954212,
+        "warmup_scope": "discarded synthetic initialization; not measured scene",
+        "worker_startup_ms": 709.92539
+      },
+      "elapsed_s": 12.6934610649987,
+      "frames": 45,
+      "timing_ms": {
+        "inference_worker_roundtrip_ns": {
+          "p50": 249.554601,
+          "p90": 255.05902,
+          "p95": 255.9760362,
+          "p99": 257.39316184
+        },
+        "decode_ns": {
+          "p50": 3.321232,
+          "p90": 3.4429926,
+          "p95": 3.4751798000000003,
+          "p99": 5.302507280000007
+        },
+        "inference_ns": {
+          "p50": 239.052469,
+          "p90": 243.512563,
+          "p95": 244.5159332,
+          "p99": 245.0682086
+        },
+        "pipeline_compute_ns": {
+          "p50": 252.861823,
+          "p90": 265.105114,
+          "p95": 266.5699804,
+          "p99": 267.66492927999997
+        },
+        "detector_total_ns": {
+          "p50": 249.567101,
+          "p90": 255.0859468,
+          "p95": 255.99137000000002,
+          "p99": 257.40923664
+        },
+        "rgb_motion_ns": {
+          "p50": 2.731704,
+          "p90": 9.342553800000001,
+          "p95": 10.1872576,
+          "p99": 10.874612240000001
+        },
+        "rgb_tracking_ns": {
+          "p50": 0.033802,
+          "p90": 0.10728060000000003,
+          "p95": 0.20980139999999972,
+          "p99": 0.28235660000000007
+        },
+        "preprocessing_ns": {
+          "p50": 4.970807,
+          "p90": 7.0667118,
+          "p95": 7.405762599999999,
+          "p99": 7.83662012
+        },
+        "total_ns": {
+          "p50": 252.901301,
+          "p90": 265.157968,
+          "p95": 266.64068879999996,
+          "p99": 267.71928492
+        }
+      }
+    },
+    {
+      "config": {
+        "model_id": "YOLOX-Tiny-ONNX-release-0.1.1rc0",
+        "path": "data/phase7/yolox_tiny.onnx",
+        "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+        "provider": "CPUExecutionProvider",
+        "allow_cpu_fallback": false,
+        "threads": 2,
+        "threshold": 0.3,
+        "load_timeout_s": 15,
+        "inference_timeout_s": 2
+      },
+      "errors": [],
+      "machine": "Linux-6.8.0-1078-qcom-aarch64-with-glibc2.39",
+      "worker": {
+        "pid": 125235,
+        "current_rss_bytes": 144556032,
+        "peak_rss_bytes": 144556032,
+        "cpu_time_s": 15.5
+      },
+      "provenance": {
+        "model_sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+        "model_bytes": 20219662,
+        "runtime": "1.31.1",
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+        "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+        "score_threshold": 0.3,
+        "threads": 2,
+        "available_providers": [
+          "AzureExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "requested_provider": "CPUExecutionProvider",
+        "selected_provider": "CPUExecutionProvider",
+        "fallback_reason": null,
+        "acceleration_verified": false,
+        "provider_scope": "session providers; hardware node placement not measured",
+        "load_ms": 81.331703,
+        "model_id": "YOLOX-Tiny-ONNX-release-0.1.1rc0",
+        "warmup_ms": 229.371333,
+        "warmup_scope": "discarded synthetic initialization; not measured scene",
+        "worker_startup_ms": 653.742618
+      },
+      "elapsed_s": 8.906211835999784,
+      "frames": 45,
+      "timing_ms": {
+        "inference_worker_roundtrip_ns": {
+          "p50": 144.775482,
+          "p90": 148.57699639999998,
+          "p95": 149.5237274,
+          "p99": 153.34026356
+        },
+        "decode_ns": {
+          "p50": 3.218576,
+          "p90": 3.3090658,
+          "p95": 3.4206277999999997,
+          "p99": 4.725977080000005
+        },
+        "inference_ns": {
+          "p50": 133.370028,
+          "p90": 138.1659472,
+          "p95": 139.05355559999998,
+          "p99": 140.96760584000003
+        },
+        "pipeline_compute_ns": {
+          "p50": 156.946254,
+          "p90": 161.441843,
+          "p95": 162.1083068,
+          "p99": 166.37728412
+        },
+        "detector_total_ns": {
+          "p50": 144.900794,
+          "p90": 148.6163708,
+          "p95": 149.5646864,
+          "p99": 153.3804838
+        },
+        "rgb_motion_ns": {
+          "p50": 9.309742,
+          "p90": 10.2893728,
+          "p95": 10.573277599999999,
+          "p99": 10.89902164
+        },
+        "rgb_tracking_ns": {
+          "p50": 0.093385,
+          "p90": 0.262821,
+          "p95": 0.27783179999999996,
+          "p99": 0.29113436000000004
+        },
+        "preprocessing_ns": {
+          "p50": 4.428414,
+          "p90": 7.4994912,
+          "p95": 7.813656399999999,
+          "p99": 8.01118056
+        },
+        "total_ns": {
+          "p50": 157.002192,
+          "p90": 161.503811,
+          "p95": 162.1699726,
+          "p99": 166.43472584
+        }
+      }
+    }
+  ],
+  "limits": "45 correlated frames from one private recording; fixed case order, no accuracy labels; no statistical superiority claim"
+}

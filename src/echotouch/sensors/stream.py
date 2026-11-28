@@ -47,7 +47,8 @@ def process_usage(pid):
         rss = next(int(v.split()[1]) * 1024 for v in status.splitlines() if v.startswith("VmRSS:"))
         fields = Path(f"/proc/{pid}/stat").read_text().rsplit(")", 1)[1].split()
         cpu_s = (int(fields[11]) + int(fields[12])) / os.sysconf("SC_CLK_TCK")
-        return {"pid": pid, "current_rss_bytes": rss, "cpu_time_s": cpu_s}
+        peak = next(int(v.split()[1]) * 1024 for v in status.splitlines() if v.startswith("VmHWM:"))
+        return {"pid": pid, "current_rss_bytes": rss, "peak_rss_bytes": peak, "cpu_time_s": cpu_s}
     except (OSError, StopIteration, ValueError):
         return {"pid": pid, "current_rss_bytes": None, "cpu_time_s": None}
 
