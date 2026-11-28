@@ -6,13 +6,22 @@ jobs:
       matrix:
         python: ["3.11", "3.12", "3.13", "3.14"]
     runs-on: ubuntu-latest
+    env:
+      UV_PYTHON: ${{ matrix.python }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: astral-sh/setup-uv@v6
         with:
           version: "0.10.2"
       - run: uv python install ${{ matrix.python }}
       - run: uv sync --frozen --all-extras --python ${{ matrix.python }}
+      - name: Verify actual matrix interpreter
+        run: >-
+          uv run --frozen --all-extras python -c
+          "import sys; expected=tuple(map(int, '${{ matrix.python }}'.split('.')));
+          assert sys.version_info[:2] == expected, sys.version; print(sys.version)"
       - run: uv run --frozen --all-extras python -m pytest
       - run: uv run --frozen --all-extras ruff check .
       - run: uv run --frozen --all-extras ruff format --check .
