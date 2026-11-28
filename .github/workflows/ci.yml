@@ -20,3 +20,8 @@ jobs:
       - run: uv run --frozen --all-extras python scripts/verify_phase0.py --output results/local/phase0-ci
       - run: uv run --frozen --all-extras python scripts/evaluate_research.py --output results/local/research-ci
       - run: uv run --frozen --all-extras python scripts/analyze_research.py --output results/local/research-ci
+      - run: uv run --frozen --all-extras python -m phase12.audit --output results/local/phase12-upstream-ci
+      - run: uv run --frozen --all-extras python -m phase11.verify --output results/local/phase11-ci
+      - run: uv run --frozen --all-extras python -m phase12.evaluate --config configs/phase12/ci.json --output results/local/phase12-ci
+      - run: uv run --frozen --all-extras python -m phase12.evaluate --config configs/phase12/ci.json --replay results/local/phase12-ci/sequences.jsonl.gz --output results/local/phase12-replay-ci
+      - run: uv run --frozen --all-extras python -m phase12.compare results/local/phase12-ci results/local/phase12-replay-ci

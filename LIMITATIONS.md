@@ -170,3 +170,15 @@ only exercise algorithms. Robust ROIs can accept coherent background; temporal n
 steps can be false, far steps delayed; uncertainty and slope proxies lack empirical
 calibration/covariance. TTC needs explicit stationary/same-ray/constant-velocity evidence.
 No ground/cane transform, wearable electronics, human benefit or novelty is validated.
+
+## Phase12 experimental release
+
+452 local tests/4 hardware skips and exact same-host synthetic replay establish
+software contracts, not target/physical/human readiness. Five seed blocks over reused
+templates lack independent-session power. Gated6 complete misses/26 late versus
+fixed-risk4/22 prevents a safety-improvement claim. Legacy health is on-change, unlike
+per-tick new availability; its additional duty/eligibility gates differ. Review hashes
+do not authenticate humans or prevent omitted disagreements. No new independent real
+hazard labels, actual BLE/security/power/thermal/endurance measurements or unknown-vulnerability assurance. ASan runtime stalled; UBSan/randomized tests are not memory-safety
+proof. Private permissions do not retroactively secure old archives or exclude admins.
+Systemd deployment remains uninstalled and target validation NOT TESTED.

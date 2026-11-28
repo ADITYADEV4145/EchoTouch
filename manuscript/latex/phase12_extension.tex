@@ -1,0 +1,52 @@
+\section{Phase 12 experimental software verification}
+This supplement concerns diagnostic software and simulated notification policies;
+it does not establish physical assistive-navigation readiness. Phases 6--11 were
+reviewed through 83 versioned acceptance entries. Historical passes were retained
+with their evidence scope, alongside two failures, 31 untested entries and five
+blocked entries. A failed bitwise cross-platform generation gate and an adverse
+complete-miss result were not relabeled as successful.
+
+\subsection{Experimental protocol}
+The frozen Phase 8 policy was evaluated on 90 synthetic sequences from ten reused
+planar templates: 20 development, 20 validation and 50 held-out instances, grouped
+into five held-out seed blocks. Ten policies replayed identical serialized
+observations. These included distance, fixed priority, persistence, risk stages,
+uncertainty/motion/deduplication ablations and the legacy Phase 5 C scheduler with
+an equal four-notifications-per-minute virtual budget. Legacy status and newer
+eligibility/duty/acknowledgment gates differ; its contrast is an integration
+comparison rather than a controlled scoring-only ablation. No learned model was
+trained and no held-out policy selection was performed.
+
+Hazard episodes derive from latent synthetic trajectories independently of noisy
+scheduler inputs. Correct identity, direction and episode timing are required for
+cue matching. Missed episodes have no matched cue; late episodes have a first cue
+after the deadline but before resolution. Both remain in the denominator, including
+sensor-unavailable periods. A combined cue may communicate several actors' episodes
+while counting once toward burden. Frame-level suppression and latency summaries
+are descriptive. Paired exploratory bootstrap intervals resample five seed blocks,
+not frames; fixed templates and few blocks do not justify population inference.
+
+\subsection{Adverse results and evidence limits}
+Each method faces 40 held-out hazard episodes. The uncertainty-gated policy has
+6 complete misses and 26 late episodes, versus 4 and 22 for fixed-risk scoring and
+4 and 23 for context-risk scoring. The same-score ungated variant has 3 misses and
+29 late episodes: its equal composite of 32 deadline failures conceals a difference
+in complete misses. The gated policy accepts 20 false virtual cues and 14.1 cues
+per minute; neither outcome establishes safety or tactile comprehension. The
+legacy matched-budget path has 3 complete misses, 30 late episodes and 103 false
+virtual cues. All outcomes, denominators and conditional timing are retained.
+
+A replay regression identified last-bit score differences between NumPy-scalar
+inputs and Python-number replay. Inputs are now decoded from the same serialized
+primitive representation before every comparison, without rounding observations.
+Same-host logical traces and episode outcomes are compared separately from noisy
+host CPU durations. This does not repair the historical cross-platform generation
+gate or establish cross-platform replay without further testing.
+
+Manual annotation tools support recording/session splits, object/hazard intervals,
+observability, independent distance references, occlusion/motion/quality and
+hash-bound review. No independent real hazard labels or participant observations
+were created. Hardware depth, registration, physical motor delivery/cessation,
+wearable latency, endurance, power and ethics/participant gates remain open.
+Detailed configs, source/environment manifests, CSVs, static dashboard, failure
+register and exact reproduction commands accompany the software release.

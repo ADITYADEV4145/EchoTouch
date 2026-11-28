@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 11 adds a modular depth API, clock pairing, calibration candidates and uncertainty-aware offline distance tracking. **434 local tests pass.** The existing 30-pair TUM replay remains approximate and produces no qualified metric hazards. Astra live depth and physical guidance remain unverified. [Phase 11 report](docs/phase11/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 12 adds release-wide verification, independent annotation/review tools, deployment checks and a controlled 10-method synthetic study. **452 local tests pass.** The gated scheduler still shows adverse miss/latency trade-offs; live calibrated depth and physical guidance remain blocked. [Phase 12 report](docs/phase12/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -91,6 +91,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **14 · Wearable communication software** | Versioned CRC protocol, shared host/native/USB/BLE interfaces, two-button safety logic and XIAO firmware; USB/BLE/no-actuation builds pass | [Phase 9 report](docs/phase9/IMPLEMENTATION_REPORT.md) · [Wiring gates](docs/phase9/HARDWARE_AND_WIRING.md) |
 | **15 · Unified diagnostic runtime** | One config-selected coordinator, safety supervisor, bounded logging, end-to-end native ACK traces, fault scenarios and exact serialized replay | [Phase 10 report](docs/phase10/IMPLEMENTATION_REPORT.md) · [Run/reproduce](docs/phase10/REPRODUCE.md) |
 | **16 · Calibrated depth architecture** | Interchangeable adapters, strict units, clock pairing, calibration tools, robust association and temporal distance tests; explicit missing-depth behavior | [Phase 11 report](docs/phase11/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase11/DATASETS_AND_REPRODUCE.md) |
+| **17 · Experimental software release** | 114-entry acceptance matrix, strict/private runtime inputs and logs, manual annotation review, exact frozen study replay, component profiles and uninstalled deployment template | [Phase 12 report](docs/phase12/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase12/REPRODUCE.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -133,6 +134,25 @@ accessible EN on the photographed revision; that cutoff gate must close before
 physical enable. [Protocol](docs/phase9/PROTOCOL.md) ·
 [Try without hardware](docs/phase9/REPRODUCE.md) ·
 [Hardware test procedures](docs/phase9/HARDWARE_TEST_PROCEDURES.md)
+
+## Phase 12: a release people can examine
+
+The release includes strict input parsing, private runtime logs, independent manual
+annotation/review tools, source-matched replay, component profiling and a headless
+Linux deployment template. **No service was installed or enabled.**
+The release also fixes the old Pillow dependency pin; the patched25-package
+advisory scan reports no known advisories, with its scope documented in the report.
+
+![Synthetic baseline and ablation comparison](results/phase12_report_v2/comparison.png)
+
+The 10-method study reuses 90 synthetic sequences. On 40 held-out hazard episodes,
+uncertainty gating has **6 complete misses and 26 late alerts**, versus **4 and 22**
+for fixed-risk scoring. Fewer false cues do not establish a safety improvement.
+
+[Full acceptance matrix](docs/phase12/evidence/acceptance.csv) ·
+[Failure register](docs/phase12/AUDIT_AND_FAILURE_REGISTER.md) ·
+[Annotation workflow](docs/phase12/ANNOTATION_PROTOCOL.md) ·
+[Deployment gates](docs/phase12/DEPLOYMENT.md)
 
 ## Phase 11: depth with explicit evidence limits
 
@@ -187,7 +207,7 @@ board; new real-device and long-duration validation remain open.
 
 | Evidence class | Observation | What it establishes—and its limit |
 |:---|:---|:---|
-| **Software verification** | **434 passing tests locally**; earlier Phase 8 **336 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics; Phase 11 has no new board/depth validation. [Phase 11](docs/phase11/IMPLEMENTATION_REPORT.md) |
+| **Software verification** | **452 passing tests locally**; earlier Phase 8 **336 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics; Phase 12 has no current board/depth validation. [Phase 12](docs/phase12/IMPLEMENTATION_REPORT.md) |
 | **Real recorded RGB-D** | **30 TUM frame pairs → 198 estimated detections**, zero runtime errors in the final software smoke run | Recorded perception-to-scheduling integration. Detection counts are not accuracy scores; TUM calibration is not Astra calibration. [Run](results/phase5_offline_v5/summary.json) |
 | **Actual camera RGB** | **79 frames at 1280 × 720** during a three-second native probe | Historical color-only probe. New sustained RGB and recovery evidence is in [Phase 6](docs/phase6/IMPLEMENTATION_REPORT.md); actual Astra depth remains unverified. [Report](docs/phase5/SOFTWARE_HANDOFF.md) |
 | **Actual RGB perception** | **2,199 observations / 180 s**, **12.2/s**; inference median **39.16 ms** on two CPU threads | One board/run; zero confirmed live tracks, no identity/accuracy labels. Raw capture remained ~30 FPS. [Phase 7 evidence](docs/phase7/IMPLEMENTATION_REPORT.md) |

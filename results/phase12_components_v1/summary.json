@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "status": "FAIL",
+  "reason": "Initial benchmark harness omitted required SchedulerConfig argument; no component measurements produced",
+  "scope": "Development harness error, not measured runtime failure",
+  "replacement": "phase12_components_v2"
+}

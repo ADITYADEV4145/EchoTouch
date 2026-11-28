@@ -141,3 +141,15 @@ hazard candidates. One correlated development recording has no independent range
 labels. No p-values or physical improvement claim.434 full tests/4 hardware skips,
 Phase0/1170 historical outcomes/936 rows and existing runtime/native/CPU replay pass.
 Details:docs/phase11/IMPLEMENTATION_REPORT.md and DATASETS_AND_REPRODUCE.md.
+
+## Phase12 controlled software study and profiles
+
+Final phase12_study_v5/replay_v5:90 serialized synthetic sequences,10 methods,900
+configurations;50 held-out sequences from5 blocks/40 hazards per method. Earlier
+versions are the same instances, not more independent trials. Exact logical/input/
+label/episode replay matches; CPU timings excluded. All missed/late/false outcomes
+and exploratory block intervals reported. Phase12 profile_v2 records200 post-warmup
+128-candidate CPU samples (P50/P99 4.908/7.676ms) and30 actual pinned-model recorded
+stage samples. components_v2 records16-object tracking/scoring/scheduling; initial
+component harness failed before measurement and is retained. No physical timing,
+CVE-freedom, target WCET or participant-benefit inference. Full report:docs/phase12.

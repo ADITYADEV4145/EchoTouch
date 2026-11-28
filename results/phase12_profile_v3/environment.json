@@ -1,0 +1,38 @@
+{
+  "calibration": null,
+  "config": {
+    "candidates": 128,
+    "samples": 200,
+    "warmup": 20
+  },
+  "controller_firmware": null,
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": {
+    "origin": "synthetic compute + private recorded RGB",
+    "recording_sha256": "624d4ec0b1da7df5b07461c993e026940df46f83e047c495e6bd896a7b463612"
+  },
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python3",
+  "execution_provider": "CPUExecutionProvider",
+  "git_commit": "d7ef0b48884ef6ae1f1e4377fff9fed2e3c38025",
+  "git_dirty": true,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "machine": "arm64",
+  "model": {
+    "name": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "provider": "CPUExecutionProvider",
+    "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
+  },
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": 12077,
+  "source_sha256": "7f022622e9af75dcdc448427b9aa38fa2c524c5ed285bcc966e86315d72cc96f"
+}

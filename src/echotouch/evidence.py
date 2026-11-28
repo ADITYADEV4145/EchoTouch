@@ -21,6 +21,9 @@ def freeze_package(output):
         root / "configs/phase10",
         root / "phase10",
         root / "phase11",
+        root / "phase12",
+        root / "configs/phase12",
+        root / "deployment/phase12",
         root / "configs/phase11",
         root / "fixtures/phase11",
         root / "phase8",
@@ -30,7 +33,8 @@ def freeze_package(output):
             paths.update(
                 p
                 for p in directory.glob("*")
-                if p.is_file() and p.suffix in (".py", ".cpp", ".swift", ".txt", ".json")
+                if p.is_file()
+                and p.suffix in (".py", ".cpp", ".swift", ".txt", ".json", ".service", ".html")
             )
     for directory in (root / "firmware/core", root / "firmware/phase9", root / "phase9"):
         if directory.exists():

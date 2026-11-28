@@ -17,3 +17,10 @@ remain release tasks. No public submission or release occurred.
 Literature extraction is singly performed and access-limited. Source verification
 by human authors, closest-policy reproduction, real recordings, target hardware
 measurements and appropriately approved participant research remain necessary.
+
+## Phase12 supplement
+
+Appended phase12_extension.tex from actual synthetic900-run/40-heldout-hazard-per-method
+evidence. Preserves missed vs late adverse outcomes, few-block/template limitations,
+no physical/human claims and the original research-assistance disclosure. Rendering
+and source/claim checks are recorded in docs/phase12/IMPLEMENTATION_REPORT.md.

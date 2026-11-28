@@ -8,9 +8,9 @@ import json
 import math
 from collections import deque
 from dataclasses import asdict, dataclass, field, replace
-from pathlib import Path
 from time import perf_counter_ns
 
+from echotouch.jsonio import read_json
 from echotouch.research.events import Snapshot, Track
 from echotouch.research.risk import assess
 from echotouch.research.scheduling import EventScheduler, SchedulerConfig
@@ -51,7 +51,7 @@ class Policy:
     crowded_weights: dict = field(default_factory=lambda: dict(SchedulerConfig().crowded_weights))
 
     def __post_init__(self):
-        if self.schema != 1 or not self.revision:
+        if type(self.schema) is not int or self.schema != 1 or not self.revision:
             raise ValueError("versioned policy required")
         for name, maximum in (
             ("max_candidates", 128),
@@ -84,7 +84,7 @@ class Policy:
 
     @classmethod
     def load(cls, path):
-        return cls(**json.loads(Path(path).read_text()))
+        return cls(**read_json(path))
 
     def scheduler(self, **changes):
         return replace(

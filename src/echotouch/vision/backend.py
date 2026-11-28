@@ -1,7 +1,6 @@
 """Persistent, bounded inference isolation. No silent model or provider substitution."""
 
 import hashlib
-import json
 import math
 import mmap
 import multiprocessing as mp
@@ -15,6 +14,7 @@ from typing import Protocol
 import numpy as np
 
 from echotouch.edge.runtime import TimedDetector
+from echotouch.jsonio import read_json
 from echotouch.vision.contracts import Detection
 from echotouch.vision.detector import YoloXNano
 
@@ -56,13 +56,18 @@ class ModelConfig:
             (self.load_timeout_s, 0.1, 60),
             (self.inference_timeout_s, 0.01, 2),
         ):
-            if not math.isfinite(value) or not lower <= value <= upper:
+            if (
+                type(value) not in (int, float)
+                or not math.isfinite(value)
+                or not lower <= value <= upper
+            ):
                 raise ValueError("invalid bounded model threshold/deadline")
 
     @classmethod
     def load(cls, path):
-        values = json.loads(Path(path).read_text())
-        if values.pop("schema", None) != 1:
+        values = read_json(path)
+        schema = values.pop("schema", None)
+        if type(schema) is not int or schema != 1:
             raise ValueError("model config schema1 required")
         return cls(**values)
 

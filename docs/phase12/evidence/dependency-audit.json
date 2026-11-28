@@ -1,0 +1,27 @@
+{
+  "after": {
+    "packages_audited": 25,
+    "pillow": "13.0.0",
+    "reported_advisories": 0,
+    "skipped_packages": 0,
+    "status": "PASS"
+  },
+  "before": {
+    "pillow": "12.3.0",
+    "reported_advisories": 42,
+    "status": "FAIL"
+  },
+  "constraint": "pillow>=13.0.0,<14",
+  "excluded": "Local first-party echotouch package; firmware/drivers and audit-tool environment not included",
+  "fix_scope": "Only Pillow constraint/lock changed; no pip-audit --fix used",
+  "limitations": "Point-in-time known-advisory scan of installed dependency versions; not exploit testing, unknown vulnerability freedom or target firmware certification",
+  "project_lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "scan_time_utc": "2026-11-28T23:53:33.372103+00:00",
+  "schema": 1,
+  "service": "PyPI Python Packaging Advisory Database",
+  "sources": [
+    "https://pypi.org/project/pip-audit/",
+    "https://pillow.readthedocs.io/en/stable/releasenotes/13.0.0.html"
+  ],
+  "tool": "PyPA pip-audit2.10.1, isolated uvx environment"
+}

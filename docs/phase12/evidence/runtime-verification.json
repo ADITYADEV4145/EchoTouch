@@ -1,0 +1,221 @@
+{
+  "source_sha256": "55c93879255881bac41d594a70226532bd2496aa19a8357d01c385099e2e26b1",
+  "baseline_frames": 40,
+  "baseline_native_acknowledged": 3,
+  "inputs_sha256": "d99e4d91787f4b1f4ff9d0943138ce206437a153f620f34c0f8e2497acee60bc",
+  "logical_decision_sha256": "e71618c37bef0a887d67990a4e2e598b3bd305dbb9730f0e266f599be151872f",
+  "replay_identical": true,
+  "baseline_latency_ms": {
+    "observation_to_decision": {
+      "n": 40,
+      "p50": 0.0704995,
+      "p95": 0.12169759999999985,
+      "p99": 0.18405750999999998
+    },
+    "frame_to_completed_software_step": {
+      "n": 40,
+      "p50": 0.2254795,
+      "p95": 0.3389416499999997,
+      "p99": 0.45343737999999995
+    },
+    "decision_to_command": {
+      "n": 3,
+      "p50": 0.009916,
+      "p95": 0.07299159999999999,
+      "p99": 0.07859832
+    },
+    "command_to_ack": {
+      "n": 3,
+      "p50": 0.059917,
+      "p95": 0.0616423,
+      "p99": 0.06179566
+    }
+  },
+  "cases": {
+    "camera_loss": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 1,
+        "model_frames": 0,
+        "drop:camera_unavailable": 1
+      },
+      "errors": [],
+      "state_at_injection": "DEGRADED",
+      "fault_detection_software_ms": 0.326459,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "missing_depth": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 0,
+        "model_frames": 0,
+        "native_acknowledged": 3
+      },
+      "errors": [],
+      "state_at_injection": "GUIDANCE_UNAVAILABLE",
+      "fault_detection_software_ms": 0.365167,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "slow_inference": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 1,
+        "model_frames": 0,
+        "drop:simulated_inference_deadline": 1
+      },
+      "errors": [],
+      "state_at_injection": "DEGRADED",
+      "fault_detection_software_ms": 0.354875,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "frozen": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 1,
+        "model_frames": 0,
+        "drop:frozen_source": 1
+      },
+      "errors": [],
+      "state_at_injection": "DEGRADED",
+      "fault_detection_software_ms": 0.407542,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "empty": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 0,
+        "model_frames": 0,
+        "native_acknowledged": 3
+      },
+      "errors": [],
+      "state_at_injection": "READY_FOR_VALIDATION",
+      "fault_detection_software_ms": 0.080291,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "malformed": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 1,
+        "model_frames": 0,
+        "drop:malformed_observation": 1
+      },
+      "errors": [],
+      "state_at_injection": "FAULT",
+      "fault_detection_software_ms": 0.3435,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "disconnect": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 0,
+        "model_frames": 0,
+        "native_acknowledged": 1,
+        "fault:delivery_failure": 1,
+        "delivery_failed": 1
+      },
+      "errors": [
+        "delivery_failure"
+      ],
+      "state_at_injection": "FAULT",
+      "fault_detection_software_ms": 0.227583,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "lost_ack": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 0,
+        "model_frames": 0,
+        "native_acknowledged": 1,
+        "fault:delivery_failure": 1,
+        "delivery_failed": 1
+      },
+      "errors": [
+        "delivery_failure"
+      ],
+      "state_at_injection": "FAULT",
+      "fault_detection_software_ms": 102.735958,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "controller_reset": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 0,
+        "model_frames": 0,
+        "native_acknowledged": 1,
+        "fault:delivery_failure": 1,
+        "delivery_failed": 1
+      },
+      "errors": [
+        "delivery_failure"
+      ],
+      "state_at_injection": "FAULT",
+      "fault_detection_software_ms": 0.443625,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "queue_full": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 0,
+        "model_frames": 0,
+        "native_acknowledged": 1,
+        "fault:delivery_failure": 1,
+        "delivery_failed": 1
+      },
+      "errors": [
+        "delivery_failure"
+      ],
+      "state_at_injection": "FAULT",
+      "fault_detection_software_ms": 0.272709,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "resources": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 1,
+        "model_frames": 0,
+        "drop:low_resources": 1
+      },
+      "errors": [],
+      "state_at_injection": "DEGRADED",
+      "fault_detection_software_ms": 0.329625,
+      "no_physical_guidance": true,
+      "log_complete": true
+    },
+    "excessive_alerts": {
+      "frames": 40,
+      "counts": {
+        "frames": 40,
+        "rejected_frames": 1,
+        "model_frames": 0,
+        "drop:candidate_capacity_exceeded": 1
+      },
+      "errors": [],
+      "state_at_injection": "DEGRADED",
+      "fault_detection_software_ms": 0.34575,
+      "no_physical_guidance": true,
+      "log_complete": true
+    }
+  },
+  "scope": "single synthetic template/seed, native simulated controller; source/model inference bypassed; no physical timing or efficacy"
+}

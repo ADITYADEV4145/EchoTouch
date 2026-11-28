@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "episode_outcomes_identical": true,
+    "heldout_metrics_identical": true,
+    "inputs_and_labels_identical": true,
+    "logical_trace_identical": true
+  },
+  "schema": 1,
+  "scope": "same-host serialized synthetic replay; CPU timings excluded",
+  "status": "PASS"
+}

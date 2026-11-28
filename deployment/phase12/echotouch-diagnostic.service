@@ -1,0 +1,42 @@
+# TEMPLATE ONLY. Operator must review permissions/limits before installing/enabling.
+[Unit]
+Description=EchoTouch bounded RGB diagnostics (no physical guidance)
+After=local-fs.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=echotouch
+Group=echotouch
+SupplementaryGroups=video
+WorkingDirectory=/opt/echotouch
+# Each start gets a unique private directory; bash is not used.
+ExecStart=/opt/echotouch/.venv/bin/python -m phase12.service_entry
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=15
+KillSignal=SIGTERM
+KillMode=control-group
+UMask=0077
+StateDirectory=echotouch
+StateDirectoryMode=0700
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=MPLCONFIGDIR=/var/lib/echotouch/matplotlib
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/echotouch
+RestrictAddressFamilies=AF_UNIX
+DevicePolicy=closed
+DeviceAllow=char-video4linux rw
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+TasksMax=64
+MemoryMax=2G
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

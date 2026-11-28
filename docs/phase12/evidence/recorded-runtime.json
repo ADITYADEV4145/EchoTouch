@@ -1,0 +1,44 @@
+{
+  "source_sha256": "55c93879255881bac41d594a70226532bd2496aa19a8357d01c385099e2e26b1",
+  "frames": 30,
+  "counts": {
+    "frames": 30,
+    "rejected_frames": 0,
+    "model_frames": 30
+  },
+  "success": true,
+  "errors": [],
+  "physical_output": false,
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 2,
+    "available_providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "selected_provider": "CPUExecutionProvider",
+    "fallback_reason": null,
+    "acceleration_verified": false,
+    "provider_scope": "session providers; hardware node placement not measured",
+    "load_ms": 56.141833,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "warmup_ms": 57.200125,
+    "warmup_scope": "discarded synthetic initialization; not measured scene",
+    "worker_startup_ms": 294.971792
+  },
+  "references": {
+    "configs/phase8/policy.json": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b",
+    "data/phase3/tum-fr1-xyz-smoke-v2/manifest.json": "624d4ec0b1da7df5b07461c993e026940df46f83e047c495e6bd896a7b463612",
+    "configs/phase7/yolox_nano_threads2.json": "f1f267946a686c1fdc807099dce83381f26c3ef6a2b825392a3a61b4cd77b520"
+  }
+}

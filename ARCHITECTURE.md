@@ -208,3 +208,13 @@ recorded and synthetic origins remain explicit. No SDK is substituted or flashed
 The existing RGB/runtime pipeline is unchanged. Live qualification is unreachable;
 missing depth clears metric state. API/schema/geometry and limitations are documented
 in docs/phase11/DEPTH_API.md and CALIBRATION_AND_METHODS.md.
+
+## Phase12 release/annotation boundary
+
+Shared jsonio supplies strict bounded parsing beneath runtime/model/policy, preserving
+old runtime.config import paths. Replay reads bounded binary records; runtime creates
+private output leaves. phase12 tools audit receipts, author/review manual annotation
+contracts, freeze/replay existing study inputs and export profiles. Labels remain
+outside scheduler inputs. Deploy preflight/launcher permits headless live RGB only,
+transport none, no physical activation. Systemd template is uninstalled; all actual
+qualification gates remain distinct. Existing application entry point is unchanged.

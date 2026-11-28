@@ -1,0 +1,54 @@
+{
+  "calibration": "No physical qualification",
+  "config": {
+    "acceptance": "e3e492dfa1438af7d685872a5b02b21bdee064bba7e7a56fbfb92f1a8102a8fc",
+    "dependency_audit": "c35d6218cf993bc5225c8e282d586465511e2b6e054823b3bdd3c976085ecc00",
+    "phase": 12
+  },
+  "controller_firmware": {
+    "compile": "docs/phase12/evidence/firmware-compile.json",
+    "source": "firmware/phase9"
+  },
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": {
+    "components": "results/phase12_components_v3",
+    "profile": "results/phase12_profile_v3",
+    "study": "results/phase12_study_v5"
+  },
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python",
+  "execution_provider": "not_applicable_no_model",
+  "git_commit": "d7ef0b48884ef6ae1f1e4377fff9fed2e3c38025",
+  "git_dirty": true,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "machine": "arm64",
+  "model": null,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": {
+    "development": [
+      12100,
+      12101
+    ],
+    "heldout": [
+      12300,
+      12301,
+      12302,
+      12303,
+      12304
+    ],
+    "validation": [
+      12200,
+      12201
+    ]
+  },
+  "source_sha256": "7f022622e9af75dcdc448427b9aa38fa2c524c5ed285bcc966e86315d72cc96f"
+}

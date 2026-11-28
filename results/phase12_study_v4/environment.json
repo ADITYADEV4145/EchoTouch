@@ -1,0 +1,94 @@
+{
+  "calibration": "analytic generator only",
+  "config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 12449,
+    "development_seeds": [
+      12100,
+      12101
+    ],
+    "heldout_seeds": [
+      12300,
+      12301,
+      12302,
+      12303,
+      12304
+    ],
+    "methods": [
+      "threshold",
+      "fixed",
+      "temporal",
+      "phase5_C_matched_budget",
+      "risk_fixed",
+      "risk_no_uncertainty",
+      "risk_gated",
+      "risk_same_score_no_gate",
+      "no_motion_gate",
+      "no_dedup"
+    ],
+    "notification_budget": 4,
+    "performance_smoke_p99_ms": 250,
+    "reference": "configs/phase8/policy.json",
+    "schema": 1,
+    "selection": "Frozen before Phase12 runs; no selection or tuning on heldout outcomes; new seeds reuse existing template families, not new real environments",
+    "validation_seeds": [
+      12200,
+      12201
+    ]
+  },
+  "controller_firmware": null,
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": {
+    "families": [
+      "stationary",
+      "approaching",
+      "crossing",
+      "crowded",
+      "sparse",
+      "poor_depth",
+      "partial_occlusion",
+      "intermittent",
+      "camera_motion",
+      "sensor_failure"
+    ],
+    "id": "planar-tracks-v1",
+    "new_sessions": false,
+    "origin": "synthetic"
+  },
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python3",
+  "execution_provider": "not_applicable_no_model",
+  "git_commit": "d7ef0b48884ef6ae1f1e4377fff9fed2e3c38025",
+  "git_dirty": true,
+  "lock_sha256": "fac08673747958a508e28da7bce29ff8b7e953199ec1b9d5ecf610d29cb0034c",
+  "machine": "arm64",
+  "model": null,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": {
+    "development": [
+      12100,
+      12101
+    ],
+    "heldout": [
+      12300,
+      12301,
+      12302,
+      12303,
+      12304
+    ],
+    "validation": [
+      12200,
+      12201
+    ]
+  },
+  "source_sha256": "269b0fdba895e852f605d3e0efbb5bebc5b866272f9b0a0ed39b4d8e003b550c"
+}

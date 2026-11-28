@@ -1,0 +1,49 @@
+{
+  "fqbn": "Seeeduino:nrf52:xiaonRF52840Sense",
+  "core": "1.1.12",
+  "cli": "arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:56Z",
+  "scope": "Compile only. No upload/flash/radio/motor execution; ephemeral BLE PIN not provisioned.",
+  "cases": {
+    "usb_dry": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 52580 bytes (6%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 7580 bytes (3%) of dynamic memory, leaving 229988 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "69e245d753410b62357f84aa5df0d8e6419af66aa7ce1a0d4b1ae334920bf25a"
+    },
+    "ble_dry": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 128160 bytes (15%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 14508 bytes (6%) of dynamic memory, leaving 223060 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "b6f0aeb2c6f15387e769889a50eefb039511f4e5cb3eb683af940de36a61082e"
+    },
+    "hal_no_actuation": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 52772 bytes (6%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 7576 bytes (3%) of dynamic memory, leaving 229992 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "91e46e71a1e45917c33735a17b9c2dfb95da5fca8f7b9f79e892be98ef23eff6"
+    },
+    "unapproved_physical_must_fail": {
+      "status": "PASS",
+      "exit": 1,
+      "size_lines": [],
+      "log_sha256": "7db8f05b2d200e534b5477e953a2d6c2c2730f32fecea4676afdbfcf7e7b504b",
+      "expected_error_found": true
+    }
+  },
+  "firmware_sources": {
+    "firmware/core/wrist.cpp": "4911937b15caa1467c051b70df25a4c5c62acad8e0fab639788a7223b13a364d",
+    "firmware/phase9/controller.hpp": "3d845287155106ae2d72359e029d66fc963db7cd2a02aa88f2793d5416231ea9",
+    "firmware/phase9/native.cpp": "bf018180d195f6f732fc89dec16e24753dd613274661c4fdf2f36dc9922e6be1",
+    "firmware/phase9/wearable/wearable.ino": "7afef0fec5d62b0d3228e9829dcb3966d997b688239c6398f70116ff40c7b532",
+    "firmware/phase9/wearable/config.hpp": "1bc69bc0fa3d37df5828d6310548e0b33921e9a9509ebb25eb0b69d24303dfc3"
+  }
+}

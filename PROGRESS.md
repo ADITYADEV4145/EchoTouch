@@ -459,3 +459,37 @@ DATASETS_AND_REPRODUCE.md and BRINGUP.md. Live qualification intentionally unava
 existing runtime untouched; Astra driver timeout and genuine physical gates remain open.
 No flash or motors. Next step is actual sensor-driver resolution and independent
 units/alignment/clock/mount/latency evidence, then reviewed runtime qualification.
+
+## Phase12 — verified experimental software release (2026-11-28)
+
+Base d7ef0b4. Baseline433+5 (sandbox loopback skip); final452+4 with loopback exercised,
+Ruff/format/dependency compatibility pass. Audited83 upstream entries; final114-entry
+matrix keeps62 PASS/35 NOT TESTED/3 FAIL/14 BLOCKED with scope/evidence/owner. Strict
+shared JSON parsing, bounded replay reads and private0700 runtime outputs preserve
+interfaces. Manual annotation/reference/review/disagreement and session-leakage tools
+added, no real labels invented. Public frozen study/metrics/trace/dashboard, stage
+profiles, headless preflight/launcher and uninstalled least-privilege service template.
+
+Ten methods/90 same-input synthetic sequences=900 configurations,40 held-out hazards
+per method over5 reused-template blocks. Gated6 misses/26 late vs fixed-risk4/22; no
+safety improvement. NumPy/Python scalar replay mismatch fixed by primitive decoding
+without rounding; final exact replay passes, previous versions/failures retained.
+1170 historical comparisons/936 records, Phase0,12 native runtime faults and30 real
+recorded-model pairs reproduce. Four pinned MCU compile cases pass incl expected
+physical-build refusal, no upload. UBSan100 software boots/10000 malformed packets
+pass; ASan runtime stalled, NOT TESTED. ADB0 devices, target/service/HIL not tested.
+
+Host128-candidate CPU P50/P994.908/7.676ms; physical quantities null.20-page manuscript
+supplement builds and final page visually checked. Release source snapshot
+7f022622e9af75dcdc448427b9aa38fa2c524c5ed285bcc966e86315d72cc96f; experiment
+archives bind their actual differing source snapshots/Git dirty states. Hardware depth,
+registration, motor cutoff, radio, power/thermal/endurance, independent real labels,
+unknown vulnerability/target-security assurance and human/ethics gates remain open. No service installation,
+flash, motor power or participant validation. See docs/phase12/IMPLEMENTATION_REPORT.md.
+
+Phase12 final security review found42 advisory reports for Pillow12.3.0. Updated
+only Pillow constraint/lock to13.0.0;452+4 tests and actual recorded/model/depth replay
+pass. Repeated pip-audit2.10.1 on25 third-party packages finds0 known advisories/0 skips.
+V5 logical outcomes match pre-patch V4 exactly. Historical vulnerable snapshots/scan
+are retained for research, not deployment. Current release source
+7f022622e9af75dcdc448427b9aa38fa2c524c5ed285bcc966e86315d72cc96f.

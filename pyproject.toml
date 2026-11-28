@@ -15,7 +15,7 @@ research = ["matplotlib>=3.9,<4"]
 perception = [
     "onnxruntime>=1.23,<2",
     "opencv-python-headless>=4.11,<5",
-    "pillow>=11,<13",
+    "pillow>=13.0.0,<14",
 ]
 wearable = [
     "bleak==3.0.2",

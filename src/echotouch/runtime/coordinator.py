@@ -127,7 +127,7 @@ class Coordinator:
     async def startup(self):
         if self.config.references() != self.references:
             raise ValueError("configuration changed before startup")
-        self.output.mkdir(parents=True, exist_ok=False)
+        self.output.mkdir(parents=True, exist_ok=False, mode=0o700)
         self.owns_output = True
         source_hash = freeze_package(self.output)
         self.summary = {

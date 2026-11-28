@@ -1,0 +1,57 @@
+{
+  "actual_depth_latency_ms": null,
+  "actual_rgb_capture_latency_ms": null,
+  "long_run_stability": "NOT TESTED",
+  "max_synthetic_pending": 5,
+  "peak_rss_raw": 219447296,
+  "peak_rss_units": "bytes macOS / KiB Linux; not current RSS or endurance",
+  "performance_smoke_limit_ms": 250,
+  "performance_smoke_status": "PASS",
+  "physical_actuation_latency_ms": null,
+  "physical_output": false,
+  "power_w": null,
+  "process_usage": {
+    "cpu_time_s": null,
+    "current_rss_bytes": null,
+    "pid": 49134
+  },
+  "schema": 1,
+  "scope": "Host software smoke, not target deadlines or physical latency",
+  "source_sha256": "269b0fdba895e852f605d3e0efbb5bebc5b866272f9b0a0ed39b4d8e003b550c",
+  "stages_ms": {
+    "decode": {
+      "p50": 1.6786254999999999,
+      "p90": 2.1806875,
+      "p95": 2.2802206499999995,
+      "p99": 2.41668282
+    },
+    "hazard_scheduler_virtual": {
+      "p50": 4.869229,
+      "p90": 5.0922955000000005,
+      "p95": 5.1420521,
+      "p99": 7.615979669999998
+    },
+    "inference": {
+      "p50": 8.261645999999999,
+      "p90": 8.8409577,
+      "p95": 9.086085449999999,
+      "p99": 9.10331468
+    },
+    "preprocessing": {
+      "p50": 1.0175,
+      "p90": 1.1511663,
+      "p95": 1.1874622,
+      "p99": 1.4124948200000003
+    },
+    "recorded_decode_not_capture": {
+      "p50": 9.283146,
+      "p90": 12.246245800000002,
+      "p95": 14.642337349999995,
+      "p99": 32.34205250000002
+    }
+  },
+  "synthetic_cpu_percent": 99.88943226361026,
+  "synthetic_processed_fps": 193.8753598206808,
+  "synthetic_wall_s": 1.1347496670205146,
+  "temperature_c": null
+}

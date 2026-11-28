@@ -1,0 +1,57 @@
+{
+  "actual_ble_ms": null,
+  "actual_depth_ms": null,
+  "actual_rgb_capture_ms": null,
+  "component_ms": {
+    "risk_scoring": {
+      "p50": 0.035667,
+      "p90": 0.037053499999999996,
+      "p95": 0.0375125,
+      "p99": 0.04445801
+    },
+    "scheduler": {
+      "p50": 0.070708,
+      "p90": 0.0732994,
+      "p95": 0.07477914999999999,
+      "p99": 0.08262157999999993
+    },
+    "tracking": {
+      "p50": 0.157625,
+      "p90": 0.1632081,
+      "p95": 0.16911219999999993,
+      "p99": 0.19606990999999996
+    }
+  },
+  "native_software_latencies": {
+    "command_to_ack": {
+      "n": 3,
+      "p50": 0.059917,
+      "p95": 0.0616423,
+      "p99": 0.06179566
+    },
+    "decision_to_command": {
+      "n": 3,
+      "p50": 0.009916,
+      "p95": 0.07299159999999999,
+      "p99": 0.07859832
+    },
+    "frame_to_completed_software_step": {
+      "n": 40,
+      "p50": 0.2254795,
+      "p95": 0.3389416499999997,
+      "p99": 0.45343737999999995
+    },
+    "observation_to_decision": {
+      "n": 40,
+      "p50": 0.0704995,
+      "p95": 0.12169759999999985,
+      "p99": 0.18405750999999998
+    }
+  },
+  "physical_actuation_ms": null,
+  "power_w": null,
+  "schema": 1,
+  "scope": "Host analytic components and in-process native ACK; no hardware timing",
+  "source_sha256": "7f022622e9af75dcdc448427b9aa38fa2c524c5ed285bcc966e86315d72cc96f",
+  "temperature_c": null
+}

@@ -178,3 +178,15 @@ and uncertainty proxies distinct from probabilities. Return sudden close steps r
 withhold isolated farther jumps, and document both failure trade-offs. Pin screening
 thresholds before replay. Require independent physical receipts and reviewed integration
 for a future live qualification path; a JSON flag cannot enable it.
+
+## Phase12 — demonstrate reproducibility without hiding failure
+
+Audit every Phase6–11 acceptance row, preserving original failures/evidence scope.
+Add targeted JSON/replay/privacy fixes and regression tests, not sweeping rewrites.
+A failed replay revealed NumPy/Python scalar arithmetic differences: decode identical
+serialized primitives for all comparisons, never round observations or relabel old
+bitwise failures. Keep legacy Phase5 C with matched virtual budget while disclosing
+its different health/duty/eligibility gates. Manual label/review tools cannot certify
+truth; actual labels and association QA remain required. Keep ASan runtime stalls,
+initial harness failure and adverse complete-miss results visible. Do not install
+services or promote current-host preflight into real VENTUNO qualification.

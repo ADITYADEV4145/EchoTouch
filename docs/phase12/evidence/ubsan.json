@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "stdout": "PASS:100 software boots,10000 unauthorized malformed packets,zero actuator masks\n",
+  "stderr": ""
+}

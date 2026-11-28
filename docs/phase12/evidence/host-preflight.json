@@ -1,0 +1,45 @@
+{
+  "board_identity": "NOT VERIFIED by architecture check",
+  "checks": [
+    {
+      "evidence": "Darwin/arm64; architecture does not identify the exact board",
+      "requirement": "target_os_architecture",
+      "status": "NOT TESTED"
+    },
+    {
+      "evidence": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+      "requirement": "model_checksum",
+      "status": "PASS"
+    },
+    {
+      "evidence": "CPUExecutionProvider; actual session/inference requires startup smoke",
+      "requirement": "execution_provider",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Linux UVC/sysfs identity verification required",
+      "requirement": "exact_rgb_device_permissions",
+      "status": "NOT TESTED"
+    },
+    {
+      "evidence": "Launcher cannot activate wearable or physical guidance",
+      "requirement": "physical_guidance",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "evidence": "Astra driver/physical units/registration remain unqualified",
+      "requirement": "live_depth",
+      "status": "BLOCKED"
+    }
+  ],
+  "config_sha256": "8d46933abb4e9809366fbc2234a4aad037c89e8a257791a18ea2248d99a85a2b",
+  "diagnostic_ready": false,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_guidance": false,
+  "references": {
+    "configs/phase6/astra_rgb.json": "10665c193da9315d32eceaf18593b2b3de25b58ef2ff63295cdbf9e97fe9b88b",
+    "configs/phase7/yolox_nano_threads2.json": "f1f267946a686c1fdc807099dce83381f26c3ef6a2b825392a3a61b4cd77b520",
+    "configs/phase8/policy.json": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b"
+  },
+  "schema": 1
+}

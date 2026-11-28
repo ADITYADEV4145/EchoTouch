@@ -2,12 +2,13 @@
 
 import json
 from dataclasses import asdict
+from itertools import islice
 from pathlib import Path
 
+from echotouch.jsonio import loads
 from echotouch.research.events import Track
 from echotouch.research.intelligence import Candidate, EvidenceFrame
 from echotouch.research.scenarios import generate
-from echotouch.runtime.config import unique
 
 
 def decode(value):
@@ -32,13 +33,15 @@ def metric_inputs(config):
         path = Path(config.input.path)
         if path.stat().st_size > 67108864:
             raise ValueError("input file size limit")
-        with path.open() as stream:
-            for i, line in enumerate(stream):
+        with path.open("rb") as stream:
+            for i, line in enumerate(
+                islice(iter(lambda: stream.readline(262145), b""), config.max_frames)
+            ):
                 if i >= config.max_frames:
                     break
                 if len(line) > 262144:
                     raise ValueError("input event too large")
-                frame = decode(json.loads(line, object_pairs_hook=unique))
+                frame = decode(loads(line))
                 if (
                     frame.geometry not in ("synthetic_metric", "unavailable")
                     or frame.source != "synthetic"

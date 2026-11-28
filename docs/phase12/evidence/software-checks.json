@@ -1,0 +1,11 @@
+{
+  "adb_devices": 0,
+  "baseline": "433 passed,5 skipped (includes sandbox loopback denial)",
+  "dependency_advisories": "25 third-party packages;0 known reports after Pillow13.0.0;0 skips; first-party/firmware/drivers excluded",
+  "dependency_compatibility": "26 installed packages compatible; not CVE scan",
+  "final": "452 passed,4 actual-camera skips after Pillow13 security update; loopback exercised",
+  "format": "292 files already formatted",
+  "physical_output": false,
+  "ruff": "All checks passed!",
+  "test_log_sha256": "c2f7646d75220945161a4828c7446ec814f5feb93a3ec8dda2aacfcf80ccee5d"
+}

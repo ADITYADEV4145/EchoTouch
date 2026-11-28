@@ -6,28 +6,11 @@ import math
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
+from echotouch.jsonio import read_json as read_json
+from echotouch.jsonio import unique as unique
 from echotouch.research.intelligence import METHODS, Policy
 from echotouch.runtime.contracts import Mode
 from echotouch.vision.backend import ModelConfig
-
-
-def unique(pairs):
-    result = {}
-    for key, value in pairs:
-        if key in result:
-            raise ValueError(f"duplicate config key {key}")
-        result[key] = value
-    return result
-
-
-def read_json(path):
-    if Path(path).stat().st_size > 1048576:
-        raise ValueError("configuration size limit")
-    return json.loads(
-        Path(path).read_text(),
-        object_pairs_hook=unique,
-        parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)),
-    )
 
 
 @dataclass(frozen=True)
