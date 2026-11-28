@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="96" viewBox="0 0 400 96" role="img" aria-labelledby="title desc">
+  <title id="title">EchoTouch</title>
+  <desc id="desc">A flat wordmark beside four rounded squares representing the project's four tactile channels.</desc>
+  <g transform="translate(12 24)" fill="#147d73">
+    <rect width="20" height="20" rx="5"/>
+    <rect x="28" width="20" height="20" rx="5" fill="none" stroke="#147d73" stroke-width="3"/>
+    <rect y="28" width="20" height="20" rx="5" fill="none" stroke="#147d73" stroke-width="3"/>
+    <rect x="28" y="28" width="20" height="20" rx="5"/>
+  </g>
+  <text x="84" y="66" fill="#1f2328" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-2">echotouch</text>
+</svg>

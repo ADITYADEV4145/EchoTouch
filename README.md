@@ -1,155 +1,231 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/echotouch-dark.svg">
+    <img src="docs/assets/echotouch-light.svg" alt="EchoTouch — four tactile channels, one spatial-awareness research platform" width="360" height="86">
+  </picture>
+</p>
+
+<p align="center"><strong>Spatial perception. Selective feedback. Reproducible research.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/ADITYADEV4145/EchoTouch/actions/workflows/ci.yml"><img src="https://github.com/ADITYADEV4145/EchoTouch/actions/workflows/ci.yml/badge.svg" alt="Research verification workflow status"></a>
+</p>
+
+<p align="center">
+  <a href="#the-research-question">Research</a> ·
+  <a href="#milestones-completed">Milestones</a> ·
+  <a href="#what-we-have-measured">Results</a> ·
+  <a href="#upcoming-milestones">Roadmap</a> ·
+  <a href="#try-the-software">Quick start</a> ·
+  <a href="#research-library">Documentation</a>
+</p>
+
 # EchoTouch
 
-Current local extension: [Phase 3 implementation report](docs/phase3/IMPLEMENTATION_REPORT.md).
-The pipeline now runs pinned pretrained CPU detection on real registered RGB-D PNG
-recordings, builds a current-view scene, replays A/B/C and drives a virtual wristband.
-The [methods and limits](docs/phase3/METHODS.md) distinguish integration smoke from
-hazard accuracy. Moving-camera guidance is unavailable; no real navigation efficacy
-or hardware compatibility is established. No Phase 3 changes have been committed or pushed.
+**A research platform exploring how to turn visual and depth observations into timely, understandable tactile notifications for blind and low-vision users.**
 
-From this repository, after optional local assets are acquired:
+A camera can produce many detections. A wearable cannot communicate all of them at once. EchoTouch investigates **which events matter, how uncertain they are, and when a tactile cue should be delivered, combined, delayed or suppressed**.
 
-```sh
-UV_CACHE_DIR=.uv-cache uv sync --frozen --all-extras
-UV_CACHE_DIR=.uv-cache uv run --frozen --all-extras python -m pytest -q tests deployment/tests
-UV_CACHE_DIR=.uv-cache uv run --frozen --all-extras python -m phase3.experiments --output results/local/phase3-new-study
+The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
+
+> **Current milestone:** the recorded-data and virtual-output software path is implemented. Astra RGB capture and UNO Q Linux USB acknowledgments have been measured. Actual Astra depth, sustained live RGB-D processing and physical motor output remain validation gates.
+>
+> This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
+
+*README reviewed: November 27, 2026. Device measurements cited below were recorded on November 3, 2026; they do not imply devices are currently connected.*
+
+## The research question
+
+> **Can uncertainty-aware, context-adaptive scheduling reduce unnecessary tactile feedback while preserving timely communication of important spatial events?**
+
+We treat this as a testable hypothesis. We do not assume that a more complex scheduler is more reliable, or that the integration alone establishes novelty.
+
+| A · Threshold baseline | B · Fixed-priority baseline | C · Adaptive candidate |
+|:---|:---|:---|
+| Distance thresholds and spatial zones | Object category and distance with fixed priorities | Interpretable risk using spatial evidence, reliable motion, uncertainty, context and notification history |
+| Establish a simple reference | Test whether fixed rules are sufficient | Evaluate each feature, calibration stage and scheduling trade-off |
+
+Candidate features are evaluated through ablations and matched-input comparisons. Lightweight learned prioritization and on-device personalization are **deferred until suitable independent labels and validation data exist**.
+
+## How the system fits together
+
+```mermaid
+flowchart LR
+    S["Input<br/>Synthetic scenes / recorded RGB-D / Astra interfaces"]
+    P["Perception<br/>Objects + depth evidence"]
+    T["Spatial state<br/>Tracking + uncertainty + events"]
+    R["Matched comparison<br/>A / B / C schedulers"]
+    V["Implemented output<br/>Virtual wrist + dashboard"]
+    U["Measured device link<br/>UNO Q USB / virtual-only service"]
+    H["Next hardware gate<br/>MCU + drivers + physical motors"]
+    S --> P --> T --> R --> V
+    R --> U
+    U -. "not yet physically validated" .-> H
+    classDef current fill:#163b45,color:#effcf9,stroke:#438e8a
+    classDef pending fill:#fff4e5,color:#583b1a,stroke:#bc8440,stroke-dasharray:5 5
+    class S,P,T,R,V,U current
+    class H pending
 ```
 
-Real acquisition/replay commands and versioned output paths are in
-[Phase 3 reproduction](docs/phase3/REPRODUCE.md). Recordings and RGB previews stay
-under ignored local directories. Historical results below retain their original scope.
+RGB and depth remain separate until calibration and temporal correspondence are supported by evidence. Unaligned RGB detections receive **no invented metric distances**. Unknown camera motion inhibits directional guidance; a highlighted sampled region is not a verified safe route.
 
-Research platform for **uncertainty-aware, context-adaptive tactile alert scheduling**
-for assistive spatial awareness. The proposed benefit is a hypothesis, not a result.
+## Milestones completed
 
-The event research engine now implements A/B/C, staged risk scoring, frozen synthetic
-reliability calibration, ten scenario families, baseline sweeps and feature ablations.
-See the [measured report](results/research_engine/REPORT.md) and [exact methods](docs/RESEARCH_ENGINE_METHODS.md).
-Stage 3 is not validated for deployment: simpler rules outperform it on some timing outcomes.
+**Completed means implemented or measured within the evidence scope shown—not complete hardware validation.**
 
-## Phase 2 development
+| Milestone | What the work produced | Evidence |
+|:---|:---|:---|
+| **01 · Reproducible foundation** | Synthetic RGB-D input, depth-sector alerts, deterministic replay, logical four-motor output and source/input hashes | [Phase 0 verification](results/phase0/summary.json) |
+| **02 · Scheduling research engine** | A/B/C, staged risk scoring, ten scenario families, threshold sweeps, feature ablations and error analysis; **4,200 runs over 200 synthetic sequences** | [Measured research report](results/research_engine/REPORT.md) |
+| **03 · Literature and research framing** | **21-paper evidence register**, system comparison, narrowed research gap, mathematical methods and a LaTeX manuscript with explicit missing-experiment sections | [Evidence register](docs/research/EVIDENCE_TABLE.md) · [Manuscript](manuscript/latex/main.tex) |
+| **04 · Audit and correctness fixes** | Reproduced weaknesses; tightened motion/identity fields, depth support, source-health recovery and delayed-ACK admission | [Audit](docs/audit/2026-11-03_AUDIT.md) · [Fix verification](docs/phase2/PHASE2A_REPORT.md) |
+| **05 · Recorded spatial perception** | Hash-pinned YOLOX-Nano CPU inference, registered RGB-D ingestion, object-depth association, conservative tracking, scene/event representation and virtual wrist feedback | [Phase 3 report](docs/phase3/IMPLEMENTATION_REPORT.md) |
+| **06 · Common-budget experiments** | **3,120 separate synthetic runs over 130 sequences**, eight variants and three notification ceilings; adverse calibration and timing outcomes retained | [Phase 3 results](results/phase3_synthetic_v2) · [Methods](docs/phase3/METHODS.md) |
+| **07 · Reliability and edge preparation** | **1,170 historical comparisons reproduced**, 936 event records, **1,560 calibration-candidate runs**, motion diagnostics, deployment profiles, native C++ wrist logic and mock BLE | [Phase 4 acceptance](docs/phase4/ACCEPTANCE.md) |
+| **08 · Camera and UNO software integration** | Astra-specific acquisition interfaces, calibration-gated fusion, bounded queues, source/inference deadlines, raw recording/replay, shared dashboard and virtual-only UNO USB service | [Software acceptance](docs/phase5/ACCEPTANCE.md) |
+| **09 · Early device measurements** | Actual Astra **RGB** capture and **100 real UNO Q Linux USB acknowledgments**; failure attempts preserved separately | [Evidence and limits](docs/phase5/SOFTWARE_HANDOFF.md) |
+| **10 · Lab bring-up preparation** | Product-label inventory, exact-device compatibility matrix and staged camera/board/electrical checklist | [Inventory](docs/phase5/HARDWARE_INVENTORY.md) · [Bring-up plan](docs/phase5/BRINGUP_CHECKLIST.md) |
 
-[Phase 2 plan](docs/PHASE2_PLAN.md) retains the submitted hardware and proposes a
-removable upper-cane enclosure, with no mounting compliance claim. The four audited
-correctness fixes pass their [Phase 2A acceptance checks](docs/phase2/PHASE2A_REPORT.md).
-Historical results and manuscript tables remain tied to their original implementation.
-New work stays local pending explicit push approval.
+Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
-The [first Phase 2B increment](docs/phase2/PERCEPTION_INCREMENT.md) implements
-calibrated box-depth geometry, conservative tracking and A/B/C observation adaptation.
-Its tests use provided fixture boxes. Pretrained inference, real-recording validation
-and the remaining Phase 2B acceptance criteria are still open.
+## What we have measured
 
-## Current audit
+| Evidence class | Observation | What it establishes—and its limit |
+|:---|:---|:---|
+| **Software verification** | **269 passing tests** in the November 27 local full suite; lint/format checks passed | Tested software contracts, including deployment tests. Unit tests do not validate physical electronics. |
+| **Real recorded RGB-D** | **30 TUM frame pairs → 198 estimated detections**, zero runtime errors in the final software smoke run | Recorded perception-to-scheduling integration. Detection counts are not accuracy scores; TUM calibration is not Astra calibration. [Run](results/phase5_offline_v5/summary.json) |
+| **Actual camera RGB** | **79 frames at 1280 × 720** during a three-second native probe | Color capture only. Sustained integrated live processing and actual Astra depth remain unverified. [Report](docs/phase5/SOFTWARE_HANDOFF.md) |
+| **Actual UNO Q USB** | **100 ACKs**, median **1.1543 ms**, p95 **2.5117 ms** round trip | One board/run, Linux diagnostic service, virtual output. This is neither BLE nor physical motor latency. [Raw summary](results/phase5_uno_v2/summary.json) |
+| **Portable controller + mock link** | 30-frame replay with **three explicit duty-limit refusals** | Native logic exercised with virtual timing and mock BLE; no MCU flash or physical motor test. [Run](results/phase4_recorded_v7/summary.json) |
 
-The [prioritized audit](docs/audit/2026-11-03_AUDIT.md) identifies readiness blockers
-and reproduced interface/freshness gaps. [Audit tools and evidence](audit/README.md)
-repeat the 4200-run study without changing original results. These checks are not
-independent human review or physical-device validation.
+### A finding that changed the research direction
 
-## Edge deployment track
+The more complex candidate did **not** consistently outperform simpler scoring. In a held-out synthetic comparison with the same ceiling of four patterns per eight-second sequence, Stage 3 missed or delivered late **23 of 40 hazards**, versus **20 of 40** for Stage 2. Poor depth and camera motion exposed calibration failures.
 
-Start with the [compatibility matrix](docs/deployment/COMPATIBILITY_MATRIX.md) and
-[integration plan](docs/deployment/INTEGRATION_PLAN.md). Product specifications are
-separate from physical verification; the current board datasheet body-separation
-requirement remains an integration gate for the proposed cane configuration. The
-historical research evidence is preserved. The [isolated deployment prototype](deployment/README.md)
-includes a tested virtual wristband protocol and an unrun hardware-test ledger.
+![Held-out synthetic comparison by scenario family: Stage 3 has more missed-or-late hazards in poor-depth and intermittent-detection scenarios than Stage 2; both fail sensor-failure cases.](results/phase4_analysis_v4/regression.png)
 
-## Current manuscript and literature review
+*Descriptive synthetic results: five seeds per family, not independent users or real recordings. Full counts and conditions: [Phase 3 analysis](docs/phase3/IMPLEMENTATION_REPORT.md#synthetic-comparison-and-adverse-results) and [Phase 4 methodology](manuscript/latex/phase4_extension.tex). No automatic calibration fallback was enabled.*
 
-The [LaTeX research draft](manuscript/latex/main.tex) reports the measured synthetic
-tradeoffs and explicit missing-study placeholders. The [21-paper evidence register](docs/research/EVIDENCE_TABLE.md),
-[comparison matrix](docs/research/COMPARISON_MATRIX.md), [revised research gap](docs/research/RESEARCH_GAP.md)
-and [publication plan](docs/PUBLICATION_PLAN.md) distinguish verified precedents from
-claims still requiring evidence. Compilation and package commands are in
-[manuscript/README.md](manuscript/README.md). No submission has been made.
+## How we do the research work
 
-## Research engine reproduction
+The difficult work is making claims traceable, finding failures and deciding what the evidence actually supports.
+
+- **Compare identical observations.** A/B/C receive matched inputs; budgets, cue definitions and event deadlines are recorded so reduced feedback cannot hide missed hazards.
+- **Investigate mechanisms, not just totals.** Feature ablations, calibration strata, per-event traces and common-budget trials expose when complexity helps or hurts.
+- **Keep failed experiments.** Configuration-lock failures, live helper disconnects, transport timeouts, rate refusals and unsuccessful model variants remain in the evidence trail.
+- **Build failure behavior explicitly.** Test stale frames, timestamp disorder, missing depth, bounded queues, late ACKs, expired sessions and reconnect epochs. Do not carry old observations forward as current evidence.
+- **Freeze what produced a result.** Locked dependencies, pinned model hashes, checked recording manifests, source snapshots, versioned configs, CSV/JSONL traces and regeneration scripts accompany experiments.
+- **Respect statistical independence.** Frames from one recording are correlated. Synthetic template resampling is reported as template sensitivity, not population evidence or a participant study.
+- **Separate predictions from labels.** Pretrained detections and estimated trajectories are never automatic ground truth. No real hazard precision/recall is claimed without independent annotations.
+
+See [methods](docs/RESEARCH_ENGINE_METHODS.md), [decisions](DECISIONS.md) and [limitations](LIMITATIONS.md) for the reasoning behind these choices.
+
+## Upcoming milestones
+
+**Now → qualify the sensor and electronics. Next → collect independent evidence. Then → evaluate accessibility and research claims.**
+
+| Order | Next milestone | Evidence required to close it |
+|:---:|:---|:---|
+| **1** | **Actual Astra depth** | Supported legacy OpenNI runtime on the selected host; real depth frames, exact units, invalid-pixel behavior and known-distance checks |
+| **2** | **RGB-depth calibration and live pipeline** | Measured intrinsics/extrinsics and timing; sustained live RGB-D processing; disconnect/reconnect and sensor-failure tests |
+| **3** | **UNO Q MCU bridge + one motor** | Verified wiring/power, compiled and deployed MCU bridge, physical pause, independent cutoff and instrumented motor onset/off timing |
+| **4** | **Four-motor haptic assembly** | Confirmed four-driver inventory, mux routing, current margin, bounded duty, pattern behavior and link-loss response |
+| **5** | **Portable prototype qualification** | Power, thermal and endurance measurements; cable strain, CAD fit, cane-mount stability and applicable radio-separation requirements |
+| **6** | **Controlled recorded/bench evaluation** | Independently annotated sessions, frozen development/held-out splits, matched-budget A/B/C comparisons, misses/false alerts and uncertainty analysis |
+| **7** | **Accessibility and participant evaluation** | Accessible controls and pattern design, appropriate ethics/IRB determination, consent and a justified evaluation protocol |
+| **8** | **Thesis and publication** | A manuscript supported by completed measurements, defensible prior-work comparison, reproducibility materials and explicit remaining limitations |
+
+Learned prioritization, personalization and deployment on the originally intended platform are later, evidence-dependent work—not prerequisites to make the current deterministic system look complete. No completion dates or acceptance promises are assumed.
+
+### Current hardware versus intended deployment
+
+| Current bench inventory | Status |
+|:---|:---|
+| **Arduino UNO Q + Orbbec Astra Pro** | Observed devices used for the integration track. Camera RGB and UNO Linux USB were measured; real depth and MCU/motor behavior remain open. |
+| **Four Adafruit PID1201 motors** | Four packages visible; physical operation untested. |
+| **DRV2605L driver boards + TCA9548A mux** | At least two distinct PID2305 driver packages and one PID2717 mux confirmed visually. Four drivers are not yet confirmed; the mux is not a third motor driver. |
+| **Two push buttons** | Visible; contact mapping, pause circuit and behavior unverified. |
+| **VENTUNO Q + OAK-D S2** | Intended future deployment retained in the architecture; not confirmed as available test hardware. |
+
+A protected battery/power assembly and a separate wrist BLE controller are not confirmed. Physical output remains disabled. Consult the [inventory](docs/phase5/HARDWARE_INVENTORY.md), [compatibility matrix](docs/phase5/COMPATIBILITY_MATRIX.md) and [bench protocol](docs/phase5/BENCH_PLAN.md) before hardware work.
+
+## Try the software
+
+### 1 · Run a hardware-free demonstration
+
+Use Python within the declared **3.11–3.14** range and `uv`. Local validation has used Python 3.12/macOS arm64; CI defines a Linux Python-version matrix. These commands require no camera or motor assembly:
 
 ```sh
 uv sync --frozen --all-extras
-uv run --frozen --all-extras pytest -q
-uv run --frozen --all-extras python scripts/evaluate_research.py
-uv run --frozen --all-extras python scripts/analyze_research.py
+uv run --frozen --all-extras python -m pytest -q
+uv run --frozen --all-extras echotouch-demo \
+  --scenario approach --output results/local/approach-demo.json
+uv run --frozen --all-extras python scripts/verify_phase0.py \
+  --output results/local/readme-phase0-check
 ```
 
-Produces 4200 replays over 200 synthetic sequences (100 held out), CSV metrics,
-compressed raw events/labels/decisions, hashes, error analysis, template-cluster
-intervals and six PNG/PDF figures. No external dataset is downloaded. Real-data
-candidates and unresolved permissions are recorded in [dataset_manifest.json](configs/dataset_manifest.json).
-The [manuscript methodology](manuscript/methodology.md) describes the actual experiment.
-Algorithms receive metric tracks; the generator supplies identities, classes,
-approximate motion and context. No learned perception or physical output is implemented.
+Use a new output path for each run. If the global cache is restricted, prefix commands with `UV_CACHE_DIR=.uv-cache`.
 
-Phase 0 implements an offline synthetic RGB-D → depth sectors → distance-threshold
-alerts → four-motor logical simulator. It also replays registered RGB-D NPZ files.
-There is no trained detector, physical BLE output, wearable firmware or on-device learning.
+### 2 · Explore the experiments or recorded-data dashboard
 
-Experimental aid only; not a replacement for a cane, guide dog or established mobility
-practices. No human testing is authorized by this repository.
-
-## Run
-
-Use Python 3.12 and uv. The lock covers the declared Python 3.11–3.14 range;
-local validation is on Python 3.12/macOS arm64. CI defines a Linux version matrix.
+<details>
+<summary><strong>Synthetic A/B/C study — no external dataset required</strong></summary>
 
 ```sh
-uv sync --frozen --extra dev
-uv run --frozen echotouch-demo --config configs/phase0.json --output results/local/approach.json
-uv run --frozen echotouch-demo --scenario multiple --save-recording results/local/scene.npz --output results/local/multiple.json
-uv run --frozen echotouch-demo --recording results/local/scene.npz --output results/local/replay.json
-uv run --frozen echotouch-demo --scenario dropout --output results/local/dropout.json
-uv run --frozen --extra dev pytest -q
-uv run --frozen --extra dev ruff check .
-uv run --frozen --extra dev ruff format --check .
+uv run --frozen --all-extras python scripts/evaluate_research.py \
+  --output results/local/research-repeat
+uv run --frozen --all-extras python scripts/analyze_research.py \
+  --output results/local/research-repeat
 ```
 
-If a managed workspace restricts the global uv cache, prefix uv commands with
-`UV_CACHE_DIR=.uv-cache`. No privileged install or device is required for simulation.
+Produces the 4,200-run synthetic study, metrics and analysis under a new path. Read the [experiment methods](docs/RESEARCH_ENGINE_METHODS.md) before interpreting the results.
 
-The JSON includes raw alerts, health events, pulse timelines, four motor samples,
-configuration, seeded scene parameters, input/source hashes and scheduler timing samples.
-Motor channels 0–3 correspond to image columns from left to right. This mapping is
-provisional and says nothing about the safe direction in which a person should move.
-`--scenario` supports approach, retreat, empty, multiple, dropout and noisy fixtures.
+</details>
 
-## Project map
+<details>
+<summary><strong>Recorded RGB-D perception and dashboard — optional assets required</strong></summary>
 
-| File | Purpose |
-|---|---|
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Interfaces, units, implemented and future stages |
-| [HARDWARE.md](HARDWARE.md) | Official evidence and unresolved feasibility gates |
-| [RESEARCH_PLAN.md](RESEARCH_PLAN.md) | Hypotheses, baselines and evaluation design |
-| [EXPERIMENTS.md](EXPERIMENTS.md) | Reproduction and metric definitions |
-| [PROGRESS.md](PROGRESS.md) | Verified phase status and environment audit |
-| [DECISIONS.md](DECISIONS.md) | Assumptions and engineering rationale |
-| [LIMITATIONS.md](LIMITATIONS.md) | Technical and scientific constraints |
-| [docs/PHASE1_PLAN.md](docs/PHASE1_PLAN.md) | Detailed gated implementation plan |
-| [docs/research/RELATED_WORK.md](docs/research/RELATED_WORK.md) | Initial primary-source comparison |
-| [manuscript/latex/main.tex](manuscript/latex/main.tex) | Current exploratory manuscript with measured results |
+Acquire the hash-pinned model and permitted TUM subset using [Phase 3 reproduction](docs/phase3/REPRODUCE.md). Once the manifest and model exist locally:
 
-Source is under `src/echotouch`, tests under `tests`, versioned defaults under `configs`.
-Raw Phase 0 verification reports are in `results/phase0`. Generated personal recordings
-belong under ignored `data/` or `results/local/`; do not commit identifiable footage.
-No project license has been selected; obtain permission before external redistribution.
+```sh
+uv run --frozen --all-extras python -m echotouch.run \
+  --mode offline-virtual \
+  --manifest data/phase3/tum-repeat/manifest.json \
+  --output results/local/recorded-demo-new --duration 60 --port 8765
+```
 
+While the run is active, open `http://127.0.0.1:8765`. The 30-frame smoke sequence finishes quickly and closes its server; trace, timing and source artifacts persist. For a persistent static recorded dashboard, follow the `phase3.demo` workflow in the reproduction guide.
 
-### Phase 4 reliability and edge preparation (local, uncommitted)
+The dashboard exposes detections, raw depth, estimated object distances, uncertainty, A/B/C decisions and virtual motor states. Camera and UNO commands are in [Phase 5 reproduction](docs/phase5/REPRODUCE.md). Missing calibration keeps spatial distances unknown; physical mode is gated.
 
-[Implementation report](docs/phase4/IMPLEMENTATION_REPORT.md),
-[acceptance checklist](docs/phase4/ACCEPTANCE.md), and
-[reproduction commands](docs/phase4/REPRODUCE.md) distinguish synthetic, recorded,
-mock/native-controller and unavailable hardware evidence. The software adds
-per-hazard regression traces, calibration candidates, RGB-D ego-motion diagnostics,
-a gated DepthAI adapter, execution profiles, portable C++ wrist logic and a v2
-mock/GATT boundary. No automatic fallback or physical deployment is enabled.
-The Phase4 manuscript supplement compiles; previous experiments are preserved.
+</details>
 
-## Phase 5 software path
+Do not commit identifiable footage, raw personal recordings, model weights or secrets. Local assets belong in ignored `data/` and `results/local/` directories; respect each dataset and model's terms.
 
-The Astra Pro/UNO Q software entrypoint, shared live/replay dashboard, raw recording
-and virtual-only USB service are implemented. Physical output remains disabled.
-See [software handoff](docs/phase5/SOFTWARE_HANDOFF.md) and
-[run commands](docs/phase5/REPRODUCE.md). Real Astra RGB and UNO USB ACKs were
-measured; actual Astra depth, registration and motors remain bench gates.
+## Research library
+
+| Start here | What you will find |
+|:---|:---|
+| [Research question and prior work](docs/research/RESEARCH_GAP.md) | Established ideas, close precedents and the narrower contribution under investigation |
+| [21-paper evidence register](docs/research/EVIDENCE_TABLE.md) | Verified publication links, system details, findings, limitations and relevance |
+| [Research engine methods](docs/RESEARCH_ENGINE_METHODS.md) | Algorithms, labels, metrics, calibration, ablations and statistical scope |
+| [Synthetic measured report](results/research_engine/REPORT.md) | Successful and unsuccessful comparisons with raw artifact links |
+| [Current software handoff](docs/phase5/SOFTWARE_HANDOFF.md) | Implemented, simulated, measured and blocked requirements |
+| [Architecture](ARCHITECTURE.md) · [Progress](PROGRESS.md) | Interfaces, units, historical phase records and engineering milestones |
+| [Audit](docs/audit/2026-11-03_AUDIT.md) · [Limitations](LIMITATIONS.md) | Reproduced weaknesses, readiness gaps and unresolved claims |
+| [LaTeX manuscript](manuscript/latex/main.tex) · [Build guide](manuscript/README.md) | Exploratory manuscript, phase supplements and compilation workflow |
+
+```text
+src/echotouch/      Perception, spatial state, risk, scheduling and virtual output
+phase3/ · phase4/   Reproducible studies, calibration and reliability experiments
+phase5/            Device diagnostics and virtual-only USB transport benchmarks
+firmware/          Portable controller logic; not validated flashed hardware
+configs/           Versioned experiment, asset and deployment configurations
+tests/             Software contracts and regressions
+deployment/tests/ Transport and deployment checks
+results/           Versioned research evidence, including unsuccessful runs
+manuscript/        Research writing, source verification and figures
+docs/              Methods, literature, audits and engineering evidence
+```
+
+The manuscript retains research-assistance disclosures. No participant outcomes, novelty claim or publication acceptance is implied. No project license has been selected; obtain permission before external redistribution.
