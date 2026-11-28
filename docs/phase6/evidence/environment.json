@@ -1,0 +1,17 @@
+{
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.4 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
+  "machine": "aarch64",
+  "kernel": "6.8.0-1078-qcom",
+  "device_tree_model": "Qualcomm Technologies, Inc. Monaco Monza addons",
+  "python": "3.12.3",
+  "cpu_count": 8,
+  "memory": {
+    "MemTotal": "15651824 kB",
+    "MemAvailable": "14659540 kB"
+  },
+  "board_identification": "User identifies connected board as VENTUNO Q; device-tree string is reproduced verbatim, not interpreted as an exact product label.",
+  "opencv": "4.14.0",
+  "numpy": "2.5.4",
+  "onnxruntime": "1.31.1",
+  "physical_actuation": false
+}

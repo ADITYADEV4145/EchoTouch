@@ -106,3 +106,13 @@ timeout. Reuse A/B/C without training a new model. Physical mode fails explicitl
 until MCU/electrical/independent-timeout verification. New user AGENTS instructions
 authorize meaningful checked phase commits and GitHub sync, superseding prior
 phase-local commit restrictions; historical results and disclosures stay intact.
+
+## Phase 6 measured RGB transport (2026-11-27)
+
+Keep strict Astra UVC index-0 identity, host-receive timestamps and process-isolated
+OpenCV deadlines. Use one acknowledged shared-memory slot and the existing bounded
+latest queue. A board experiment with 90 frames per driver-buffer setting found
+one buffer delivered about19.2 FPS, versus about30.1 with two and30.1 with four;
+request two. Property setters remain advisory. Preserve the unsuccessful bulk-pipe
+run and do not attribute its FPS shortfall to IPC alone. Explicit recording has
+frame/byte bounds and no default image retention. RGB-only never arms the UNO.

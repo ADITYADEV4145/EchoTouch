@@ -28,11 +28,11 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** the recorded-data and virtual-output software path is implemented. Astra RGB capture and UNO Q Linux USB acknowledgments have been measured. Actual Astra depth, sustained live RGB-D processing and physical motor output remain validation gates.
+> **Current milestone:** live Astra RGB now runs through the existing pipeline on the connected VENTUNO Q. Bounded capture, fault recovery, recording and RGB-only abstention are implemented. Actual Astra depth, live RGB-D registration and physical motor output remain validation gates. See the [Phase 6 board report](docs/phase6/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
-*README reviewed: November 27, 2026. Device measurements cited below were recorded on November 3, 2026; they do not imply devices are currently connected.*
+*README reviewed: November 27, 2026 (local session). Phase 5 measurements retain their original date; Phase 6 includes new connected-board tests. Each report identifies its evidence and limits.*
 
 ## The research question
 
@@ -85,6 +85,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **08 · Camera and UNO software integration** | Astra-specific acquisition interfaces, calibration-gated fusion, bounded queues, source/inference deadlines, raw recording/replay, shared dashboard and virtual-only UNO USB service | [Software acceptance](docs/phase5/ACCEPTANCE.md) |
 | **09 · Early device measurements** | Actual Astra **RGB** capture and **100 real UNO Q Linux USB acknowledgments**; failure attempts preserved separately | [Evidence and limits](docs/phase5/SOFTWARE_HANDOFF.md) |
 | **10 · Lab bring-up preparation** | Product-label inventory, exact-device compatibility matrix and staged camera/board/electrical checklist | [Inventory](docs/phase5/HARDWARE_INVENTORY.md) · [Bring-up plan](docs/phase5/BRINGUP_CHECKLIST.md) |
+| **11 · Live RGB on the edge board** | Exact Astra identity, bounded shared-memory capture, structured telemetry, fault recovery and private recording/replay; no depth substitution | [Phase 6 implementation and gates](docs/phase6/IMPLEMENTATION_REPORT.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -92,9 +93,9 @@ Phase reports preserve their original dates and historical status wording. The s
 
 | Evidence class | Observation | What it establishes—and its limit |
 |:---|:---|:---|
-| **Software verification** | **269 passing tests** in the November 27 local full suite; lint/format checks passed | Tested software contracts, including deployment tests. Unit tests do not validate physical electronics. |
+| **Software verification** | **295 passing tests locally**; **293 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics. [Phase 6](docs/phase6/IMPLEMENTATION_REPORT.md) |
 | **Real recorded RGB-D** | **30 TUM frame pairs → 198 estimated detections**, zero runtime errors in the final software smoke run | Recorded perception-to-scheduling integration. Detection counts are not accuracy scores; TUM calibration is not Astra calibration. [Run](results/phase5_offline_v5/summary.json) |
-| **Actual camera RGB** | **79 frames at 1280 × 720** during a three-second native probe | Color capture only. Sustained integrated live processing and actual Astra depth remain unverified. [Report](docs/phase5/SOFTWARE_HANDOFF.md) |
+| **Actual camera RGB** | **79 frames at 1280 × 720** during a three-second native probe | Historical color-only probe. New sustained RGB and recovery evidence is in [Phase 6](docs/phase6/IMPLEMENTATION_REPORT.md); actual Astra depth remains unverified. [Report](docs/phase5/SOFTWARE_HANDOFF.md) |
 | **Actual UNO Q USB** | **100 ACKs**, median **1.1543 ms**, p95 **2.5117 ms** round trip | One board/run, Linux diagnostic service, virtual output. This is neither BLE nor physical motor latency. [Raw summary](results/phase5_uno_v2/summary.json) |
 | **Portable controller + mock link** | 30-frame replay with **three explicit duty-limit refusals** | Native logic exercised with virtual timing and mock BLE; no MCU flash or physical motor test. [Run](results/phase4_recorded_v7/summary.json) |
 
@@ -145,7 +146,7 @@ Learned prioritization, personalization and deployment on the originally intende
 | **Four Adafruit PID1201 motors** | Four packages visible; physical operation untested. |
 | **DRV2605L driver boards + TCA9548A mux** | At least two distinct PID2305 driver packages and one PID2717 mux confirmed visually. Four drivers are not yet confirmed; the mux is not a third motor driver. |
 | **Two push buttons** | Visible; contact mapping, pause circuit and behavior unverified. |
-| **VENTUNO Q + OAK-D S2** | Intended future deployment retained in the architecture; not confirmed as available test hardware. |
+| **VENTUNO Q + Astra Pro** | User-identified connected target; Ubuntu 24.04.4 ARM64 and real RGB capture verified during Phase 6. Qualcomm device-tree string is recorded in the report. OAK-D S2 remains unconfirmed. |
 
 A protected battery/power assembly and a separate wrist BLE controller are not confirmed. Physical output remains disabled. Consult the [inventory](docs/phase5/HARDWARE_INVENTORY.md), [compatibility matrix](docs/phase5/COMPATIBILITY_MATRIX.md) and [bench protocol](docs/phase5/BENCH_PLAN.md) before hardware work.
 

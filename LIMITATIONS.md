@@ -90,3 +90,14 @@ The diagnostic service cannot actuate GPIO/I²C; source/lease tests are not MCU
 watchdog evidence. RGB-only detections have no invented metric depth. Product-pair
 calibration binding is not unique-unit binding. Actual camera motion and safe
 routes remain unknown. See docs/phase5/SOFTWARE_HANDOFF.md for remaining gates.
+
+## Phase 6 RGB scope
+
+Live RGB tests establish only the measured board/camera acquisition and virtual
+processing path. Host receive timestamps cannot establish exposure latency,
+physical duplicate frames or V4L2 device losses; those fields remain unknown.
+Three-minute runs cannot establish long-duration memory stability, power or thermal
+safety. The driver-buffer comparison has one short run per condition and no
+randomization; it is engineering diagnosis, not a statistically validated benchmark.
+Depth opening/registration, calibrated geometry, physical motors, wearable fit,
+accelerator execution and participant benefit remain separate unvalidated gates.

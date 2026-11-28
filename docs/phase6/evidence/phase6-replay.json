@@ -1,0 +1,44 @@
+{
+  "recording": {
+    "dataset": "live Astra Pro or explicitly selected offline replay",
+    "license": "private laboratory capture; no independent labels",
+    "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence"
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1,
+    "warmup_ms": 115.025518,
+    "warmup_scope": "discarded synthetic initialization input; not a measured scene"
+  },
+  "source_sha256": "01e4271d3b5761a8418e330f91ac8d8f7000c5c0e746ce307554fd2645f09375",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "offline-virtual",
+  "physical_output": false,
+  "frames": 45,
+  "rgb_detections": 37,
+  "depth_frames": 0,
+  "states": {
+    "rgb_only_depth_unavailable": 45
+  },
+  "errors": [],
+  "initialization_ms": 259.928875,
+  "duration_s": 4.30099340400011,
+  "throughput_fps": 10.46269914251625,
+  "queue_drops": 0,
+  "queue_drop_percent": 0.0,
+  "process_peak_rss_raw": 118452,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 106.00144133585107,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}

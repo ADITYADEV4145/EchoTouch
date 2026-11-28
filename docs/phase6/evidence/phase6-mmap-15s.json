@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "requested_config": {
+    "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "backend": "v4l2",
+    "open_timeout_s": 4.0,
+    "read_timeout_s": 1.0
+  },
+  "policy": {
+    "max_age_s": 0.25,
+    "reconnect_attempts": 5,
+    "backoff_s": 0.5,
+    "duration_s": 15.0
+  },
+  "input_kind": "live_rgb",
+  "state": "STOPPED",
+  "terminal_state": "STOPPED",
+  "available": false,
+  "fault": null,
+  "metadata": {
+    "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+    "resolved_node": "/dev/video0",
+    "usb_vid": "2bc5",
+    "usb_pid": "0501",
+    "video_index": 0,
+    "requested": {
+      "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+      "width": 640,
+      "height": 480,
+      "fps": 30.0,
+      "backend": "v4l2",
+      "open_timeout_s": 4.0,
+      "read_timeout_s": 1.0
+    },
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "fourcc": 1448695129,
+    "backend": "V4L2",
+    "property_set_accepted": {
+      "width": true,
+      "height": true,
+      "fps": true,
+      "convert_rgb": true,
+      "buffer_size": true
+    },
+    "channel_order": "RGB8",
+    "timestamp_kind": "host_receive_monotonic",
+    "exposure_timestamp_available": false,
+    "depth_available": false
+  },
+  "requested_fps": 30.0,
+  "negotiated_fps": 30.0,
+  "window_capture_fps": 19.22387521668882,
+  "capture_fps": 19.22387521668882,
+  "frame_age_s": 0.1682424139999057,
+  "counters": {
+    "received_packets": 253,
+    "valid_frames": 253,
+    "processed_frames": 253,
+    "duplicate_packets": 0,
+    "stale_frames": 0,
+    "invalid_frames": 0,
+    "source_sequence_gaps": 0,
+    "failures": 0,
+    "timeouts": 0,
+    "reconnect_attempts": 0,
+    "recoveries": 0,
+    "post_processing_stale": 0
+  },
+  "failure_reasons": {},
+  "queue": {
+    "capacity": 2,
+    "depth": 0,
+    "seen": 253,
+    "dropped": 0,
+    "coalesced": 0,
+    "high_water": 1
+  },
+  "frame_intervals_s": {
+    "n": 252,
+    "median": 0.06347333050007364,
+    "p95": 0.0673522644498007,
+    "p99": 0.06848770715015234,
+    "max": 0.06932289300038974
+  },
+  "read_call_wall_s": {
+    "n": 253,
+    "median": 0.062052317000052426,
+    "p95": 0.06606746260022191,
+    "p99": 0.06748127184018812,
+    "max": 0.3750429929996244
+  },
+  "host_to_queue_age_s": {
+    "n": 253,
+    "median": 0.0009348969997517997,
+    "p95": 0.0016826988001412242,
+    "p99": 0.002171061680091952,
+    "max": 0.004558647000521887
+  },
+  "reconnection_duration_s": {
+    "n": 0,
+    "median": null,
+    "p95": null,
+    "p99": null,
+    "max": null
+  },
+  "parent_cpu_percent": 1.9213939081913645,
+  "parent": {
+    "pid": 100390,
+    "current_rss_bytes": 37425152,
+    "cpu_time_s": 1.22
+  },
+  "capture_worker": null,
+  "parent_peak_rss_raw": 36792,
+  "rss_raw_units": "bytes macOS; KiB Linux",
+  "transitions": [
+    {
+      "state": "DISCONNECTED",
+      "host_s": 7028.066417265,
+      "reason": null
+    },
+    {
+      "state": "CONNECTING",
+      "host_s": 7028.067457213,
+      "reason": null
+    },
+    {
+      "state": "STREAMING",
+      "host_s": 7029.971983217,
+      "reason": null
+    },
+    {
+      "state": "STOPPED",
+      "host_s": 7043.243729013,
+      "reason": "cancelled_or_duration_complete"
+    }
+  ],
+  "diagnostic_window": 4096,
+  "hardware_dropped_frames": null,
+  "hardware_duplicate_frames": null,
+  "exposure_to_host_latency_s": null,
+  "depth_available": false,
+  "physical_output": false,
+  "frames": 253,
+  "status": "rgb_only_depth_unavailable",
+  "capture_tested": true,
+  "requested": {
+    "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "backend": "v4l2",
+    "open_timeout_s": 4.0,
+    "read_timeout_s": 1.0
+  },
+  "error": null,
+  "rgb_shape": [
+    480,
+    640,
+    3
+  ],
+  "recording": null,
+  "elapsed_s": 15.180028676999427,
+  "success": true
+}

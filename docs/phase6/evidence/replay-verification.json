@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "recorded_frames": 45,
+  "persistent_bytes": 18358699,
+  "index_sha256": "5bda165188f16b449cec39546816434c8293671dd91edead8b83d11fc1d49a0b",
+  "manifest_sha256": "13586c27380207351bca94119697ea54061c29971a91cae8185310dc8b8fdc86",
+  "checks": {
+    "phase6-inference": {
+      "frames_checked": 213,
+      "depth_decisions": "abstained",
+      "physical_output": false,
+      "input_kinds": [
+        "live_rgb"
+      ]
+    },
+    "phase6-replay": {
+      "frames_checked": 45,
+      "depth_decisions": "abstained",
+      "physical_output": false,
+      "input_kinds": [
+        "recorded_rgb"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "capture": {
+    "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "backend": "v4l2",
+    "open_timeout_s": 4.0,
+    "read_timeout_s": 1.0
+  },
+  "stream": {
+    "capacity": 2,
+    "max_age_s": 0.25,
+    "reconnect_attempts": 5,
+    "backoff_s": 0.5,
+    "duration_s": 60
+  },
+  "recording": {
+    "compression": "compressed",
+    "max_frames": 300,
+    "max_bytes": 268435456
+  }
+}

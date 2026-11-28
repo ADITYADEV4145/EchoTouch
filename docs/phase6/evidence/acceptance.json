@@ -1,0 +1,57 @@
+[
+  {
+    "gate": "existing_tests",
+    "status": "PASS",
+    "evidence": "295 local,293 board; explicit hardware/asset skips"
+  },
+  {
+    "gate": "real_astra_rgb_probe",
+    "status": "PASS",
+    "evidence": "Strict identity; two opt-in hardware tests passed"
+  },
+  {
+    "gate": "sustained_capture_memory",
+    "status": "PASS",
+    "evidence": "Finite180s run;5353frames; bounded telemetry and final30-sample RSS plateau; endurance remains untested"
+  },
+  {
+    "gate": "physical_disconnect_degradation",
+    "status": "PASS",
+    "evidence": "User-confirmed cable removal; missing by-id path, unavailable, bounded recovery"
+  },
+  {
+    "gate": "recording_order_timing",
+    "status": "PASS",
+    "evidence": "45 real saved frames replayed with exact source metadata/hash/order"
+  },
+  {
+    "gate": "rgb_only_status",
+    "status": "PASS",
+    "evidence": "All checked live/replay rows abstain from distances"
+  },
+  {
+    "gate": "physical_output_inhibited",
+    "status": "PASS",
+    "evidence": "Software gating verified; physical hardware behavior untested"
+  },
+  {
+    "gate": "actual_depth_registration",
+    "status": "NOT TESTED",
+    "evidence": "Prior OpenNI timeouts unresolved"
+  },
+  {
+    "gate": "physical_mcu_motors_ble",
+    "status": "NOT TESTED",
+    "evidence": "No actuation or electrical integration attempted"
+  },
+  {
+    "gate": "power_thermal_endurance",
+    "status": "NOT TESTED",
+    "evidence": "No qualified measurement"
+  },
+  {
+    "gate": "participant_benefit",
+    "status": "NOT TESTED",
+    "evidence": "No participant study or accuracy labels"
+  }
+]

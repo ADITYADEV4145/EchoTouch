@@ -2,7 +2,6 @@
 
 import json
 import threading
-from collections import deque
 from dataclasses import asdict
 from enum import Enum
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -16,6 +15,7 @@ import numpy as np
 from echotouch.research.events import Snapshot
 from echotouch.research.scheduling import EventScheduler
 from echotouch.sensors.recording import ObservationRecorder
+from echotouch.sensors.transport import LatestObservations  # noqa: F401 — compatibility export
 from echotouch.spatial_runtime import SpatialRuntime
 from echotouch.tactile import Preferences, VirtualWrist, dispatch
 from echotouch.vision.contracts import CameraMotion
@@ -26,30 +26,6 @@ def json_default(value):
     if isinstance(value, Enum):
         return value.value
     raise TypeError(type(value).__name__)
-
-
-class LatestObservations:
-    def __init__(self):
-        self.queue = deque(maxlen=2)
-        self.lock = threading.Lock()
-        self.seen = 0
-        self.dropped = 0
-
-    def put(self, item):
-        with self.lock:
-            self.seen += 1
-            if len(self.queue) == 2:
-                self.dropped += 1
-            self.queue.append(item)
-
-    def latest(self):
-        with self.lock:
-            if not self.queue:
-                return None
-            self.dropped += len(self.queue) - 1
-            item = self.queue.pop()
-            self.queue.clear()
-            return item
 
 
 class DetectorDeadline:
@@ -171,6 +147,11 @@ class LivePipeline:
         row["image"] = "/rgb.jpg"
         row["sensor_status"] = observation.status
         row["pairing"] = observation.pairing
+        row["input_kind"] = observation.input_kind
+        row["depth_available"] = observation.depth is not None
+        row["distance_decisions"] = (
+            "available_camera_relative" if frame is not None else "abstained"
+        )
         row["physical_output"] = False
         return row
 
@@ -208,6 +189,15 @@ class Dashboard:
         self.record_number = 0
         self.metrics = {}
         self.server = None
+        self.recording_options = {}
+        self.enable_images = True
+        self.depth_values = None
+
+    def invalidate(self, reason, metrics=None):
+        with self.lock:
+            self.row = self.rgb = self.depth = self.depth_values = None
+            self.health = reason
+            self.metrics = metrics or {}
 
     def update(self, observation, row, metrics):
         import cv2
@@ -216,9 +206,9 @@ class Dashboard:
         depth = observation.depth.depth_m() if observation.depth else None
         rgb_bytes = None
         depth_bytes = None
-        if rgb is not None:
+        if rgb is not None and self.enable_images:
             rgb_bytes = cv2.imencode(".jpg", cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))[1].tobytes()
-        if depth is not None:
+        if depth is not None and self.enable_images:
             display = np.zeros(depth.shape, np.uint8)
             valid = np.isfinite(depth) & (depth > 0)
             display[valid] = (255 * np.clip(depth[valid] / 8, 0, 1)).astype(np.uint8)
@@ -232,7 +222,8 @@ class Dashboard:
             self.health = row["spatial_status"] if "spatial_status" in row else row["sensor_status"]
             self.metrics = metrics
             if self.recording:
-                self.recorder.append(observation)
+                if not self.recorder.append(observation):
+                    self.recording = False
 
     def set_recording(self, enabled):
         if type(enabled) is not bool:
@@ -247,6 +238,7 @@ class Dashboard:
                         "physical_output": False,
                         "alignment": "unverified unless supplied calibration evidence",
                     },
+                    **self.recording_options,
                 )
             self.recording = enabled
 
@@ -258,6 +250,7 @@ class Dashboard:
                 "row": self.row,
                 "summary": self.summary,
                 "recording": self.recording,
+                "recording_status": self.recorder.status() if self.recorder else None,
                 "metrics": self.metrics,
                 "has_depth": self.depth is not None,
                 "depth_status": "Measured depth; click depth-image pixels (not RGB pixels)"

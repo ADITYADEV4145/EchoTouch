@@ -1,0 +1,11 @@
+........................................................................ [ 24%]
+....................................ss.................................. [ 48%]
+...............ss....................................................... [ 72%]
+........................................................................ [ 96%]
+.........                                                                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_phase6_hardware.py:21: requires explicit ECHOTOUCH_TEST_CAMERA=1 and exact Astra UVC on Linux
+SKIPPED [1] tests/test_phase6_hardware.py:35: requires explicit ECHOTOUCH_TEST_CAMERA=1 and exact Astra UVC on Linux
+SKIPPED [1] tests/test_real_assets.py:17: optional licensed local recording/model not acquired
+SKIPPED [1] tests/test_real_assets.py:39: optional local assets not acquired
+293 passed, 4 skipped in 9.94s

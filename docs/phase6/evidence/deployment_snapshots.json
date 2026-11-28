@@ -1,0 +1,11 @@
+{
+  "deployment": {
+    "archive_sha256": "c0a641813f46b12f7cd2bc5f18cfba32728556ed143f0cc170a57ee2c2a5de0b"
+  },
+  "deployment-v2": {
+    "archive_sha256": "933a52d7e4ae9096604116c7adb035ff3d0c415da014510646baa9868888327f"
+  },
+  "deployment-v3": {
+    "archive_sha256": "c0bac82c281965224616201b04dfce4bd9416b109bd6f4b31223a6347a8101f0"
+  }
+}

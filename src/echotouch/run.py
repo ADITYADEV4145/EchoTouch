@@ -16,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 
-from echotouch.camera import arguments, source
+from echotouch.camera import arguments, settings, source
 from echotouch.edge.runtime import TimedDetector
 from echotouch.evidence import freeze_package
 from echotouch.live import (
@@ -28,6 +28,7 @@ from echotouch.live import (
 )
 from echotouch.sensors.orbbec import Observation, Registration, Sample
 from echotouch.sensors.recording import replay
+from echotouch.sensors.stream import RGBStream
 from echotouch.tactile import Preferences
 from echotouch.uno import AdbJSONTransport, UnoClient
 from echotouch.vision.detector import YoloXNano
@@ -38,6 +39,7 @@ MODEL_SHA = "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
 
 def _run(args, detector_enabled=True):
     with ExitStack() as resources:
+        _, _, recording_options = settings(args)
         if getattr(args, "mode", "live-virtual") == "live-physical":
             raise RuntimeError(
                 "Physical mode disabled: verified wiring, one-motor tests, MCU output "
@@ -79,8 +81,11 @@ def _run(args, detector_enabled=True):
         }
         dashboard = Dashboard(args.output, summary)
         resources.callback(dashboard.close)
-        port = dashboard.serve(args.port)
-        print(f"Dashboard http://127.0.0.1:{port} ; physical output DISABLED", flush=True)
+        dashboard.recording_options = recording_options
+        dashboard.enable_images = not getattr(args, "no_dashboard", False)
+        if not getattr(args, "no_dashboard", False):
+            port = dashboard.serve(args.port)
+            print(f"Dashboard http://127.0.0.1:{port} ; physical output DISABLED", flush=True)
         if getattr(args, "record", False):
             dashboard.set_recording(True)
         node = None
@@ -96,6 +101,7 @@ def _run(args, detector_enabled=True):
         offline = getattr(args, "mode", "live-virtual") == "offline-virtual"
         camera = None
         recorded = None
+        managed = False
         if offline:
             if getattr(args, "manifest", None):
                 recording = PNGRecording(args.manifest)
@@ -112,6 +118,9 @@ def _run(args, detector_enabled=True):
             camera = source(args)
             resources.callback(camera.close)
             camera.start()
+            managed = isinstance(camera, RGBStream)
+            if managed:
+                latest = camera.queue
 
             def acquire():
                 while not stop.is_set():
@@ -125,7 +134,8 @@ def _run(args, detector_enabled=True):
                         return
                     latest.put((observation, time.perf_counter_ns() - start))
 
-            threading.Thread(target=acquire, daemon=True).start()
+            if not managed:
+                threading.Thread(target=acquire, daemon=True).start()
         # UNO command calls and the source watchdog are serialized; no concurrent RPCs.
         node_lock = threading.Lock()
 
@@ -148,6 +158,8 @@ def _run(args, detector_enabled=True):
         start_wall = time.monotonic()
         cpu = resource.getrusage(resource.RUSAGE_SELF)
         init_ns = time.perf_counter_ns() - startup
+        next_diagnostic = start_wall
+        diagnostics = resources.enter_context((args.output / "camera_diagnostics.jsonl").open("x"))
         try:
             with (args.output / "trace.jsonl").open("x") as trace:
                 while not stop.is_set() and time.monotonic() - start_wall < args.duration:
@@ -178,15 +190,39 @@ def _run(args, detector_enabled=True):
                             observation = value
                         acquisition_ns = time.perf_counter_ns() - compute_start
                     else:
-                        item = latest.latest()
-                        if item is None:
-                            time.sleep(0.002)
-                            continue
-                        observation, acquisition_ns = item
+                        if managed:
+                            now = time.monotonic()
+                            if now >= next_diagnostic:
+                                diagnostics.write(
+                                    json.dumps(camera.snapshot(), allow_nan=False) + "\n"
+                                )
+                                diagnostics.flush()
+                                next_diagnostic = now + getattr(args, "diagnostic_interval", 1)
+                            try:
+                                observation, acquisition_ns = camera.read()
+                            except TimeoutError:
+                                if not camera.available():
+                                    pipeline.__init__(detector, registration, preferences)
+                                    dashboard.invalidate("camera_unavailable", camera.snapshot())
+                                continue
+                            except StopIteration:
+                                if camera.terminal_state == "UNAVAILABLE":
+                                    errors.append("camera_unavailable: " + str(camera.last_fault))
+                                break
+                        else:
+                            item = latest.latest()
+                            if item is None:
+                                time.sleep(0.002)
+                                continue
+                            observation, acquisition_ns = item
                         stamps = [
                             s.host_s for s in (observation.rgb, observation.depth) if s is not None
                         ]
-                        if not 0 <= time.monotonic() - min(stamps) < 0.25:
+                        if (
+                            not 0
+                            <= time.monotonic() - min(stamps)
+                            < (camera.max_age if managed else 0.25)
+                        ):
                             raise TimeoutError("stale queued camera frame")
                     source_ms = (
                         time.monotonic_ns() // 1000000 if offline else int(min(stamps) * 1000)
@@ -196,11 +232,19 @@ def _run(args, detector_enabled=True):
                         if offline_frame is not None
                         else pipeline.process(observation)
                     )
-                    if not offline and time.monotonic_ns() // 1000000 - source_ms >= 250:
+                    if not offline and time.monotonic() - min(stamps) >= (
+                        camera.max_age if managed else 0.25
+                    ):
+                        if managed:
+                            with camera.lock:
+                                camera.counters["post_processing_stale"] += 1
+                            pipeline.__init__(detector, registration, preferences)
+                            dashboard.invalidate("post_perception_stale", camera.snapshot())
+                            continue
                         raise TimeoutError("post-perception source deadline")
                     row["timing_ns"]["camera_acquisition_ns"] = acquisition_ns
                     row["uno"] = {"status": "not_connected", "physical_output": False}
-                    if node:
+                    if node and observation.depth is not None:
                         command_start = time.perf_counter_ns()
                         with node_lock:
                             if node.last_ack is None:
@@ -218,6 +262,16 @@ def _run(args, detector_enabled=True):
                         )
                         if "processing_ns" in ack:
                             row["timing_ns"]["uno_processing_ns"] = ack["processing_ns"]
+                    if node and observation.depth is None:
+                        with node_lock:
+                            node.close()
+                        row["uno"] = {"status": "inhibited_rgb_only", "physical_output": False}
+                    if managed:
+                        row["camera"] = {
+                            "epoch": observation.epoch,
+                            "frame_id": observation.rgb.sequence,
+                            "depth_available": False,
+                        }
                     row["timing_ns"]["end_to_end_software_ns"] = (
                         time.perf_counter_ns() - compute_start
                     )
@@ -238,6 +292,8 @@ def _run(args, detector_enabled=True):
                         "algorithm": algorithm,
                         "software_latency_ms": row["timing_ns"]["end_to_end_software_ns"] / 1e6,
                     }
+                    if managed:
+                        metrics["camera"] = camera.snapshot()
                     dashboard.update(observation, row, metrics)
                     trace.write(json.dumps(row, default=json_default, allow_nan=False) + "\n")
                     trace.flush()
@@ -250,6 +306,8 @@ def _run(args, detector_enabled=True):
                     node.close()
             if camera:
                 camera.close()
+                if managed:
+                    summary["camera"] = camera.snapshot()
             dashboard.health = "stopped: " + (";".join(errors) if errors else "run complete")
             dashboard.close()
         duration = time.monotonic() - start_wall
@@ -338,8 +396,10 @@ def main():
     parser.add_argument("--uno-device")
     parser.add_argument("--uno-service")
     args = parser.parse_args()
-    if not 0 < args.duration <= 3600:
-        parser.error("duration must be 0..3600 seconds")
+    try:
+        settings(args)
+    except (ValueError, TypeError) as exc:
+        parser.error(str(exc))
     report = run(args)
     if report["errors"]:
         raise SystemExit(2)

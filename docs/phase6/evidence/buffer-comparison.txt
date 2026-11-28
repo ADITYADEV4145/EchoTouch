@@ -1,0 +1,26 @@
+[
+  {
+    "driver_buffers": 1,
+    "frames": 90,
+    "duration_s": 4.687705932999961,
+    "width": 640,
+    "height": 480,
+    "fps_property": 30.0
+  },
+  {
+    "driver_buffers": 2,
+    "frames": 90,
+    "duration_s": 2.987971700000344,
+    "width": 640,
+    "height": 480,
+    "fps_property": 30.0
+  },
+  {
+    "driver_buffers": 4,
+    "frames": 90,
+    "duration_s": 2.99438453699986,
+    "width": 640,
+    "height": 480,
+    "fps_property": 30.0
+  }
+]

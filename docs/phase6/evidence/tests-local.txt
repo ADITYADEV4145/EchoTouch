@@ -1,0 +1,9 @@
+........................................................................ [ 24%]
+....................................ss.................................. [ 48%]
+........................................................................ [ 72%]
+........................................................................ [ 96%]
+.........                                                                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_phase6_hardware.py:21: requires explicit ECHOTOUCH_TEST_CAMERA=1 and exact Astra UVC on Linux
+SKIPPED [1] tests/test_phase6_hardware.py:35: requires explicit ECHOTOUCH_TEST_CAMERA=1 and exact Astra UVC on Linux
+295 passed, 2 skipped in 20.40s

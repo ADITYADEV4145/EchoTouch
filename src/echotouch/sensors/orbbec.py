@@ -14,6 +14,7 @@ from pathlib import Path
 import numpy as np
 
 from echotouch.input import Frame
+from echotouch.sensors.uvc import UVC  # noqa: F401 — compatibility export
 from echotouch.vision.contracts import CameraModel
 
 
@@ -41,7 +42,12 @@ class Sample:
         if self.units_m is not None and self.units_m not in (0.001, 0.0001, 1.0):
             raise ValueError("unsupported OpenNI depth units")
         if self.units_m is None:
-            if self.image.dtype != np.uint8 or self.image.ndim != 3 or self.image.shape[2] != 3:
+            if (
+                self.image.dtype != np.uint8
+                or self.image.ndim != 3
+                or self.image.shape[2] != 3
+                or min(self.image.shape[:2]) < 1
+            ):
                 raise ValueError("RGB requires HxWx3 uint8")
         elif self.units_m == 1.0:
             if self.image.ndim != 2 or not np.issubdtype(self.image.dtype, np.floating):
@@ -145,38 +151,6 @@ class NativeRGB:
             self.diagnostics = None
 
 
-class UVC:
-    """Linux RGB must use an explicitly provisioned /dev/v4l/by-id Astra path."""
-
-    def __init__(self, path):
-        if not str(path).startswith("/dev/v4l/by-id/") or "astra" not in str(path).lower():
-            raise ValueError("explicit Astra by-id UVC path required")
-        self.path, self.capture, self.sequence = str(path), None, 0
-
-    def start(self):
-        import cv2
-
-        self.capture = cv2.VideoCapture(self.path, cv2.CAP_V4L2)
-        if not self.capture.isOpened():
-            self.close()
-            raise ConnectionError("Astra UVC open failed")
-
-    def read(self):
-        import cv2
-
-        ok, bgr = self.capture.read()
-        if not ok:
-            raise ConnectionError("Astra UVC read failed")
-        value = Sample(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB), time.monotonic(), self.sequence, None)
-        self.sequence += 1
-        return value
-
-    def close(self):
-        if self.capture is not None:
-            self.capture.release()
-        self.capture = None
-
-
 class OpenNIDepth:
     """Vendor C++ bridge; library and vendor plugins must match actual target ABI."""
 
@@ -255,6 +229,7 @@ class Observation:
     status: str
     pairing: str
     dropped: int
+    input_kind: str = "unspecified"
 
 
 class AstraPro:

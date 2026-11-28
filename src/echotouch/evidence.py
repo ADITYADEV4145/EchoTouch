@@ -12,13 +12,15 @@ def freeze_package(output):
     paths = {
         p for pattern in ("**/*.py", "**/*.html") for p in package.glob(pattern) if p.is_file()
     }
-    for directory in (root / "deployment/phase5", root / "phase5"):
+    for directory in (root / "deployment/phase5", root / "phase5", root / "configs/phase6"):
         if directory.exists():
             paths.update(
                 p
                 for p in directory.glob("*")
-                if p.is_file() and p.suffix in (".py", ".cpp", ".swift", ".txt")
+                if p.is_file() and p.suffix in (".py", ".cpp", ".swift", ".txt", ".json")
             )
+    if (root / "pyproject.toml").exists():
+        paths.add(root / "pyproject.toml")
     if (root / "uv.lock").exists():
         paths.add(root / "uv.lock")
     manifest = {

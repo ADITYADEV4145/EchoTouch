@@ -1,0 +1,32 @@
+{
+  "samples": 176,
+  "origin_host_monotonic_s": 7799.871989049,
+  "parent": {
+    "warmup_policy": "discard first 10 diagnostic samples",
+    "min_bytes": 37699584,
+    "max_bytes": 38211584,
+    "first_bytes": 37699584,
+    "last_bytes": 38211584,
+    "slope_bytes_per_sample": 3399.327274039084,
+    "final_30_samples": {
+      "n": 30,
+      "min_bytes": 38211584,
+      "max_bytes": 38211584,
+      "delta_bytes": 0
+    }
+  },
+  "worker": {
+    "warmup_policy": "discard first 10 diagnostic samples",
+    "min_bytes": 50315264,
+    "max_bytes": 50315264,
+    "first_bytes": 50315264,
+    "last_bytes": 50315264,
+    "slope_bytes_per_sample": 1.454678335560844e-10,
+    "final_30_samples": {
+      "n": 30,
+      "min_bytes": 50315264,
+      "max_bytes": 50315264,
+      "delta_bytes": 0
+    }
+  }
+}

@@ -69,3 +69,15 @@ Future experiment manifest must include dataset/license/version, split IDs, anno
 version, model weights and digest, preprocessing, calibration, source revision/dirty
 state, lock hash, configuration/seed, hardware/OS/runtime, raw outputs and analysis version.
 Current reports have no trained model or dataset; those fields are not applicable.
+
+## Phase 6 connected-board RGB diagnostics
+
+See [implementation and adverse outcomes](docs/phase6/IMPLEMENTATION_REPORT.md).
+Real capture and inference are separate measurements: final capture5353 frames in
+180.12s (30.052 streaming FPS); actual CPU live perception213 frames in20.14s
+(10.57 pipeline FPS), with bounded application drops. A user-confirmed physical
+Astra removal recovered after14.524s including unplug/backoff. Private45-frame
+RGB recording/replay preserved original metadata and all depth decisions abstained.
+No independent event labels, accuracy scores, motor latency or participant outcomes
+were produced. Full image-free diagnostics/CSV/figure and source hashes are under
+docs/phase6/evidence. Original synthetic results remain unchanged.

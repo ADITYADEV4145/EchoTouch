@@ -136,3 +136,15 @@ stale virtual output. Missing registration yields 2D-only detections with unknow
 object distances. A shared loopback dashboard exposes state and private recording;
 no physical actuation endpoint exists. The future Linux-to-MCU RouterBridge and
 electrical watchdog remain hardware work. See docs/phase5/PROTOCOL.md.
+
+## Phase 6 live Astra RGB path
+
+The exact Linux Astra UVC adapter uses a disposable OpenCV worker with bounded
+open/read deadlines. One acknowledged shared RGB slot transfers pixels; the parent
+makes one owned read-only copy before ACK. RGBStream owns acquisition, a bounded
+latest-frame queue and the seven-state fault/recovery machine. The existing run
+entrypoint consumes that queue directly and retains LivePipeline, A/B/C and the
+shared dashboard. Faults discard queued frames and invalidate stale display state.
+No parallel application or additional acquisition queue is introduced. Observation
+input_kind distinguishes live and recorded RGB; missing depth forces distance
+abstention and suppresses all UNO arm/pattern commands from RGB-only processing.

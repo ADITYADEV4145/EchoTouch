@@ -296,3 +296,32 @@ unsandboxed USB scan and ADB list contain no test devices; user will reconnect i
 the lab tomorrow. Exact PCB revisions, firmware, complete driver quantity and
 physical power remain unverified. New directive text stops during Phase5B; remaining
 sections requested. No circuit, image, MCU firmware or physical output changed.
+
+## Phase 6 — connected-board live Astra RGB (2026-11-27 local session)
+
+Extended the existing UVC/Observation/LivePipeline/recorder/dashboard boundaries;
+no replacement app. Strict Astra index0 identity, isolated OpenCV deadlines,
+acknowledged shared-memory RGB transport, bounded latest queue, seven-state
+recovery, structured CPU/RSS/FPS diagnostics and explicit recording retention.
+RGB-only distance decisions abstain and never arm/send UNO patterns.
+
+Measured baseline269 local /267+2 optional board skips. Final295 local tests pass
+with2 explicit hardware skips; board293 pass with4 hardware/optional-TUM skips.
+Both separately opted-in real-camera tests pass. Ruff/format and JS syntax pass;
+Phase0 and all1170 historical runs reproduce. The original board checkout remains
+clean and no UVC worker remains after shutdown.
+
+Actual final uninterrupted capture:5353 RGB frames/180.12s,30.052 streaming FPS,
+zero failures/application drops, bounded memory plateau in the final30 samples.
+The user physically unplugged/reconnected Astra during a separate180s diagnostic;
+missing-path/unavailable states and14.524s fault-to-fresh recovery were measured.
+Real CPU perception:213 frames/20.14s,10.57 pipeline FPS,331 application drops;
+45 privately recorded frames replayed with exact timing/order/hash checks. Final
+source-matched live smoke:37 frames, zero errors. No accuracy or exposure-latency
+claim. Initial19.19 FPS implementation and intermediate19.22 FPS run retained.
+
+Full evidence, PASS/NOT TESTED gates and limitations:
+docs/phase6/IMPLEMENTATION_REPORT.md; reproduction:docs/phase6/BRINGUP.md.
+Actual depth/registration, MCU/electrical/physical motors/BLE, accelerator,
+power/thermal/endurance/CAD and participant evaluation remain open. Phase6
+validates the RGB acquisition/virtual-processing scope, not the complete wearable.
