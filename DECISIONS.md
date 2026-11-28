@@ -128,3 +128,18 @@ rather than replace metric tracking. Treat flow, association and confirmation as
 uncalibrated diagnostics. Actual Tiny deadline failure revealed capture-success
 CLI reporting; final status now distinguishes unavailable inference and exits
 nonzero while capture can continue. Preserve zero-confirmation live results.
+
+## Phase 8 — reuse, abstention and adverse results
+
+Retain A/B/C as algorithm names and use context/awareness/urgent for intent priority.
+Keep existing tracking/scoring/scheduling/patterns; expose weights without changing
+default math. Gate unsupported measurements explicitly and never infer RGB scale.
+Keep physical output disabled. Accept that virtual acceptance and ACK are distinct
+from physical delivery. Preserve proposal-based scheduler cooldown for historical
+compatibility and document its refused-delivery retry limitation.
+
+Freeze the policy before experimentation. Preserve original eight configurations;
+add a disclosed exploratory same-score control after identifying scoring/gating
+confounding. Separate misses from lateness; four newly complete misses prevent a
+safety-improvement claim despite fewer false cues. Record input-hash portability
+failure alongside reproduced outcomes. Never round inputs to make hashes agree.

@@ -1,0 +1,13 @@
+{
+  "release_directory": "/home/arduino/projects/EchoTouch-phase8-80267aeb7685",
+  "source_digest": "80267aeb768515b3b795a4d70c08f98b864e89994593bc105fe5681ec988551c",
+  "measured_study_source_digest": "c10f3ad19c7e401f8ef90349e2ddeb54657276e569f2bf01ba0ea8ea74bc1be1",
+  "only_source_difference": "phase8/analyze.py: presentation-only missed/late separation and figure provenance",
+  "source_archive_sha256": "2c8d12f089864023f021583610d17b0fc9e827477dd9c2348f10159579dc55c7",
+  "environment": "Existing target .venv symlink, no upgrade",
+  "frames": 76,
+  "perception_success": true,
+  "physical_output": false,
+  "startup_enabled": false,
+  "original_checkout_status_and_process_inspection": ""
+}

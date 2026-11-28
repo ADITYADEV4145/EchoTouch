@@ -14,6 +14,7 @@ from urllib.parse import parse_qs, urlsplit
 import numpy as np
 
 from echotouch.research.events import Snapshot
+from echotouch.research.intelligence import EvidenceFrame, HazardEngine, Policy
 from echotouch.research.scheduling import EventScheduler
 from echotouch.sensors.recording import ObservationRecorder
 from echotouch.sensors.transport import LatestObservations  # noqa: F401 — compatibility export
@@ -64,7 +65,7 @@ class DetectorDeadline:
 
 
 class LivePipeline:
-    def __init__(self, detector=None, registration=None, preferences=None):
+    def __init__(self, detector=None, registration=None, preferences=None, hazard_policy=None):
         self.preferences = preferences or Preferences()
         self.detector = detector
         self.registration = registration
@@ -76,6 +77,8 @@ class LivePipeline:
         self.previous = -1.0
         self.epoch = None
         self.rgb_scene = RGBScene()
+        self.hazard_policy = hazard_policy or Policy()
+        self.hazard_engine = HazardEngine(self.hazard_policy)
 
     def _degraded(self, now, reason, detections=()):
         systems = {}
@@ -120,7 +123,7 @@ class LivePipeline:
         if now <= self.previous:
             raise ValueError("observation timestamp disorder")
         if self.epoch != observation.epoch:
-            self.__init__(self.detector, self.registration, self.preferences)
+            self.__init__(self.detector, self.registration, self.preferences, self.hazard_policy)
             self.epoch = observation.epoch
         self.previous = now
         detections = ()
@@ -176,6 +179,13 @@ class LivePipeline:
             row["timing_ns"].update(self.rgb_scene.last_timings)
             if perception_status == "ok":
                 row["timing_ns"].update(getattr(self.detector, "last_timings", {}))
+        if "perception" in row:
+            row["hazard_intelligence"] = self.hazard_engine.step(
+                EvidenceFrame.rgb(row["perception"], observation.epoch)
+            )
+            row["timing_ns"]["hazard_intelligence_ns"] = row["hazard_intelligence"].get(
+                "processing_ns", 0
+            )
         row["pipeline_ns"] = perf_counter_ns() - start
         row["timing_ns"]["pipeline_compute_ns"] = row["pipeline_ns"]
         return row

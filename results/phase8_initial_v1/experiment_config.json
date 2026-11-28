@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "development_seeds": [
+    8100,
+    8101
+  ],
+  "validation_seeds": [
+    8200,
+    8201
+  ],
+  "heldout_seeds": [
+    8300,
+    8301,
+    8302,
+    8303
+  ],
+  "bootstrap_seed": 8449,
+  "bootstrap_replicates": 2000,
+  "methods": [
+    "threshold",
+    "fixed",
+    "temporal",
+    "risk_fixed",
+    "risk_no_uncertainty",
+    "risk_gated",
+    "no_motion_gate",
+    "no_dedup"
+  ],
+  "notification_budget": 4,
+  "selection": "No heldout policy selection or tuning; all outcomes reported"
+}

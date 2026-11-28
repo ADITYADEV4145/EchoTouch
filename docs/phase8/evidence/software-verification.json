@@ -1,0 +1,53 @@
+{
+  "local": {
+    "passed": 338,
+    "skipped": 3,
+    "duration_s": 16.02,
+    "log_sha256": "1577a3253c1c5e98bf78b9fa924fc220279f871ebb8c50bd2bc494884685b358"
+  },
+  "board": {
+    "passed": 336,
+    "skipped": 5,
+    "duration_s": 12.47,
+    "log_sha256": "91e4347bd4e664ee887b6270720656aa91870ef322d1c7a88a1332cf16ac3ec0"
+  },
+  "historical": {
+    "schema": 1,
+    "historical_match": true,
+    "matched_runs": 1170,
+    "event_rows": 936,
+    "validation": {
+      "C_stage2": {
+        "deadline_misses": 40,
+        "missed": 2,
+        "false_cues": 79,
+        "cues": 246
+      },
+      "C": {
+        "deadline_misses": 44,
+        "missed": 16,
+        "false_cues": 99,
+        "cues": 215
+      },
+      "C_raw": {
+        "deadline_misses": 50,
+        "missed": 13,
+        "false_cues": 155,
+        "cues": 291
+      }
+    },
+    "validation_selected_research_policy": "C_stage2",
+    "selection_objective": "lexicographic total late-or-miss, miss, false; all budgets",
+    "deployment_fallback_enabled": false,
+    "fallback_reason": "fixed-template evidence insufficient for a reliable shift detector",
+    "limits": "raw/global only; missing-depth/invalid-motion labels not independently calibrated",
+    "config_sha256": "2299e4956a2fdde594c36c35cd39c2edf64220073e74d5cf44fe5f45a7a6b8d3"
+  },
+  "checks": {
+    "ruff": "PASS:218 files",
+    "format": "PASS:218 files",
+    "dashboard_javascript_syntax": "PASS",
+    "phase0_replay": "PASS"
+  },
+  "limits": "Skipped hardware tests not credited as physical validation; actual RGB abstention checks separately recorded"
+}

@@ -362,3 +362,30 @@ omits stale inference timing on failed rows. Final315 local /313 board tests pas
 Persistent release: /home/arduino/projects/EchoTouch-phase7-1700924dce20, source
 digest1700924dce208376367d07ae6bab400663e20681ada5e7c0c9f1c8e523649346.
 Its81-frame real RGB smoke passes; startup remains manual, physical output disabled.
+
+## Phase 8 — hazard evidence and virtual delivery (2026-11-28)
+
+Extended existing A/B/C, risk assessor and virtual wrist rather than rebuilding them.
+Added bounded temporal evidence, explicit measurement/availability gates, versioned
+weights, distinct intent priorities, virtual ACK/expiry/cancellation/duty and complete
+input-to-decision traces; additive live/dashboard diagnostics preserve legacy paths.
+RGB never obtains scale or physical output.
+
+Local315-test baseline and final338 passed/3 hardware skips; board336 passed/5
+hardware/optional-asset skips. Phase0 and1,170 historical outcomes/936 event records
+reproduce. Nine settings on80 synthetic sequences produce720 unique configuration
+runs. The original640 are a subset, not extra independent trials. Post-hoc same-score
+control disclosed; no policy tuning. Gating changes four late episodes into complete
+misses (same23 composite total), while false cues fall15→9. No safety benefit claimed.
+
+Actual board81-frame RGB live +45-frame replay abstain throughout; final persistent
+release76-frame smoke passes. Source-matched128-candidate CPU P50/P9919.314/29.981ms.
+Host/board labels/events/non-timing outcomes match; regenerated input hashes FAIL
+bitwise portability (max difference4.44e-16). Do not hide that qualification.
+
+Persistent release /home/arduino/projects/EchoTouch-phase8-80267aeb7685; manual start,
+physical output false, original checkout clean, no owned camera/inference jobs remain.
+Docs: docs/phase8/IMPLEMENTATION_REPORT.md, AUDIT.md, METHODS.md, REPRODUCE.md and
+machine-readable acceptance. Real depth/registration, physical delivery/electronics,
+independent labels, fairness guarantees, serialized cross-platform inputs, power/
+thermal/endurance and participant evidence remain open.

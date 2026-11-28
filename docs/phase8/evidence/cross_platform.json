@@ -1,0 +1,49 @@
+{
+  "scope": "80 generated sequences, same NumPy 2.5.4; Python host 3.12.9 / board 3.12.3",
+  "input_byte_hash_match": false,
+  "numeric_differences": 1691,
+  "max_absolute_difference": 4.440892098500626e-16,
+  "differing_fields": [
+    "0",
+    "1",
+    "confidence"
+  ],
+  "numeric_examples": [
+    {
+      "path": "/development-approaching-8100/2/tracks/0/confidence",
+      "host": 0.9091741941430863,
+      "board": 0.9091741941430862
+    },
+    {
+      "path": "/development-approaching-8100/6/tracks/0/confidence",
+      "host": 0.9245595022685974,
+      "board": 0.9245595022685973
+    },
+    {
+      "path": "/development-approaching-8100/7/tracks/0/confidence",
+      "host": 0.9467217880697562,
+      "board": 0.946721788069756
+    },
+    {
+      "path": "/development-approaching-8100/25/tracks/0/confidence",
+      "host": 0.9765558927830847,
+      "board": 0.9765558927830846
+    },
+    {
+      "path": "/development-approaching-8101/2/tracks/0/confidence",
+      "host": 0.9885345469428949,
+      "board": 0.9885345469428948
+    }
+  ],
+  "non_timing_non_input_hash_metric_differences": 0,
+  "metric_rows": 720,
+  "event_rows": 576,
+  "event_rows_identical": true,
+  "labels_identical": true,
+  "interpretation": "Bitwise generated-input portability FAIL. Outcomes and labels reproduce for these cases. Tiny confidence/coordinate differences observed; cause not established. Each platform gives all methods the same sequence. Reuse one serialized frozen input stream for strict cross-platform input equality; no rounding or hash substitution performed.",
+  "excluded_comparison_columns": [
+    "input_sha256",
+    "scheduler_p50_ns",
+    "scheduler_p99_ns"
+  ]
+}

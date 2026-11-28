@@ -1,0 +1,6 @@
+{
+  "original_eight_methods_outcomes_unchanged": true,
+  "policy_file_sha256_unchanged": true,
+  "posthoc_gate_only_method_added": true,
+  "no_threshold_or_seed_tuning": true
+}

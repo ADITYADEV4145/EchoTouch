@@ -118,6 +118,12 @@ class VirtualWrist:
     def state_at(self, now: float) -> tuple[float, ...]:
         return self.simulator.state_at(now)
 
+    def cancel(self, now: float) -> None:
+        if not math.isfinite(now) or now < self.now:
+            raise ValueError("cancellation time must be monotonic")
+        self.now = now
+        self._interrupt(now)
+
 
 def obstacle_pattern(sector: int, approaching: bool = False) -> str:
     if type(sector) is not int or sector not in range(4):

@@ -161,3 +161,15 @@ scene. A separate background-flow diagnostic exposes uncertain pixel motion;
 distance/metric velocity/TTC remain null. Existing registered RGB-D tracking,
 scene memory and A/B/C scheduling are preserved. The optional shared dashboard
 shows diagnostics; headless mode performs no image encoding.
+
+## Phase 8 evidence and intent boundary
+
+research.intelligence.HazardEngine wraps existing EventScheduler and VirtualWrist.
+EvidenceFrame → bounded per-source histories → measurement eligibility → existing
+risk/scheduler → HapticIntent → virtual acceptance → ACK/expiry. Probability stays
+null; raw scores, availability and heuristic score remain separate. Source changes
+reset evidence but preserve output budgets. No physical transport exists here.
+LivePipeline emits additive hazard_intelligence diagnostics; it preserves legacy
+A/B/C output paths. RGB geometry is always unavailable. See docs/phase8/STATE_MACHINE.md
+for temporal/cancellation/queue invariants and limits, including lack of unconditional
+lower-priority fairness and legacy proposal-based cooldown.

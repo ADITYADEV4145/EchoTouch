@@ -1,0 +1,18 @@
+{
+  "phase8-final-live": {
+    "frames_checked": 81,
+    "hazard_records": 90,
+    "unsupported_spatial_intents": 0,
+    "physical_output": false,
+    "status": "PASS",
+    "real_hazard_accuracy": "NOT MEASURED"
+  },
+  "phase8-final-replay": {
+    "frames_checked": 45,
+    "hazard_records": 45,
+    "unsupported_spatial_intents": 0,
+    "physical_output": false,
+    "status": "PASS",
+    "real_hazard_accuracy": "NOT MEASURED"
+  }
+}

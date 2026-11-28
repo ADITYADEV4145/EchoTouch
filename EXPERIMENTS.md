@@ -93,3 +93,16 @@ unavailable perception while camera continues.27 transformed-recording stress
 frames are a separate evidence class. Preserve both successful and unsuccessful
 runs; full report/data/figures:docs/phase7/IMPLEMENTATION_REPORT.md. No hazards,
 distance, physical motor latency or user outcomes were validated.
+
+## Phase 8 hazard intelligence
+
+Reproduce with python -m phase8.evaluate, analyze and benchmark in the locked
+environment; commands and exact environments are in docs/phase8/REPRODUCE.md.
+results/phase8_initial_v1 preserves original640 configurations; phase8_synthetic_v1
+contains720 including that subset. There are80 inputs,40 heldout sequences/32episodes,
+nine methods and four heldout seed blocks. Policy hash is fixed. Post-hoc same-score
+control and compound Stage2 reference are explicitly distinguished. Gated4misses+
+19late vs same-score0misses+23late, false9vs15; no safety benefit. Original adverse
+historical23vs20 remains separate. Host/board labels/events/outcomes reproduce;
+input byte hashes do not. Actual real-RGB trials verify abstention only. No model
+weights, real recordings or private full traces are redistributed.

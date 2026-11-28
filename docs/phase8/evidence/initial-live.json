@@ -1,0 +1,243 @@
+{
+  "recording": {
+    "dataset": "live Astra Pro or explicitly selected offline replay",
+    "license": "private laboratory capture; no independent labels",
+    "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence"
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 2,
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "selected_provider": "CPUExecutionProvider",
+    "fallback_reason": null,
+    "acceleration_verified": false,
+    "provider_scope": "session providers; hardware node placement not measured",
+    "load_ms": 45.617205,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "warmup_ms": 166.985664,
+    "warmup_scope": "discarded synthetic initialization; not measured scene",
+    "worker_startup_ms": 552.787963
+  },
+  "source_sha256": "337f5984c3bb24e02c714e3e78b700225f0b39e03c05ac9f80d3f740dff232fb",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "live-virtual",
+  "physical_output": false,
+  "hazard_policy": {
+    "schema": 1,
+    "revision": "phase8-fixed-before-evaluation-v1",
+    "max_candidates": 128,
+    "history_length": 32,
+    "retention_s": 0.6,
+    "evidence_half_life_s": 0.3,
+    "persistence_s": 0.4,
+    "minimum_observations": 3,
+    "min_confidence": 0.6,
+    "max_depth_std_m": 0.35,
+    "max_age_s": 0.25,
+    "dedup_s": 1.2,
+    "intent_ttl_s": 0.4,
+    "duty_window_s": 2.0,
+    "duty_limit_s": 0.5,
+    "notification_budget": 4,
+    "weights": {
+      "distance": 0.45,
+      "motion": 0.35,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    },
+    "crowded_weights": {
+      "distance": 0.35,
+      "motion": 0.45,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    }
+  },
+  "camera": {
+    "schema": 1,
+    "requested_config": {
+      "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+      "width": 640,
+      "height": 480,
+      "fps": 30.0,
+      "backend": "v4l2",
+      "open_timeout_s": 4.0,
+      "read_timeout_s": 1.0
+    },
+    "policy": {
+      "max_age_s": 0.25,
+      "reconnect_attempts": 5,
+      "backoff_s": 0.5,
+      "duration_s": 12.0
+    },
+    "input_kind": "live_rgb",
+    "state": "STOPPED",
+    "terminal_state": "STOPPED",
+    "available": false,
+    "fault": null,
+    "last_fault": null,
+    "metadata": {
+      "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+      "resolved_node": "/dev/video0",
+      "usb_vid": "2bc5",
+      "usb_pid": "0501",
+      "video_index": 0,
+      "requested": {
+        "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+        "width": 640,
+        "height": 480,
+        "fps": 30.0,
+        "backend": "v4l2",
+        "open_timeout_s": 4.0,
+        "read_timeout_s": 1.0
+      },
+      "width": 640,
+      "height": 480,
+      "fps": 30.0,
+      "fourcc": 1448695129,
+      "backend": "V4L2",
+      "property_set_accepted": {
+        "width": true,
+        "height": true,
+        "fps": true,
+        "convert_rgb": true,
+        "buffer_size": true
+      },
+      "channel_order": "RGB8",
+      "timestamp_kind": "host_receive_monotonic",
+      "exposure_timestamp_available": false,
+      "depth_available": false
+    },
+    "requested_fps": 30.0,
+    "negotiated_fps": 30.0,
+    "window_capture_fps": 30.071850765638633,
+    "capture_fps": 30.071850765638633,
+    "frame_age_s": 0.16692886599958,
+    "counters": {
+      "received_packets": 303,
+      "valid_frames": 303,
+      "processed_frames": 123,
+      "duplicate_packets": 0,
+      "stale_frames": 0,
+      "invalid_frames": 0,
+      "source_sequence_gaps": 0,
+      "failures": 0,
+      "timeouts": 0,
+      "reconnect_attempts": 0,
+      "recoveries": 0,
+      "post_processing_stale": 0
+    },
+    "failure_reasons": {},
+    "queue": {
+      "capacity": 2,
+      "depth": 2,
+      "seen": 303,
+      "dropped": 178,
+      "coalesced": 121,
+      "high_water": 2
+    },
+    "frame_intervals_s": {
+      "n": 302,
+      "median": 0.032307359000697033,
+      "p95": 0.03657438814880152,
+      "p99": 0.0381403517495528,
+      "max": 0.03856530600023689
+    },
+    "read_call_wall_s": {
+      "n": 303,
+      "median": 0.030554572998880758,
+      "p95": 0.034830267599318177,
+      "p99": 0.036059949419614,
+      "max": 0.3772835790005047
+    },
+    "host_to_queue_age_s": {
+      "n": 303,
+      "median": 0.0018372359991190024,
+      "p95": 0.005941213798723763,
+      "p99": 0.008424660618838972,
+      "max": 0.024109664000206976
+    },
+    "reconnection_duration_s": {
+      "n": 0,
+      "median": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    },
+    "parent_cpu_percent": 53.07795888255076,
+    "parent": {
+      "pid": 164425,
+      "current_rss_bytes": 65376256,
+      "peak_rss_bytes": 66539520,
+      "cpu_time_s": 7.39
+    },
+    "capture_worker": null,
+    "parent_peak_rss_raw": 64980,
+    "rss_raw_units": "bytes macOS; KiB Linux",
+    "transitions": [
+      {
+        "state": "DISCONNECTED",
+        "host_s": 11361.813245041,
+        "reason": null
+      },
+      {
+        "state": "CONNECTING",
+        "host_s": 11361.814235427,
+        "reason": null
+      },
+      {
+        "state": "STREAMING",
+        "host_s": 11363.792221712,
+        "reason": null
+      },
+      {
+        "state": "STOPPED",
+        "host_s": 11373.995659544,
+        "reason": "cancelled_or_duration_complete"
+      }
+    ],
+    "diagnostic_window": 4096,
+    "hardware_dropped_frames": null,
+    "hardware_duplicate_frames": null,
+    "exposure_to_host_latency_s": null,
+    "depth_available": false,
+    "physical_output": false
+  },
+  "frames": 123,
+  "rgb_detections": 243,
+  "depth_frames": 0,
+  "states": {
+    "rgb_only_depth_unavailable": 123
+  },
+  "perception_states": {
+    "ok": 123
+  },
+  "perception_status": "ok",
+  "perception_success": true,
+  "errors": [],
+  "initialization_ms": 606.794789,
+  "duration_s": 12.188558646999809,
+  "throughput_fps": 10.091431116859434,
+  "queue_drops": 178,
+  "queue_drop_percent": 58.745874587458744,
+  "process_peak_rss_raw": 64980,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 53.03580338919874,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}

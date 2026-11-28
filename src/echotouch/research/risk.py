@@ -92,15 +92,9 @@ def assess(
         "persistence": persistence,
         "class": category,
     }
-    weights = {
-        "distance": 0.45,
-        "motion": 0.35,
-        "direction": 0.08,
-        "persistence": 0.07,
-        "class": 0.05,
-    }
+    weights = dict(config.risk_weights)
     if contextual and context == "crowded":
-        weights.update(distance=0.35, motion=0.45)
+        weights.update(config.crowded_weights)
     score = sum(weights[name] * value for name, value in terms.items() if name not in disabled)
     if uncertainty:
         score *= 0.5 + 0.5 * q

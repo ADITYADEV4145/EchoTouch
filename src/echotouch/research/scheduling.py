@@ -23,8 +23,32 @@ class SchedulerConfig:
     exit_score: float = 0.38
     stage: int = 3
     disabled: tuple[str, ...] = ()
+    risk_weights: tuple = (
+        ("distance", 0.45),
+        ("motion", 0.35),
+        ("direction", 0.08),
+        ("persistence", 0.07),
+        ("class", 0.05),
+    )
+    crowded_weights: tuple = (
+        ("distance", 0.35),
+        ("motion", 0.45),
+        ("direction", 0.08),
+        ("persistence", 0.07),
+        ("class", 0.05),
+    )
 
     def __post_init__(self) -> None:
+        for weights in (self.risk_weights, self.crowded_weights):
+            if (
+                len(weights) != 5
+                or set(dict(weights)) != {"distance", "motion", "direction", "persistence", "class"}
+                or any(not math.isfinite(v) or v < 0 for _, v in weights)
+                or not math.isclose(sum(v for _, v in weights), 1)
+            ):
+                raise ValueError(
+                    "risk weights must be five nonnegative finite terms summing to one"
+                )
         if self.schema_version != 1 or self.stage not in (1, 2, 3):
             raise ValueError("unsupported schema or stage")
         if type(self.capacity) is not int or not 1 <= self.capacity <= 4:

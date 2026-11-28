@@ -12,6 +12,7 @@ import threading
 import time
 from collections import defaultdict, deque
 from contextlib import ExitStack
+from dataclasses import asdict
 from pathlib import Path
 
 import numpy as np
@@ -24,6 +25,7 @@ from echotouch.live import (
     LivePipeline,
     json_default,
 )
+from echotouch.research.intelligence import Policy
 from echotouch.sensors.orbbec import Observation, Registration, Sample
 from echotouch.sensors.recording import replay
 from echotouch.sensors.stream import RGBStream, process_usage
@@ -88,7 +90,12 @@ def _run(args, detector_enabled=True):
         registration = (
             Registration.load(args.calibration) if getattr(args, "calibration", None) else None
         )
-        pipeline = LivePipeline(detector, registration, preferences)
+        pipeline = LivePipeline(
+            detector,
+            registration,
+            preferences,
+            Policy.load(args.hazard_policy) if getattr(args, "hazard_policy", None) else None,
+        )
         summary = {
             "recording": {
                 "dataset": "live Astra Pro or explicitly selected offline replay",
@@ -100,6 +107,7 @@ def _run(args, detector_enabled=True):
             "timing_scope": "local software + explicit USB ACK; no physical motor latency",
             "mode": getattr(args, "mode", "live-virtual"),
             "physical_output": False,
+            "hazard_policy": asdict(pipeline.hazard_policy),
         }
         dashboard = Dashboard(args.output, summary)
         resources.callback(dashboard.close)
@@ -230,7 +238,9 @@ def _run(args, detector_enabled=True):
                                 observation, acquisition_ns = camera.read()
                             except TimeoutError:
                                 if not camera.available():
-                                    pipeline.__init__(detector, registration, preferences)
+                                    pipeline.__init__(
+                                        detector, registration, preferences, pipeline.hazard_policy
+                                    )
                                     dashboard.invalidate("camera_unavailable", camera.snapshot())
                                 continue
                             except StopIteration:
@@ -266,7 +276,9 @@ def _run(args, detector_enabled=True):
                         if managed:
                             with camera.lock:
                                 camera.counters["post_processing_stale"] += 1
-                            pipeline.__init__(detector, registration, preferences)
+                            pipeline.__init__(
+                                detector, registration, preferences, pipeline.hazard_policy
+                            )
                             dashboard.invalidate("post_perception_stale", camera.snapshot())
                             continue
                         raise TimeoutError("post-perception source deadline")
@@ -439,6 +451,7 @@ def main():
     parser.add_argument("--model", type=Path, default=Path("data/phase3/yolox_nano.onnx"))
     parser.add_argument("--detection-replay", type=Path)
     parser.add_argument("--model-config", type=Path)
+    parser.add_argument("--hazard-policy", type=Path)
     parser.add_argument("--provider")
     parser.add_argument("--allow-cpu-fallback", action="store_true")
     parser.add_argument("--inference-threads", type=int)

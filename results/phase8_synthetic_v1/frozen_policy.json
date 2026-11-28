@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "phase8-fixed-before-evaluation-v1",
+  "max_candidates": 128,
+  "history_length": 32,
+  "retention_s": 0.6,
+  "evidence_half_life_s": 0.3,
+  "persistence_s": 0.4,
+  "minimum_observations": 3,
+  "min_confidence": 0.6,
+  "max_depth_std_m": 0.35,
+  "max_age_s": 0.25,
+  "dedup_s": 1.2,
+  "intent_ttl_s": 0.4,
+  "duty_window_s": 2.0,
+  "duty_limit_s": 0.5,
+  "notification_budget": 4,
+  "weights": {
+    "distance": 0.45,
+    "motion": 0.35,
+    "direction": 0.08,
+    "persistence": 0.07,
+    "class": 0.05
+  },
+  "crowded_weights": {
+    "distance": 0.35,
+    "motion": 0.45,
+    "direction": 0.08,
+    "persistence": 0.07,
+    "class": 0.05
+  }
+}

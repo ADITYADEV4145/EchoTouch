@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "source_digest": "b33ed032e4ffe770753fad0b227d8b7e6110ecb452f111d1be608105970acb24",
+  "policy_sha256": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b",
+  "runs": 640,
+  "sequences": 80,
+  "heldout": {
+    "threshold": {
+      "hazards": 32,
+      "missed": 5,
+      "late_alerts": 23,
+      "deadline_misses": 28,
+      "cues": 153,
+      "false_cues": 97,
+      "redundant_cues": 0,
+      "duty_refusals": 4,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "fixed": {
+      "hazards": 32,
+      "missed": 3,
+      "late_alerts": 25,
+      "deadline_misses": 28,
+      "cues": 151,
+      "false_cues": 92,
+      "redundant_cues": 0,
+      "duty_refusals": 2,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "temporal": {
+      "hazards": 32,
+      "missed": 2,
+      "late_alerts": 27,
+      "deadline_misses": 29,
+      "cues": 111,
+      "false_cues": 52,
+      "redundant_cues": 0,
+      "duty_refusals": 0,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "risk_fixed": {
+      "hazards": 32,
+      "missed": 0,
+      "late_alerts": 21,
+      "deadline_misses": 21,
+      "cues": 88,
+      "false_cues": 16,
+      "redundant_cues": 0,
+      "duty_refusals": 0,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "risk_no_uncertainty": {
+      "hazards": 32,
+      "missed": 0,
+      "late_alerts": 19,
+      "deadline_misses": 19,
+      "cues": 89,
+      "false_cues": 16,
+      "redundant_cues": 0,
+      "duty_refusals": 0,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "risk_gated": {
+      "hazards": 32,
+      "missed": 4,
+      "late_alerts": 19,
+      "deadline_misses": 23,
+      "cues": 77,
+      "false_cues": 9,
+      "redundant_cues": 0,
+      "duty_refusals": 0,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "no_motion_gate": {
+      "hazards": 32,
+      "missed": 4,
+      "late_alerts": 19,
+      "deadline_misses": 23,
+      "cues": 77,
+      "false_cues": 9,
+      "redundant_cues": 0,
+      "duty_refusals": 0,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    },
+    "no_dedup": {
+      "hazards": 32,
+      "missed": 4,
+      "late_alerts": 18,
+      "deadline_misses": 22,
+      "cues": 109,
+      "false_cues": 11,
+      "redundant_cues": 51,
+      "duty_refusals": 176,
+      "duty_violations": 0,
+      "false_confidence_unavailable": 0
+    }
+  },
+  "paired_miss_delta_gated_minus_ungated": 4,
+  "seed_block_bootstrap_95_interval": [
+    1.0,
+    7.0
+  ],
+  "statistical_unit": "heldout seed block across ten shared-template families; four blocks only, exploratory",
+  "limits": "Synthetic truth and oracle IDs, no independent real recordings/participants; frame latency percentiles are descriptive, not independent-subject inference"
+}

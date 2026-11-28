@@ -17,6 +17,8 @@ def freeze_package(output):
         root / "phase5",
         root / "configs/phase6",
         root / "configs/phase7",
+        root / "configs/phase8",
+        root / "phase8",
         root / "phase7",
     ):
         if directory.exists():

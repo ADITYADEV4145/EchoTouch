@@ -1,0 +1,14 @@
+{
+  "risk_no_uncertainty_to_risk_gated": {
+    "late -> late": 18,
+    "late -> missed": 1,
+    "timely -> late": 1,
+    "timely -> missed": 3,
+    "timely -> timely": 9
+  },
+  "risk_same_score_no_gate_to_risk_gated": {
+    "late -> late": 19,
+    "late -> missed": 4,
+    "timely -> timely": 9
+  }
+}

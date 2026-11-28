@@ -1,0 +1,24 @@
+{
+  "machine": "Linux-6.8.0-1078-qcom-aarch64-with-glibc2.39",
+  "source_digest": "c10f3ad19c7e401f8ef90349e2ddeb54657276e569f2bf01ba0ea8ea74bc1be1",
+  "candidates": 128,
+  "history_cap": 32,
+  "warmup": 20,
+  "frames": 200,
+  "processing_ms": {
+    "p50": 19.313859,
+    "p90": 20.4206829,
+    "p95": 21.30883945,
+    "p99": 29.980981139999997
+  },
+  "max_pending": 5,
+  "cpu_percent": 99.89699346442706,
+  "process": {
+    "pid": 190864,
+    "current_rss_bytes": 36876288,
+    "peak_rss_bytes": 36876288,
+    "cpu_time_s": 5.45
+  },
+  "physical_output": false,
+  "scope": "synthetic128-candidate CPU smoke, no real sensor/transport or hard real-time guarantee"
+}

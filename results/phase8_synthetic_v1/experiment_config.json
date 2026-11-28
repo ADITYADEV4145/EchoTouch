@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "development_seeds": [
+    8100,
+    8101
+  ],
+  "validation_seeds": [
+    8200,
+    8201
+  ],
+  "heldout_seeds": [
+    8300,
+    8301,
+    8302,
+    8303
+  ],
+  "bootstrap_seed": 8449,
+  "bootstrap_replicates": 2000,
+  "methods": [
+    "threshold",
+    "fixed",
+    "temporal",
+    "risk_fixed",
+    "risk_no_uncertainty",
+    "risk_gated",
+    "no_motion_gate",
+    "no_dedup",
+    "risk_same_score_no_gate"
+  ],
+  "notification_budget": 4,
+  "selection": "No heldout policy selection or tuning; all outcomes reported",
+  "design_amendment": {
+    "timing": "After inspecting initial eight-method heldout outcomes; exploratory, not preregistered confirmation",
+    "reason": "Initial risk_no_uncertainty changes Stage2 scoring and eligibility together; add a same-Stage3-score gate-only ablation, retain all original methods/results",
+    "policy_weights_or_thresholds_changed": false
+  }
+}

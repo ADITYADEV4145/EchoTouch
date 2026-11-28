@@ -1,0 +1,70 @@
+{
+  "sequence": "heldout-sensor_failure-8300",
+  "split": "heldout",
+  "method": "risk_gated",
+  "trace": {
+    "schema": "echotouch.hazard.v1",
+    "source_frame": "10",
+    "timestamp_s": 2.0,
+    "epoch": 1,
+    "source": "synthetic",
+    "geometry": "synthetic_metric",
+    "calibration_id": "simulated-noisy-metric-input-not-ground-truth-or-camera-calibration",
+    "method": "risk_gated",
+    "algorithm": "C",
+    "input_candidates": [],
+    "availability": {
+      "sensor": false,
+      "controller": true,
+      "timing": true,
+      "shutdown": false
+    },
+    "policy_revision": "phase8-fixed-before-evaluation-v1",
+    "policy_payload_sha256": "2614d5e955fb9d1d46edea03e63547b1214962bd4e9be87c03929e9ee714b46d",
+    "delivery_mode": "virtual_auto_ack",
+    "faults": [
+      "sensor_unavailable"
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"main\"]",
+        "state": "cancelled",
+        "reason": [
+          "sensor_unavailable"
+        ]
+      }
+    ],
+    "input_refusals": [],
+    "intents": [],
+    "delivery": [],
+    "physical_output": false,
+    "guidance": "unavailable",
+    "queue": {
+      "pending": 0,
+      "input_overflow": 0,
+      "capacity": 128,
+      "ack_pending": 0
+    },
+    "calibrated_risk_probability": null,
+    "abstention_reasons": [
+      "sensor_unavailable"
+    ],
+    "scheduler": {
+      "cues": [],
+      "decisions": [],
+      "health": "sensor_unknown"
+    },
+    "duty": {
+      "window_s": 2.0,
+      "limit_s": 0.5,
+      "reserved_per_motor_s": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "status": "abstained",
+    "processing_ns": 17500
+  }
+}

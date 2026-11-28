@@ -1,0 +1,70 @@
+{
+  "phase": 8,
+  "scope": "Software and virtual research; actual RGB abstention only",
+  "checks": {
+    "unsupported_rgb_distance_warnings": {
+      "status": "PASS",
+      "evidence_or_limit": "81 actual live +45 replay frames; zero unsupported spatial intents; geometry unavailable"
+    },
+    "existing_schedulers_preserved": {
+      "status": "PASS",
+      "evidence_or_limit": "1170 historical comparison outcomes and936 event records match; default weights unchanged"
+    },
+    "local_tests": {
+      "status": "PASS",
+      "evidence_or_limit": "338 passed,3 explicit hardware skips"
+    },
+    "board_tests": {
+      "status": "PASS",
+      "evidence_or_limit": "336 passed,5 hardware/optional-asset skips; existing target environment"
+    },
+    "deterministic_virtual_replay": {
+      "status": "PASS",
+      "evidence_or_limit": "dedicated repeated replay test; host/board576 event rows and720 non-timing metric rows identical"
+    },
+    "cross_platform_bitwise_generated_inputs": {
+      "status": "FAIL",
+      "evidence_or_limit": "All80 input hashes differ; max numeric difference4.440892098500626e-16; outcome agreement does not imply bitwise input identity"
+    },
+    "virtual_fault_ack_duty_invariants": {
+      "status": "PASS",
+      "evidence_or_limit": "Simulation tests only; bounded histories, source/controller/timing/shutdown faults, duplicate/late/rejected ACKs, duty budget across reset"
+    },
+    "controlled_baseline_ablation_run": {
+      "status": "PASS",
+      "evidence_or_limit": "Nine matched-input methods; initial eight retained; ninth same-score gate control disclosed as post-hoc"
+    },
+    "candidate_preserves_complete_miss_count": {
+      "status": "FAIL",
+      "evidence_or_limit": "Same-score ungated0 complete misses versus gated4; both23 missed-or-late"
+    },
+    "scientific_safety_improvement": {
+      "status": "NOT ESTABLISHED",
+      "evidence_or_limit": "False cues decrease but complete misses increase; limited synthetic design"
+    },
+    "absolute_lower_priority_fairness": {
+      "status": "NOT GUARANTEED",
+      "evidence_or_limit": "Equal-urgency aging and expiry only; urgent load and finite budget can starve lower priority"
+    },
+    "actual_depth_registration": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "Camera physically available, RGB working; calibrated metric depth not qualified"
+    },
+    "physical_haptics_ble_mcu_power_thermal_endurance": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "Virtual duration/ACK tests do not qualify electronics or physical latency"
+    },
+    "participant_benefit_accuracy_recognition": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No independent real hazard annotations or participant evidence"
+    },
+    "learned_calibration_personalization_qnn": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No trained prioritizer/calibrated probability or accelerator qualification"
+    },
+    "persistent_board_release": {
+      "status": "PASS",
+      "evidence_or_limit": "Separate manual-start directory;76-frame RGB smoke; physical output false; original checkout clean"
+    }
+  }
+}

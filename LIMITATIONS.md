@@ -114,3 +114,17 @@ motion supplies no calibrated metric distance, velocity or TTC. Parent RSS grew
 long-duration stability claim. Thermal zones are unqualified telemetry, not wearable
 thermal safety. Whole-system OOM, participant benefit, depth and physical haptics
 remain separate gates. The synthetic overlay is an illustration, not camera proof.
+
+## Phase 8 limitations
+
+The added engine is a virtual research boundary and additive RGB diagnostic, not a
+validated physical warning controller. Real depth and registration are unqualified;
+RGB always abstains. Four synthetic seed blocks, oracle identities, one-frame false
+positives and trajectory-based labels constrain rankings. The same-score control
+was post-hoc. Uncertainty gating creates four complete misses; fewer false cues do
+not establish safer behavior. Equal-urgency aging does not prevent every starvation
+case. Legacy proposal cooldown may delay retries after delivery refusal. Raw detector
+confidence/std and smoothed evidence are not calibrated probabilities. Logical motor
+duration reservations are not measured electrical duty or human comfort. Tiny
+cross-platform generated-input differences break byte hashes even though labels and
+outcomes match. No frozen-input interchange loader was implemented. See Phase8 audit.

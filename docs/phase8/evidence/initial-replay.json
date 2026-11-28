@@ -1,0 +1,93 @@
+{
+  "recording": {
+    "dataset": "live Astra Pro or explicitly selected offline replay",
+    "license": "private laboratory capture; no independent labels",
+    "calibration_limit": "RGB-depth fusion gated by calibration/timing evidence"
+  },
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 1,
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "selected_provider": "CPUExecutionProvider",
+    "fallback_reason": null,
+    "acceleration_verified": false,
+    "provider_scope": "session providers; hardware node placement not measured",
+    "load_ms": 45.214556,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "warmup_ms": 109.581703,
+    "warmup_scope": "discarded synthetic initialization; not measured scene",
+    "worker_startup_ms": 520.881303
+  },
+  "source_sha256": "1aab183f31e8a099d47427b66734032d8e640e7e135de712c4bf3955ced12fd7",
+  "timing_scope": "local software + explicit USB ACK; no physical motor latency",
+  "mode": "offline-virtual",
+  "physical_output": false,
+  "hazard_policy": {
+    "schema": 1,
+    "revision": "phase8-fixed-before-evaluation-v1",
+    "max_candidates": 128,
+    "history_length": 32,
+    "retention_s": 0.6,
+    "evidence_half_life_s": 0.3,
+    "persistence_s": 0.4,
+    "minimum_observations": 3,
+    "min_confidence": 0.6,
+    "max_depth_std_m": 0.35,
+    "max_age_s": 0.25,
+    "dedup_s": 1.2,
+    "intent_ttl_s": 0.4,
+    "duty_window_s": 2.0,
+    "duty_limit_s": 0.5,
+    "notification_budget": 4,
+    "weights": {
+      "distance": 0.45,
+      "motion": 0.35,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    },
+    "crowded_weights": {
+      "distance": 0.35,
+      "motion": 0.45,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    }
+  },
+  "frames": 45,
+  "rgb_detections": 37,
+  "depth_frames": 0,
+  "states": {
+    "rgb_only_depth_unavailable": 45
+  },
+  "perception_states": {
+    "ok": 45
+  },
+  "perception_status": "ok",
+  "perception_success": true,
+  "errors": [],
+  "initialization_ms": 572.751252,
+  "duration_s": 4.6046320109999215,
+  "throughput_fps": 9.772767919890303,
+  "queue_drops": 0,
+  "queue_drop_percent": 0.0,
+  "process_peak_rss_raw": 61960,
+  "rss_units": "bytes macOS; KiB Linux",
+  "process_cpu_percent": 47.32528016993011,
+  "timing_window": "last 4096 samples/stage; nested totals must not be added twice",
+  "hardware_motor_latency": null,
+  "hazard_accuracy": null,
+  "limits": "No independent real hazard labels. USB descriptors/virtual ACKs do not prove physical haptics. Unaligned RGB boxes never receive depth distances."
+}
