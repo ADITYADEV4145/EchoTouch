@@ -435,3 +435,27 @@ Fresh ADB scan0 targets: Phase10 live board/camera smoke NOT TESTED; opt-in test
 commands supplied. Wearables/electrical/physical timing and long-duration qualification
 remain open. Exact evidence:docs/phase10/IMPLEMENTATION_REPORT.md and acceptance.json.
 No flash, physical motor output, new labels or claimed safety/scientific improvement.
+
+## Phase 11 — depth API, calibration and offline fusion (2026-11-28)
+
+Started d1b3189, clean;410+4 baseline. Added strict raw-unit/frame metadata, owned stride
+validation, lifecycle/source protocol and unavailable/synthetic/recorded/existing Astra
+adapters. OpenNI initialization/read isolated with deadlines. One-use bounded pairing
+preserves named clocks, offsets/uncertainty/expiry and approximate/unpaired states.
+Calibration supports distortion/extrinsics/version/domain/mount checks and candidate
+checkerboard/stereo/range/held-out reports. Robust ROI uncertainty and bounded distance
+filtering feed existing tracks/evidence offline; no monocular scale or ground/cane pose.
+
+24 added depth tests;434 full pass/4 hardware skips, Ruff/format,Phase0 and1170 historical
+comparisons/936 records reproduce. Existing native/fault/frozen replay and30-frame CPU
+perception pass. New6-plane/16-frame analytic controls pass; doubled-scale control fails.
+Actual prior30 TUM pairs all approximately synchronized,0 qualified metric hazards.
+Preserve negative ROI outcomes and initial/final source snapshots. No independent labels,
+statistical superiority, live-depth/physical accuracy, hardware output or participant claim.
+
+Final source digestb845b2be7bc26daa890dfbd4a21fb048560d068ea33ecc6d6cce363f48eb1d80.
+Docs:docs/phase11/IMPLEMENTATION_REPORT.md, DEPTH_API.md, CALIBRATION_AND_METHODS.md,
+DATASETS_AND_REPRODUCE.md and BRINGUP.md. Live qualification intentionally unavailable,
+existing runtime untouched; Astra driver timeout and genuine physical gates remain open.
+No flash or motors. Next step is actual sensor-driver resolution and independent
+units/alignment/clock/mount/latency evidence, then reviewed runtime qualification.

@@ -158,3 +158,15 @@ Three baseline ACK timings are descriptive only. Same-host frozen replay passes;
 cross-platform replay remains untested. Bounded histories and peak RSS do not prove
 long-duration memory/thermal stability. Existing risk/cooldown and scientific
 limitations remain, with no claimed adaptive-method safety gain.
+
+## Phase 11 depth qualification
+
+434 software tests do not establish live depth, physical scale/accuracy/repeatability,
+registration, clock/mount stability or sensor latency. Legacy Astra USB initialization
+remains blocked. The new module is an offline/diagnostic boundary, not installed live
+depth guidance. TUM30-pair replay is development-only, publisher/default calibrated and
+approximately synchronized; no metric hazards qualify. Synthetic positives/negatives
+only exercise algorithms. Robust ROIs can accept coherent background; temporal near
+steps can be false, far steps delayed; uncertainty and slope proxies lack empirical
+calibration/covariance. TTC needs explicit stationary/same-ray/constant-velocity evidence.
+No ground/cane transform, wearable electronics, human benefit or novelty is validated.

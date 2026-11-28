@@ -1,0 +1,7 @@
+origin,scenario,frame,sensor_s,reference_axial_m,estimate_axial_m,distance_m,valid_ratio,sample_count,uncertainty_proxy_m,pair_quality,association_cpu_ns,physical_guidance
+synthetic,analytic_stationary_plane,0,0.0,1.0,1.0,1.000624804809475,1.0,64,0.030465164532626442,synced,39141709,False
+synthetic,analytic_stationary_plane,1,0.1,1.0,1.0,1.000624804809475,1.0,64,0.030465164532626442,synced,191958,False
+synthetic,analytic_stationary_plane,2,0.2,2.0,2.0,2.00124960961895,1.0,64,0.031719552329753965,synced,158375,False
+synthetic,analytic_stationary_plane,3,0.30000000000000004,2.0,2.0,2.00124960961895,1.0,64,0.031719552329753965,synced,138541,False
+synthetic,analytic_stationary_plane,4,0.4,3.0,3.000000238418579,3.0018746529959692,1.0,64,0.0337066208213622,synced,140792,False
+synthetic,analytic_stationary_plane,5,0.5,3.0,3.000000238418579,3.0018746529959692,1.0,64,0.0337066208213622,synced,133375,False

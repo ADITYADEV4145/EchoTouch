@@ -1,0 +1,40 @@
+{
+  "hardware_gates": {
+    "accuracy": "NOT VERIFIED",
+    "alignment": "NOT VERIFIED",
+    "invalid_pixels": "NOT VERIFIED",
+    "live_depth": "NOT VERIFIED",
+    "repeatability": "NOT VERIFIED",
+    "sensor_latency": "NOT VERIFIED",
+    "sustained_stream": "NOT VERIFIED",
+    "units": "NOT VERIFIED"
+  },
+  "physical_guidance": false,
+  "recorded": {
+    "distance_accuracy": null,
+    "frames": 30,
+    "hazard_labels": null,
+    "limitation": "one development recording, approximate publisher intrinsics; not hardware accuracy",
+    "manifest_sha256": "624d4ec0b1da7df5b07461c993e026940df46f83e047c495e6bd896a7b463612",
+    "metric_hazard_candidates": 0,
+    "pairing": {
+      "capacity_each": 4,
+      "counts": {
+        "approximate": 30
+      },
+      "depth_pending": 0,
+      "rgb_pending": 0
+    }
+  },
+  "schema": 1,
+  "source_sha256": "b845b2be7bc26daa890dfbd4a21fb048560d068ea33ecc6d6cce363f48eb1d80",
+  "synthetic": {
+    "correct_scale_candidate_pass": true,
+    "fixture_sha256": "32288a20be3b2e13d8f71e6c07d5af3c110f9f487f497fcb6b44c762c2497ee6",
+    "frames": 6,
+    "ground_truth": "analytic axial geometry, not independent physical measurement",
+    "temporal_frames": 16,
+    "wrong_scale_candidate_pass": false
+  },
+  "thresholds_sha256": "f1595db544613d6ffaf42e6b4f6800707d8a475592633f75f70064d592dfad5c"
+}

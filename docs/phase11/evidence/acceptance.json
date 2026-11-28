@@ -1,0 +1,71 @@
+{
+  "phase": 11,
+  "source_sha256": "b845b2be7bc26daa890dfbd4a21fb048560d068ea33ecc6d6cce363f48eb1d80",
+  "scope": "Offline sensor architecture, analytic tests and private recorded diagnostics; not hardware qualification",
+  "checks": {
+    "depth_contract_and_24_tests": {
+      "status": "PASS SOFTWARE",
+      "evidence": "Units, bounds including masks, lifecycle, staleness, sync, calibration, association, filtering, simulated SDK faults and fallbacks"
+    },
+    "full_suite": {
+      "status": "PASS",
+      "evidence": "434 passed,4 explicit actual-camera skips; local loopback exercised"
+    },
+    "ruff_and_format": {
+      "status": "PASS",
+      "evidence": "Locked full-repository checks"
+    },
+    "historical_replay": {
+      "status": "PASS",
+      "evidence": "Phase0 and1170 comparisons/936 event records reproduce"
+    },
+    "existing_runtime": {
+      "status": "PASS SOFTWARE/RECORDED",
+      "evidence": "40-frame baseline/frozen replay,3 native ACKs,12 faults; real CPU model30 recorded pairs, no errors"
+    },
+    "analytic_range_controls": {
+      "status": "PASS SYNTHETIC",
+      "evidence": "Declared scale passes, deliberately doubled scale fails; no physical truth"
+    },
+    "recorded_depth": {
+      "status": "PASS DIAGNOSTICS ONLY",
+      "evidence": "30 approximate TUM pairs; no independently qualified calibration/range labels;0 metric hazards"
+    },
+    "live_depth_and_registration": {
+      "status": "NOT VERIFIED",
+      "evidence": "Existing Astra USB initialization timeout; no new hardware measurements"
+    },
+    "physical_guidance": {
+      "status": "UNAVAILABLE",
+      "evidence": "Live qualification hard gate; no hardware output path added"
+    },
+    "physical_units": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    },
+    "physical_accuracy": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    },
+    "physical_repeatability": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    },
+    "physical_invalid_pixels": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    },
+    "physical_alignment": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    },
+    "physical_sustained_stream": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    },
+    "physical_sensor_latency": {
+      "status": "NOT VERIFIED",
+      "evidence": "Requires genuine device measurements; simulation/recorded tests cannot close this gate"
+    }
+  }
+}

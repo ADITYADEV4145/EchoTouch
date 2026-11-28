@@ -129,3 +129,15 @@ Source-matched actual CPU processing of30 prior recorded pairs stays metric-outp
 gated; real images/detection traces remain private. Fault detection/software CPU
 latencies and logger residence are labeled; physical latency fields null. New ADB
 smoke NOT TESTED, no target. Details and commands:docs/phase10/IMPLEMENTATION_REPORT.md.
+
+## Phase 11 depth architecture checks
+
+results/phase11_depth_v3 freezes final package/config/lock/analytic fixtures. Six analytic
+range frames pass declared scale and reject a doubled-scale control;16-frame temporal
+scenario tests far-outlier, dropout and close-step policies. Earlier source versions1/2 are retained.
+Actual prior TUM30-pair raw replay preserves separate timestamps: all30 approximate;
+11 ambiguous ROI refusals,17 mixture refusals,2 unqualified numeric estimates;0 metric
+hazard candidates. One correlated development recording has no independent range/hazard
+labels. No p-values or physical improvement claim.434 full tests/4 hardware skips,
+Phase0/1170 historical outcomes/936 rows and existing runtime/native/CPU replay pass.
+Details:docs/phase11/IMPLEMENTATION_REPORT.md and DATASETS_AND_REPRODUCE.md.

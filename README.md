@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 10 adds a unified diagnostic runtime with explicit modes, centralized safety, bounded tracing and source-matched replay. **410 local tests pass.** Synthetic risk-to-native-firmware ACK integration and recorded CPU perception are verified; calibrated physical guidance stays unavailable. The fresh board scan found no connected target. [Phase 10 report](docs/phase10/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 11 adds a modular depth API, clock pairing, calibration candidates and uncertainty-aware offline distance tracking. **434 local tests pass.** The existing 30-pair TUM replay remains approximate and produces no qualified metric hazards. Astra live depth and physical guidance remain unverified. [Phase 11 report](docs/phase11/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -90,6 +90,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **13 · Hazard evidence and virtual delivery** | Bounded temporal evidence, explicit unavailable states, versioned risk policy, virtual intents/ACKs; **720 matched synthetic configuration runs over 80 sequences** with adverse outcomes retained | [Phase 8 report](docs/phase8/IMPLEMENTATION_REPORT.md) · [Methods](docs/phase8/METHODS.md) |
 | **14 · Wearable communication software** | Versioned CRC protocol, shared host/native/USB/BLE interfaces, two-button safety logic and XIAO firmware; USB/BLE/no-actuation builds pass | [Phase 9 report](docs/phase9/IMPLEMENTATION_REPORT.md) · [Wiring gates](docs/phase9/HARDWARE_AND_WIRING.md) |
 | **15 · Unified diagnostic runtime** | One config-selected coordinator, safety supervisor, bounded logging, end-to-end native ACK traces, fault scenarios and exact serialized replay | [Phase 10 report](docs/phase10/IMPLEMENTATION_REPORT.md) · [Run/reproduce](docs/phase10/REPRODUCE.md) |
+| **16 · Calibrated depth architecture** | Interchangeable adapters, strict units, clock pairing, calibration tools, robust association and temporal distance tests; explicit missing-depth behavior | [Phase 11 report](docs/phase11/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase11/DATASETS_AND_REPRODUCE.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -133,6 +134,24 @@ physical enable. [Protocol](docs/phase9/PROTOCOL.md) ·
 [Try without hardware](docs/phase9/REPRODUCE.md) ·
 [Hardware test procedures](docs/phase9/HARDWARE_TEST_PROCEDURES.md)
 
+## Phase 11: depth with explicit evidence limits
+
+The new sensor API preserves raw units, timestamps and calibration provenance across
+Astra, recorded and synthetic sources. It rejects stale or mismatched measurements,
+keeps uncertain RGB-depth pairs approximate, and clears metric history on dropout.
+Calibration tools generate reviewable candidates; they cannot enable live guidance.
+
+![Synthetic distance-filter checks](results/phase11_depth_v3/synthetic_temporal.png)
+
+This figure is **synthetic**. The existing TUM development replay supplies real raw
+depth diagnostics, with **zero qualified metric hazards** under the new checks.
+The next physical milestone is resolving Astra depth initialization, then measuring
+units, alignment, repeatability and latency on the actual target.
+
+[API and architecture](docs/phase11/DEPTH_API.md) ·
+[Calibration methods](docs/phase11/CALIBRATION_AND_METHODS.md) ·
+[Hardware gates](docs/phase11/BRINGUP.md)
+
 ## Phase 10: one diagnostic runtime
 
 ```text
@@ -168,7 +187,7 @@ board; new real-device and long-duration validation remain open.
 
 | Evidence class | Observation | What it establishes—and its limit |
 |:---|:---|:---|
-| **Software verification** | **410 passing tests locally**; earlier Phase 8 **336 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics; Phase 10 has no new board run. [Phase 10](docs/phase10/IMPLEMENTATION_REPORT.md) |
+| **Software verification** | **434 passing tests locally**; earlier Phase 8 **336 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics; Phase 11 has no new board/depth validation. [Phase 11](docs/phase11/IMPLEMENTATION_REPORT.md) |
 | **Real recorded RGB-D** | **30 TUM frame pairs → 198 estimated detections**, zero runtime errors in the final software smoke run | Recorded perception-to-scheduling integration. Detection counts are not accuracy scores; TUM calibration is not Astra calibration. [Run](results/phase5_offline_v5/summary.json) |
 | **Actual camera RGB** | **79 frames at 1280 × 720** during a three-second native probe | Historical color-only probe. New sustained RGB and recovery evidence is in [Phase 6](docs/phase6/IMPLEMENTATION_REPORT.md); actual Astra depth remains unverified. [Report](docs/phase5/SOFTWARE_HANDOFF.md) |
 | **Actual RGB perception** | **2,199 observations / 180 s**, **12.2/s**; inference median **39.16 ms** on two CPU threads | One board/run; zero confirmed live tracks, no identity/accuracy labels. Raw capture remained ~30 FPS. [Phase 7 evidence](docs/phase7/IMPLEMENTATION_REPORT.md) |

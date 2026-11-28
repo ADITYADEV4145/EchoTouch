@@ -20,6 +20,9 @@ def freeze_package(output):
         root / "configs/phase8",
         root / "configs/phase10",
         root / "phase10",
+        root / "phase11",
+        root / "configs/phase11",
+        root / "fixtures/phase11",
         root / "phase8",
         root / "phase7",
     ):

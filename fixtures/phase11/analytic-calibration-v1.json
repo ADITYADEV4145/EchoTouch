@@ -1,0 +1,71 @@
+{
+  "calibration_id": "analytic-v1",
+  "revision": "fixture1",
+  "origin": "synthetic",
+  "rgb_source": "fixture_rgb",
+  "depth_source": "fixture_depth",
+  "rgb": {
+    "camera": {
+      "width": 16,
+      "height": 16,
+      "fx": 20,
+      "fy": 20,
+      "cx": 7.5,
+      "cy": 7.5,
+      "calibration_id": "analytic-v1"
+    },
+    "distortion_model": "none",
+    "coefficients": []
+  },
+  "depth": {
+    "camera": {
+      "width": 16,
+      "height": 16,
+      "fx": 20,
+      "fy": 20,
+      "cx": 7.5,
+      "cy": 7.5,
+      "calibration_id": "analytic-v1"
+    },
+    "distortion_model": "none",
+    "coefficients": []
+  },
+  "rotation": [
+    [
+      1.0,
+      0,
+      0
+    ],
+    [
+      0,
+      1.0,
+      0
+    ],
+    [
+      0,
+      0,
+      1.0
+    ]
+  ],
+  "translation_m": [
+    0.0,
+    0,
+    0
+  ],
+  "alignment": "registered",
+  "provenance": "analytic geometry only; no physical measurement",
+  "depth_scale_m": 0.001,
+  "translation_std_m": 0.001,
+  "rotation_std_rad": 0.001,
+  "intrinsics_std_px": 0.1,
+  "noise_floor_m": 0.003,
+  "mount_id": null,
+  "requires_mount_stability": false,
+  "maximum_mount_delta_deg": 2.0,
+  "maximum_fiducial_residual_px": 2.0,
+  "valid_from_utc": "2020-01-01T00:00:00+00:00",
+  "valid_until_utc": "2030-01-01T00:00:00+00:00",
+  "qualification": "synthetic_fixture",
+  "schema": 1,
+  "convention": "x_right_y_down_z_forward_axial"
+}

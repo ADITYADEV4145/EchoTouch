@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "minimum_views": 10,
+  "maximum_rms_px": 0.5,
+  "maximum_view_rms_px": 1.0,
+  "minimum_distance_samples": 6,
+  "minimum_distinct_distances": 3,
+  "maximum_abs_error_m": 0.05,
+  "maximum_relative_error": 0.03,
+  "maximum_repeatability_std_m": 0.02,
+  "maximum_alignment_rms_px": 0.75
+}

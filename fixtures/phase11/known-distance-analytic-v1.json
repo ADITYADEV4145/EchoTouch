@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "reference_kind": "analytic_synthetic_fixture",
+  "provenance": "Analytic geometry; no sensor measurements. Development only.",
+  "measured_m": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "reference_m": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ]
+}

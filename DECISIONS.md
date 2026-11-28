@@ -167,3 +167,14 @@ rather than assume cross-platform seed regeneration is byte-identical. Isolate t
 I/O in a bounded terminable process and fail visibly when evidence cannot be stored.
 Cleanup-error tests exposed native use-after-free; guard handles rather than hide
 the crash by weakening the test. No ADB target means the new board gate stays open.
+
+## Phase 11 — geometry declarations are not qualification
+
+Reuse the exact OpenNI bridge and robust ROI/tracker; extend metadata and temporal
+validation rather than replacing perception. Preserve raw sensor timestamps and
+documented units; no pixel-alignment or common-clock inference from RGB appearance.
+Process-isolate the legacy SDK timeout. Keep publisher/default calibration diagnostic
+and uncertainty proxies distinct from probabilities. Return sudden close steps raw,
+withhold isolated farther jumps, and document both failure trade-offs. Pin screening
+thresholds before replay. Require independent physical receipts and reviewed integration
+for a future live qualification path; a JSON flag cannot enable it.

@@ -198,3 +198,13 @@ I/O, enforces queue/event/file limits, and terminates on stall. Source/input/con
 snapshots and run-scoped causal metadata support replay. Optional loopback dashboard
 is read-only. Physical guidance is refused regardless of config/healthy mocks.
 See docs/phase10/STATE_MACHINE.md for exact transitions and evidence limits.
+
+## Phase 11 modular depth boundary
+
+rgbd.DepthSource → owned DepthFrame → Validator → one-use Synchronizer → versioned
+calibration/mount checks → robust association → existing Tracker + DistanceFilter
+→ offline EvidenceFrame. Astra reuses existing OpenNIDepth in a bounded worker;
+recorded and synthetic origins remain explicit. No SDK is substituted or flashed.
+The existing RGB/runtime pipeline is unchanged. Live qualification is unreachable;
+missing depth clears metric state. API/schema/geometry and limitations are documented
+in docs/phase11/DEPTH_API.md and CALIBRATION_AND_METHODS.md.
