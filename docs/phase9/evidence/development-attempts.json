@@ -1,0 +1,11 @@
+{
+  "initial_arduino_build": {
+    "status": "FAIL",
+    "reason": "Board core invokes python; executable not in PATH",
+    "log_sha256": "98c83181cf93a785a1b6c56f3c5263be643eac2321e8bddb673ec5d3a5f2d463"
+  },
+  "subsequent_build": "PASS with existing .venv/bin explicitly prepended; no board/environment upload",
+  "initial_and_intermediate_timing": "Retained as separate descriptive runs; overlapped compilation/tests; not baseline improvements",
+  "hardware": "Deferred explicitly by user; no new hardware discovery, flashing, radio provisioning or motor operation",
+  "freshness_review_correction": "Status polling renewed active source expiry; fixed renewal whitelist and ENABLE clears old pattern. Two regression tests pass. Final firmware hashes checked unchanged across complete build matrix."
+}

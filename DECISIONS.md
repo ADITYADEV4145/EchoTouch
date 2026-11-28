@@ -143,3 +143,15 @@ add a disclosed exploratory same-score control after identifying scoring/gating
 confounding. Separate misses from lateness; four newly complete misses prevent a
 safety-improvement claim despite fewer false cues. Record input-hash portability
 failure alongside reproduced outcomes. Never round inputs to make hashes agree.
+
+## Phase 9 — software first, exact MCU and physical lockout
+
+Honor the user's request to add wearable hardware later. Select and cross-compile
+XIAO nRF52840 Sense/Seeed nRF52 core1.1.12; do not substitute UNO/VENTUNO pins.
+Keep v1/v2 and native pattern clock/duty; negotiate v3 for missing identity/CRC/
+button fields. Use conservative source/deadline and explicit enable, no automatic
+START retry/reconnect. Fit BLE default MTU with bounded three-fragment records.
+Implement Bluefruit MITM/bond controls and fail-closed BlueZ host verifier; no claim
+of actual pairing/security validation. Hold physical mode behind electrical gates,
+including unverified EN access and motor profiles, and explicit operator consent.
+PTY/native timing is software-only; never reuse it as physical transport latency.

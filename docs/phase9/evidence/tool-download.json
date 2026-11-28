@@ -1,0 +1,6 @@
+{
+  "cli_version": "v1.6.0",
+  "url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_macOS_ARM64.tar.gz",
+  "archive_sha256": "dc70f037fcbc8e7add892282bed5bab5eac317ff00bf0dd2f21e4a8e1d338a1c",
+  "seeed_index_sha256": "811eb891619bdf06c95202e7f6debbb8fa0d33411cac3a7a31ef21f4cb317587"
+}

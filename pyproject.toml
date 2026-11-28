@@ -17,6 +17,9 @@ perception = [
     "opencv-python-headless>=4.11,<5",
     "pillow>=11,<13",
 ]
+wearable = [
+    "bleak==3.0.2",
+]
 
 [project.scripts]
 echotouch-demo = "echotouch.cli:main"

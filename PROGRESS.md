@@ -389,3 +389,26 @@ Docs: docs/phase8/IMPLEMENTATION_REPORT.md, AUDIT.md, METHODS.md, REPRODUCE.md a
 machine-readable acceptance. Real depth/registration, physical delivery/electronics,
 independent labels, fairness guarantees, serialized cross-platform inputs, power/
 thermal/endurance and participant evidence remain open.
+
+## Phase 9 — wearable software and compile validation (2026-11-28)
+
+User explicitly deferred wearable hardware; no connection, flashing, pairing or
+motor power claimed/performed. Audited/reused existing native Wrist/v2 timing/duty,
+kept v1/v2/UNO virtual support and Phase8 unchanged. New v3 CRC40-byte record,
+boot/session/freshness/ACK/fault/buttons, bounded host and MCU queues, explicit enable,
+startup/duty/cooldown/STOP and two-button long/both/stuck lockout. Added native/USB CDC/
+secured-BLE adapters and read-only/operator-gated diagnostic CLI.
+
+Baseline338+3 rerun; final371 passed/3 actual-camera skips. Ruff/format,Phase0,
+1170 historical outcomes/936 rows and30-frame recorded native-v2/mock-BLE replay
+pass;3 duty refusals retained. Actual XIAO target compilation passes USB/BLE dry-run
+and no-actuation HAL fixture; unapproved physical build fails as required. Core1.1.12,
+CLI1.6.0, C++17 pinned; no binary uploaded. Software RTT:200 measured exchanges/path,
+native median0.015792ms, PTY serial2.371854ms; no actual USB/BLE/motor timing.
+
+Exact report/acceptance:docs/phase9/IMPLEMENTATION_REPORT.md and evidence/acceptance.json.
+Source digestcea3a018f36def642edbe3414c540b8b2813088b37e4900db43771e8718335b0.
+Main hardware blocker: actual DRV2605L EN/cutoff access, four-driver inventory and
+approved motor profile/power remain unresolved. Software is ready for qualified
+bench bring-up, not physical wearable validation. Add hardware and obtain explicit
+operator authorization before flash/one-motor tests. No automatic hazard-to-motor route.

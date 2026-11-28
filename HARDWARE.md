@@ -104,3 +104,13 @@ PID1201 motors, at least two PID2305 driver packages, PID2717 mux and two button
 Four drivers/protected battery and assembled circuits are unconfirmed. Actual USB
 ACK tests use virtual output only. Exact evidence and radio/mechanical gates:
 docs/phase5/COMPATIBILITY.md.
+
+## Phase 9 software target and deferred assembly
+
+The user deferred adding wearable hardware. XIAO nRF52840 Sense is now the selected
+compile-tested wrist MCU (Seeed nRF52 core1.1.12), not confirmed present. Four
+motors/two switches, at least two DRV2605L packages and one mux are supported by
+prior photo inventory; complete four-driver count remains unresolved. Exact EN
+access/cutoff circuit, voltage/current/pullups and motor profile must be qualified
+before physical mode. No flash/actuation was performed. Wiring and bench gates:
+docs/phase9/HARDWARE_AND_WIRING.md and HARDWARE_TEST_PROCEDURES.md.

@@ -27,6 +27,13 @@ def freeze_package(output):
                 for p in directory.glob("*")
                 if p.is_file() and p.suffix in (".py", ".cpp", ".swift", ".txt", ".json")
             )
+    for directory in (root / "firmware/core", root / "firmware/phase9", root / "phase9"):
+        if directory.exists():
+            paths.update(
+                p
+                for p in directory.rglob("*")
+                if p.is_file() and p.suffix in (".py", ".cpp", ".hpp", ".ino", ".json")
+            )
     if (root / "pyproject.toml").exists():
         paths.add(root / "pyproject.toml")
     if (root / "uv.lock").exists():

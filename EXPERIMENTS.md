@@ -106,3 +106,14 @@ control and compound Stage2 reference are explicitly distinguished. Gated4misses
 historical23vs20 remains separate. Host/board labels/events/outcomes reproduce;
 input byte hashes do not. Actual real-RGB trials verify abstention only. No model
 weights, real recordings or private full traces are redistributed.
+
+## Phase 9 software/firmware verification
+
+371 tests pass/3 actual-camera skips;1,170 historical outcomes and30-frame recorded
+native-v2/mock replay reproduced. Target compile matrix includes USB/BLE dry builds,
+no-actuation HAL fixture and required rejection of unapproved physical builds.
+results/phase9_software_v1 contains source/lock manifests, code-only source archive,
+200 native +200 PTY status RTTs,20 warmups each; no physical output. Final native
+median/P990.015792/0.051085ms, PTY2.371854/2.737133ms. Earlier contended software
+summaries are retained and not claimed controlled optimization comparisons. Actual
+USB MCU, BLE, motor latency, power and participant metrics remain NOT TESTED.

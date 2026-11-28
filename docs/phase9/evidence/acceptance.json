@@ -1,0 +1,55 @@
+{
+  "phase": 9,
+  "scope": "User-authorized software/compile-only completion; hardware added later",
+  "physical_actions_performed": false,
+  "checks": {
+    "host_tests": {
+      "status": "PASS",
+      "evidence_or_limit": "371 passed,3 actual-camera skips; baseline338+3 rerun"
+    },
+    "legacy_compatibility": {
+      "status": "PASS",
+      "evidence_or_limit": "v1/v2 tests,1170 historical outcomes/936 rows;30-frame replay retains3 duty refusals"
+    },
+    "protocol_core_and_faults": {
+      "status": "PASS",
+      "evidence_or_limit": "Compiled native engine tests; no physical outputs"
+    },
+    "usb_cdc_adapter": {
+      "status": "PASS SOFTWARE ONLY",
+      "evidence_or_limit": "Actual POSIX PTY byte I/O and full Host-to-native RTT"
+    },
+    "ble_adapter_and_fragmentation": {
+      "status": "PASS SOFTWARE ONLY",
+      "evidence_or_limit": "Injected security/client tests and actual XIAO BLE cross-compilation"
+    },
+    "firmware_compile_matrix": {
+      "status": "PASS",
+      "evidence_or_limit": "USB/BLE dry images and no-actuation HAL fixture compile; unapproved physical build rejected"
+    },
+    "physical_usb_ble_latency": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "Wearable hardware deferred by user"
+    },
+    "motor_buttons_electrical_watchdog_timing": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No MCU flashed or motor energized"
+    },
+    "electrical_cutoff_profile_four_drivers": {
+      "status": "BLOCKED",
+      "evidence_or_limit": "Exact EN access, approved profile and four-driver inventory unresolved"
+    },
+    "actual_ble_pairing_security": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No radio provisioned or physical security assessment"
+    },
+    "power_thermal_battery_endurance": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No approved power assembly/measurements"
+    },
+    "perceptual_accessibility_mobility_benefit": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No participant study or perceptual qualification"
+    }
+  }
+}

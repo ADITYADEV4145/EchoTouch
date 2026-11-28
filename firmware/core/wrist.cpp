@@ -11,6 +11,9 @@ struct Wrist {
     uint16_t sequence=0;
     uint8_t state=0, pattern=0, amp=0, mask=0;
     bool have_sequence=false, paused=false, battery_ok=true;
+    // Phase9 adapter overrides only; zero retains the exact legacy v2 behavior.
+    uint8_t mask_override=0;
+    uint16_t duration_limit=0;
     std::array<uint8_t,20> previous{};
     std::array<uint8_t,1000> duty{};
     int used=0;
@@ -33,13 +36,15 @@ struct Wrist {
             used-=duty[slot]; duty[slot]=mask?1:0; used+=duty[slot];
             if(state==2 && (int32_t(lease-n)<=0 || int32_t(expiry-n)<=0)) disarm();
             uint32_t age=n-start;
-            if (pattern && age >= uint32_t(pattern<=3 ? 150 : 240)) pattern=0;
+            if (pattern && (age >= uint32_t(pattern<=3 ? 150 : 240) ||
+                (duration_limit && age>=duration_limit))) pattern=0;
             uint8_t desired=0;
             if(state==2 && pattern && age<240) {
                 if(pattern<=3 && age<150) desired=pattern==1?1:pattern==2?8:6;
                 if(pattern>=4 && (age<80 || (age>=160 && age<240)))
                     desired=pattern==4?9:15;
             }
+            if(desired && mask_override) desired=mask_override;
             if(desired && used>=400) { desired=0; pattern=0; }
             output(desired);
         }

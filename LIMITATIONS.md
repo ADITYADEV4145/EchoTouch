@@ -128,3 +128,16 @@ confidence/std and smoothed evidence are not calibrated probabilities. Logical m
 duration reservations are not measured electrical duty or human comfort. Tiny
 cross-platform generated-input differences break byte hashes even though labels and
 outcomes match. No frozen-input interchange loader was implemented. See Phase8 audit.
+
+## Phase 9 wearable limits
+
+No MCU flashed, BLE provisioned, physical button/motor operated or power/thermal/
+endurance measured. Driver count/profile and actual cutoff/EN access are unresolved;
+current pinout documentation does not establish EN exposure on photographed boards.
+Timers/watchdog and mux HAL compile but require actual fault/latency measurements.
+Physical safety does not follow from virtual duty or ACK tests. Default firmware
+has BLE/actuation off; physical build requires approved profile and operator consent.
+BLE host security is qualified in software boundaries only, defaulting to Linux
+BlueZ with pinned backend internals; other OS verifiers fail closed. Perceptual
+pattern distinction/comfort and accessibility remain untested. Native and PTY RTT
+samples are correlated one-host software measures, not physical or population data.

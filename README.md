@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 8 adds bounded hazard evidence, explicit abstention, explainable virtual intents and delivery feedback to the existing research pipeline. Tested locally and on the connected VENTUNO Q with Astra RGB. **The uncertainty gate reduced false cues but introduced complete misses in synthetic tests; no safety improvement is established.** Depth, real spatial guidance and physical motors remain gated. See the [Phase 8 report](docs/phase8/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 9 adds the wearable communication software and XIAO nRF52840 Sense firmware. **USB and secured-BLE firmware builds compile; 371 local tests pass.** Native/serial simulation is tested, while wearable hardware has been deferred. No MCU was flashed or motor powered. [Phase 9 report](docs/phase9/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -88,6 +88,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **11 · Live RGB on the edge board** | Exact Astra identity, bounded shared-memory capture, structured telemetry, fault recovery and private recording/replay; no depth substitution | [Phase 6 implementation and gates](docs/phase6/IMPLEMENTATION_REPORT.md) |
 | **12 · RGB perception and tracking** | Actual CPU model comparison, bounded inference process, typed RGB observations, conservative image-space tracking/motion and sustained board measurements | [Phase 7 report](docs/phase7/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase7/REPRODUCE.md) |
 | **13 · Hazard evidence and virtual delivery** | Bounded temporal evidence, explicit unavailable states, versioned risk policy, virtual intents/ACKs; **720 matched synthetic configuration runs over 80 sequences** with adverse outcomes retained | [Phase 8 report](docs/phase8/IMPLEMENTATION_REPORT.md) · [Methods](docs/phase8/METHODS.md) |
+| **14 · Wearable communication software** | Versioned CRC protocol, shared host/native/USB/BLE interfaces, two-button safety logic and XIAO firmware; USB/BLE/no-actuation builds pass | [Phase 9 report](docs/phase9/IMPLEMENTATION_REPORT.md) · [Wiring gates](docs/phase9/HARDWARE_AND_WIRING.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -112,11 +113,30 @@ input byte hashes differ by tiny floating-point values and are reported as a fai
 portability check. [Exact gates](docs/phase8/evidence/acceptance.json) ·
 [Remaining risks](docs/phase8/AUDIT.md) · [Reproduce](docs/phase8/REPRODUCE.md)
 
+## Phase 9: the wearable software is ready for a wired bench
+
+The host and controller now share a40-byte CRC protocol with explicit enable,
+freshness, ACKs, STOP, faults and two-button events. The firmware reuses the existing
+pattern/duty core. USB and optional secured BLE use the same host interface.
+
+| Verified software | Still requires hardware |
+|:---|:---|
+| XIAO USB/BLE target builds; unapproved physical build rejected | Flash/boot behavior and actual secure pairing |
+| Four logical channels, buttons, watchdog/duty and transport fault tests | Four drivers, motor ratings, accessible cutoff and current margin |
+|200 serial-adapter exchanges over a host pseudoterminal, median2.55ms | Actual USB/BLE/electrical/mechanical latency |
+
+These timing results are software-only. The selected XIAO and complete motor
+assembly have not been qualified. Current driver documentation does not confirm
+accessible EN on the photographed revision; that cutoff gate must close before
+physical enable. [Protocol](docs/phase9/PROTOCOL.md) ·
+[Try without hardware](docs/phase9/REPRODUCE.md) ·
+[Hardware test procedures](docs/phase9/HARDWARE_TEST_PROCEDURES.md)
+
 ## What we have measured
 
 | Evidence class | Observation | What it establishes—and its limit |
 |:---|:---|:---|
-| **Software verification** | **338 passing tests locally**; **336 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics. [Phase 8](docs/phase8/IMPLEMENTATION_REPORT.md) |
+| **Software verification** | **371 passing tests locally**; previous Phase 8 **336 passing on ARM64**, with explicit hardware/asset skips | Tested software contracts, including deployment tests. Real-camera checks run separately; unit tests do not validate physical electronics; Phase 9 has no new board run. [Phase 9](docs/phase9/IMPLEMENTATION_REPORT.md) |
 | **Real recorded RGB-D** | **30 TUM frame pairs → 198 estimated detections**, zero runtime errors in the final software smoke run | Recorded perception-to-scheduling integration. Detection counts are not accuracy scores; TUM calibration is not Astra calibration. [Run](results/phase5_offline_v5/summary.json) |
 | **Actual camera RGB** | **79 frames at 1280 × 720** during a three-second native probe | Historical color-only probe. New sustained RGB and recovery evidence is in [Phase 6](docs/phase6/IMPLEMENTATION_REPORT.md); actual Astra depth remains unverified. [Report](docs/phase5/SOFTWARE_HANDOFF.md) |
 | **Actual RGB perception** | **2,199 observations / 180 s**, **12.2/s**; inference median **39.16 ms** on two CPU threads | One board/run; zero confirmed live tracks, no identity/accuracy labels. Raw capture remained ~30 FPS. [Phase 7 evidence](docs/phase7/IMPLEMENTATION_REPORT.md) |
@@ -153,7 +173,7 @@ See [methods](docs/RESEARCH_ENGINE_METHODS.md), [decisions](DECISIONS.md) and [l
 |:---:|:---|:---|
 | **1** | **Actual Astra depth** | Supported legacy OpenNI runtime on the selected host; real depth frames, exact units, invalid-pixel behavior and known-distance checks |
 | **2** | **RGB-depth calibration and live pipeline** | Measured intrinsics/extrinsics and timing; sustained live RGB-D processing; disconnect/reconnect and sensor-failure tests |
-| **3** | **UNO Q MCU bridge + one motor** | Verified wiring/power, compiled and deployed MCU bridge, physical pause, independent cutoff and instrumented motor onset/off timing |
+| **3** | **XIAO MCU bring-up + one motor** | Verified wiring/power, explicitly authorized flash of compile-tested firmware, physical pause, independent cutoff and instrumented motor onset/off timing |
 | **4** | **Four-motor haptic assembly** | Confirmed four-driver inventory, mux routing, current margin, bounded duty, pattern behavior and link-loss response |
 | **5** | **Portable prototype qualification** | Power, thermal and endurance measurements; cable strain, CAD fit, cane-mount stability and applicable radio-separation requirements |
 | **6** | **Controlled recorded/bench evaluation** | Independently annotated sessions, frozen development/held-out splits, matched-budget A/B/C comparisons, misses/false alerts and uncertainty analysis |

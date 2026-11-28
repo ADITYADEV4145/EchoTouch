@@ -173,3 +173,13 @@ LivePipeline emits additive hazard_intelligence diagnostics; it preserves legacy
 A/B/C output paths. RGB geometry is always unavailable. See docs/phase8/STATE_MACHINE.md
 for temporal/cancellation/queue invariants and limits, including lack of unconditional
 lower-priority fairness and legacy proposal-based cooldown.
+
+## Phase 9 wearable transport boundary
+
+wearable.protocol v3 is explicitly distinct from legacy v1/v2. Host → shared Client
+→ NativeLink / POSIX SerialLink / optional BleLink → MCU Controller → existing Wrist
+pattern/duty core → gated mux/DRV HAL. Core overrides default zero, preserving v2.
+The XIAO project owns USB framing, deferred BLE fragments, GPIO buttons, timer EN
+cutoff and independent MCU watchdog. Compile-only images remain motor-disabled.
+Phase8 is not automatically connected to this boundary. No RGB perception can
+implicitly enable physical output. See docs/phase9/PROTOCOL.md and SAFETY_AND_BUTTONS.md.

@@ -1,0 +1,27 @@
+{
+  "kind": "recorded RGB-D CPU + virtual-clock native firmware/mock BLE",
+  "frames": 30,
+  "states": {
+    "degraded_camera_body_alignment_unverified": 27,
+    "degraded_wrist_rate_limited": 3
+  },
+  "motion_states": {
+    "initializing": 1,
+    "supported": 29
+  },
+  "guidance": "unavailable; body alignment/ground not verified",
+  "hazard_accuracy": "unmeasured: no independent event labels",
+  "optimization_conclusion": "no optimization accepted without labeled perception/hazard comparison",
+  "rss_peak_raw": 275922944,
+  "rss_units": "bytes on macOS; KiB on Linux",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "manifest_sha256": "624d4ec0b1da7df5b07461c993e026940df46f83e047c495e6bd896a7b463612",
+  "firmware_source_sha256": "4911937b15caa1467c051b70df25a4c5c62acad8e0fab639788a7223b13a364d",
+  "transport": "mock only; injected authenticated session; physical latency unmeasured",
+  "latency_caveat": "wall-clock CPU distributions; virtual-clock freshness is separately tested; detector_total overlaps its three sub-stages; risk and scheduling combined",
+  "target_board_tested": false,
+  "motor_transition_count": 19,
+  "initialization_ms": 1269.388041
+}
