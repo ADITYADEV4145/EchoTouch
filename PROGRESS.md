@@ -404,7 +404,7 @@ Baseline338+3 rerun; final371 passed/3 actual-camera skips. Ruff/format,Phase0,
 pass;3 duty refusals retained. Actual XIAO target compilation passes USB/BLE dry-run
 and no-actuation HAL fixture; unapproved physical build fails as required. Core1.1.12,
 CLI1.6.0, C++17 pinned; no binary uploaded. Software RTT:200 measured exchanges/path,
-native median0.015792ms, PTY serial2.371854ms; no actual USB/BLE/motor timing.
+native median0.015792ms, PTY serial2.547417ms; no actual USB/BLE/motor timing.
 
 Exact report/acceptance:docs/phase9/IMPLEMENTATION_REPORT.md and evidence/acceptance.json.
 Source digestcea3a018f36def642edbe3414c540b8b2813088b37e4900db43771e8718335b0.

@@ -114,6 +114,6 @@ native-v2/mock replay reproduced. Target compile matrix includes USB/BLE dry bui
 no-actuation HAL fixture and required rejection of unapproved physical builds.
 results/phase9_software_v1 contains source/lock manifests, code-only source archive,
 200 native +200 PTY status RTTs,20 warmups each; no physical output. Final native
-median/P990.015792/0.051085ms, PTY2.371854/2.737133ms. Earlier contended software
+median/P990.015792/0.051085ms, PTY2.547417/3.415882ms. Earlier contended software
 summaries are retained and not claimed controlled optimization comparisons. Actual
 USB MCU, BLE, motor latency, power and participant metrics remain NOT TESTED.

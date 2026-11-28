@@ -95,7 +95,7 @@ within-process samples, not independent users/devices or a real-time guarantee.
 | Path | Median RTT ms | P95 ms | P99 ms | Errors |
 |---|---:|---:|---:|---:|
 | Direct compiled native controller |0.015792|0.021548|0.051085|0/200|
-| Real serial adapter over host PTY to native controller |2.371854|3.004188|2.737133|0/200|
+| Real serial adapter over host PTY to native controller |2.547417|3.004188|3.415882|0/200|
 | Actual USB MCU |NOT TESTED|—|—|—|
 | Actual BLE |NOT TESTED|—|—|—|
 | Electrical/mechanical motor onset |NOT TESTED|—|—|—|
