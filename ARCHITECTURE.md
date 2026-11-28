@@ -183,3 +183,18 @@ The XIAO project owns USB framing, deferred BLE fragments, GPIO buttons, timer E
 cutoff and independent MCU watchdog. Compile-only images remain motor-disabled.
 Phase8 is not automatically connected to this boundary. No RGB perception can
 implicitly enable physical output. See docs/phase9/PROTOCOL.md and SAFETY_AND_BUTTONS.md.
+
+## Phase 10 unified diagnostic runtime
+
+Existing run.py selects runtime.Coordinator via --runtime-config; legacy paths stay
+compatible. It owns startup/validation, existing RGBStream/IsolatedDetector/LivePipeline,
+Phase8 evidence, v3 Client/native firmware, supervisor and cleanup. Native local
+acceptance is separate from firmware ACK/refusal and feeds explicit feedback.
+Serialized source clocks and host emission timings are labeled; physical latency null.
+
+The capture queue retains latest-frame backpressure and now supports bounded
+nonblocking drop metadata callbacks. A process-owned trace sink isolates filesystem
+I/O, enforces queue/event/file limits, and terminates on stall. Source/input/config
+snapshots and run-scoped causal metadata support replay. Optional loopback dashboard
+is read-only. Physical guidance is refused regardless of config/healthy mocks.
+See docs/phase10/STATE_MACHINE.md for exact transitions and evidence limits.

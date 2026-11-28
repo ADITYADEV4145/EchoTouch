@@ -141,3 +141,20 @@ BLE host security is qualified in software boundaries only, defaulting to Linux
 BlueZ with pinned backend internals; other OS verifiers fail closed. Perceptual
 pattern distinction/comfort and accessibility remain untested. Native and PTY RTT
 samples are correlated one-host software measures, not physical or population data.
+
+## Phase 10 integration limits
+
+Only synthetic/native risk-to-ACK integration and30 previously recorded CPU pairs
+were tested. New board/camera smoke is unavailable (ADB0 targets); old hardware
+results do not validate this source. Camera-to-wearable metric guidance remains
+unqualified and GUIDANCE_ENABLED is unreachable. BLE/electrical/cutoff/watchdog/
+physical onset and human recognition remain unmeasured. Source timestamps, actual
+host processing and simulated device time are distinct; no physical E2E latency.
+
+The fault harness mixes semantic health notifications with actual host/native/IPC
+faults, explicitly labeled. Its14 configurations reuse one40-frame template and
+are not independent subjects. Model/tracking durations nest in pipeline time.
+Three baseline ACK timings are descriptive only. Same-host frozen replay passes;
+cross-platform replay remains untested. Bounded histories and peak RSS do not prove
+long-duration memory/thermal stability. Existing risk/cooldown and scientific
+limitations remain, with no claimed adaptive-method safety gain.

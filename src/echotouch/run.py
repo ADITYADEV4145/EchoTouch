@@ -8,6 +8,7 @@ import argparse
 import csv
 import json
 import resource
+import sys
 import threading
 import time
 from collections import defaultdict, deque
@@ -39,6 +40,10 @@ MODEL_SHA = "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
 
 
 def _run(args, detector_enabled=True):
+    if getattr(args, "runtime_config", None):
+        from echotouch.runtime.coordinator import run_config
+
+        return run_config(args)
     with ExitStack() as resources:
         _, _, recording_options = settings(args)
         if getattr(args, "mode", "live-virtual") == "live-physical":
@@ -452,6 +457,10 @@ def main():
     parser.add_argument("--detection-replay", type=Path)
     parser.add_argument("--model-config", type=Path)
     parser.add_argument("--hazard-policy", type=Path)
+    parser.add_argument("--runtime-config", type=Path)
+    parser.add_argument(
+        "--activate", action="store_true", help="Explicit native diagnostic activation only"
+    )
     parser.add_argument("--provider")
     parser.add_argument("--allow-cpu-fallback", action="store_true")
     parser.add_argument("--inference-threads", type=int)
@@ -463,11 +472,29 @@ def main():
     parser.add_argument("--uno-service")
     args = parser.parse_args()
     try:
-        settings(args)
+        if args.runtime_config:
+            allowed = {"help", "runtime_config", "output", "activate"}
+            legacy = {
+                flag
+                for action in parser._actions
+                if action.dest not in allowed
+                for flag in action.option_strings
+            }
+            if any(token.split("=", 1)[0] in legacy for token in sys.argv[1:]):
+                parser.error("runtime config cannot be mixed with legacy configuration flags")
+        else:
+            if args.activate:
+                parser.error("--activate requires --runtime-config")
+            settings(args)
     except (ValueError, TypeError) as exc:
         parser.error(str(exc))
     report = run(args)
-    if report["errors"] or not report["frames"] or report.get("perception_success") is False:
+    if (
+        report["errors"]
+        or (not report["frames"] and report.get("mode") != "haptic_bench")
+        or report.get("perception_success") is False
+        or report.get("success") is False
+    ):
         raise SystemExit(2)
 
 

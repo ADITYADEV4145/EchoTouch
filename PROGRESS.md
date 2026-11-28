@@ -412,3 +412,26 @@ Main hardware blocker: actual DRV2605L EN/cutoff access, four-driver inventory a
 approved motor profile/power remain unresolved. Software is ready for qualified
 bench bring-up, not physical wearable validation. Add hardware and obtain explicit
 operator authorization before flash/one-motor tests. No automatic hazard-to-motor route.
+
+## Phase 10 — unified diagnostic coordinator (2026-11-28)
+
+Started48c2895, clean;371+3 baseline rerun. Added config-selected coordination behind
+existing echotouch.run, strict typed modes/metadata/config, central health/safety,
+explicit activation, native v3 ACK feedback, bounded process logging/drop identities,
+loopback read-only diagnostics, canonical replay and fault harness. Reused existing
+capture/inference/tracking/risk/scheduler/firmware. Physical guidance is unreachable.
+Fixed native post-close use-after-free exposed by cleanup tests; shutdown continues
+through individual close errors and preserves existing output directories.
+
+Final410 pass/4 hardware skips, loopback actually tested; Ruff/format/JS/Phase0 and
+1170 historical outcomes/936 records pass. Synthetic40-frame baseline has3 native
+ACKs; exact serialized replay matches input/logical digests. Twelve fault cases have
+explicit outcomes, no physical guidance. These14 configurations reuse one input
+template/seed and are not560 independent recordings. Actual prior TUM/model30-frame
+CPU replay succeeds; no native/physical commands. Peak RSS is not a stability study.
+
+Source digest3d1b4e873f7a82cf05ba53206cb0306d0bb151daeb6dfabb833db8eac9120a40.
+Fresh ADB scan0 targets: Phase10 live board/camera smoke NOT TESTED; opt-in test and
+commands supplied. Wearables/electrical/physical timing and long-duration qualification
+remain open. Exact evidence:docs/phase10/IMPLEMENTATION_REPORT.md and acceptance.json.
+No flash, physical motor output, new labels or claimed safety/scientific improvement.

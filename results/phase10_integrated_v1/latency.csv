@@ -1,0 +1,9 @@
+scope,stage,n,p50_ms,p95_ms,p99_ms
+synthetic_native,observation_to_decision,40,0.0876875,0.1630690999999999,0.19267089
+synthetic_native,frame_to_completed_software_step,40,0.252792,0.4413065999999999,0.52102089
+synthetic_native,decision_to_command,3,0.013209,0.100284,0.108024
+synthetic_native,command_to_ack,3,0.072041,0.0892922,0.09082564
+recorded_cpu,perception_scene_block,30,13.507249999999999,26.870587649999987,48.97168500000002
+recorded_cpu,observation_to_decision,30,13.902999999999999,27.333443599999985,49.38265482000003
+recorded_cpu,host_receive_to_observation,30,0.356167,0.45299969999999995,0.46252160999999997
+recorded_cpu,frame_to_completed_software_step,30,14.489125000000001,27.805258149999986,49.80214764000003

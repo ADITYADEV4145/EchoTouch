@@ -1,0 +1,13 @@
+{
+  "baseline_passed": 371,
+  "baseline_skipped": 3,
+  "passed": 410,
+  "skipped": 4,
+  "duration_s": 18.24,
+  "log_sha256": "bb93f40b24567c0c544c6962d0a6158ac9ba1adbba78672aef4f334edd0af654",
+  "dashboard_loopback_actually_tested": true,
+  "ruff": "PASS",
+  "format": "PASS",
+  "javascript_syntax": "PASS",
+  "phase0_replay": "PASS"
+}

@@ -117,3 +117,15 @@ results/phase9_software_v1 contains source/lock manifests, code-only source arch
 median/P990.015792/0.051085ms, PTY2.547417/3.415882ms. Earlier contended software
 summaries are retained and not claimed controlled optimization comparisons. Actual
 USB MCU, BLE, motor latency, power and participant metrics remain NOT TESTED.
+
+## Phase 10 integrated diagnostic replay
+
+results/phase10_integrated_v1 stores40 canonical synthetic measurement frames,
+source/config/lock archive, native command/ACK trace, exact replay digests and12 fault
+case summaries. Baseline/replay+faults are14 configurations of one shared template,
+not560 independent inputs. No latent labels enter the coordinator. Three accepted
+native commands and matching logical replay are software evidence, not vibration.
+Source-matched actual CPU processing of30 prior recorded pairs stays metric-output
+gated; real images/detection traces remain private. Fault detection/software CPU
+latencies and logger residence are labeled; physical latency fields null. New ADB
+smoke NOT TESTED, no target. Details and commands:docs/phase10/IMPLEMENTATION_REPORT.md.

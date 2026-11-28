@@ -155,3 +155,15 @@ Implement Bluefruit MITM/bond controls and fail-closed BlueZ host verifier; no c
 of actual pairing/security validation. Hold physical mode behind electrical gates,
 including unverified EN access and motor profiles, and explicit operator consent.
 PTY/native timing is software-only; never reuse it as physical transport latency.
+
+## Phase 10 — qualify integration without qualifying guidance
+
+Use one existing application entry point with a strict config selector. Preserve
+legacy commands and Phase6–9 components; distinguish model inference from synthetic
+measurement bypass, local virtual acceptance from native ACK, and both from motors.
+Require explicit activation only for native diagnostic output; real adapters are
+read-only bench here and physical guidance has no bypass flag. Freeze noisy inputs
+rather than assume cross-platform seed regeneration is byte-identical. Isolate trace
+I/O in a bounded terminable process and fail visibly when evidence cannot be stored.
+Cleanup-error tests exposed native use-after-free; guard handles rather than hide
+the crash by weakening the test. No ADB target means the new board gate stays open.

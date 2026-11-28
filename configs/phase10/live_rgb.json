@@ -1,0 +1,9 @@
+{
+  "schema":1,
+  "mode":"live_perception",
+  "input":{"kind":"live","camera_config":"configs/phase6/astra_rgb.json","model_config":"configs/phase7/yolox_nano_threads2.json"},
+  "transport":{"kind":"none"},
+  "policy":"configs/phase8/policy.json",
+  "duration_s":8,
+  "max_frames":120
+}

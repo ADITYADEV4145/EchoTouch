@@ -1,0 +1,62 @@
+{
+  "phase": 10,
+  "scope": "Unified diagnostic software, native simulation and recorded CPU data; physical guidance unavailable",
+  "checks": {
+    "upstream_and_runtime_tests": {
+      "status": "PASS",
+      "evidence_or_limit": "410 passed,4 explicit hardware skips; loopback test actually exercised"
+    },
+    "simulation_and_frozen_replay": {
+      "status": "PASS",
+      "evidence_or_limit": "40 frames baseline/replay; identical input bytes and logical decisions,3 native ACKs"
+    },
+    "fault_cases": {
+      "status": "PASS SIMULATION/SOFTWARE",
+      "evidence_or_limit": "12 configured cases, explicit transitions, no GUIDANCE_ENABLED; no physical fault claims"
+    },
+    "recorded_model_pipeline": {
+      "status": "PASS RECORDED DATA",
+      "evidence_or_limit": "30 actual recorded RGB-D pairs and pinned CPU model; no native/physical commands"
+    },
+    "missing_geometry_inhibition": {
+      "status": "PASS",
+      "evidence_or_limit": "RGB path abstains, high confidence cannot supply metric geometry"
+    },
+    "bounded_capture_logging_and_output": {
+      "status": "PASS SOFTWARE",
+      "evidence_or_limit": "Bounded queues/history/file; explicit drop IDs/reasons, stall termination, one-in-flight v3"
+    },
+    "shutdown_restart_and_closed_handles": {
+      "status": "PASS",
+      "evidence_or_limit": "SIGTERM, cleanup-error continuation and use-after-close regression; no retained native output"
+    },
+    "strict_configuration_and_modes": {
+      "status": "PASS",
+      "evidence_or_limit": "Unknown/duplicate/unsafe/mixed configuration and unqualified physical mode rejected"
+    },
+    "actual_phase10_live_board_camera": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "Fresh ADB discovery0 devices; opt-in exact-Astra Linux test supplied"
+    },
+    "actual_controller_disconnect_and_physical_stop": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "Native simulated-controller tests do not prove electronics or mechanical cessation"
+    },
+    "physical_guidance": {
+      "status": "UNAVAILABLE",
+      "evidence_or_limit": "No configuration/CLI/HTTP path qualifies GUIDANCE_ENABLED"
+    },
+    "cross_platform_frozen_replay": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "Same-host exact replay only; Phase8 generation-hash failure preserved"
+    },
+    "long_duration_memory_power_thermal_endurance": {
+      "status": "NOT ESTABLISHED",
+      "evidence_or_limit": "Short software tests/peak RSS do not qualify long runs"
+    },
+    "participant_benefit_and_scientific_superiority": {
+      "status": "NOT TESTED",
+      "evidence_or_limit": "No new independent labels/study or improvement claim"
+    }
+  }
+}

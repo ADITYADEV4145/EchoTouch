@@ -1,0 +1,81 @@
+{
+  "source_sha256": "3d1b4e873f7a82cf05ba53206cb0306d0bb151daeb6dfabb833db8eac9120a40",
+  "config_sha256": "4764bdeae95200f8981c108e5de3795e7e760946d87cef47bec62b938c9b102d",
+  "model": {
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "model_bytes": 3659407,
+    "runtime": "1.31.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input": "RGB\u2192BGR, bilinear top-left letterbox114, float32 0..255 CHW",
+    "decode": "raw strides8/16/32, objectness*class, class-agnostic NMS0.45",
+    "score_threshold": 0.3,
+    "threads": 2,
+    "available_providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "selected_provider": "CPUExecutionProvider",
+    "fallback_reason": null,
+    "acceleration_verified": false,
+    "provider_scope": "session providers; hardware node placement not measured",
+    "load_ms": 53.902541,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "warmup_ms": 184.669416,
+    "warmup_scope": "discarded synthetic initialization; not measured scene",
+    "worker_startup_ms": 429.534375
+  },
+  "frames": 30,
+  "counts": {
+    "frames": 30,
+    "rejected_frames": 0,
+    "model_frames": 30
+  },
+  "errors": [],
+  "success": true,
+  "log": {
+    "capacity": 64,
+    "pending_upper_bound": 0,
+    "written": 30,
+    "bytes": 1193223,
+    "writer_failed": false,
+    "counts": {
+      "submitted": 30
+    },
+    "complete": true
+  },
+  "latency_ms": {
+    "perception_scene_block": {
+      "n": 30,
+      "p50": 13.507249999999999,
+      "p95": 26.870587649999987,
+      "p99": 48.97168500000002
+    },
+    "observation_to_decision": {
+      "n": 30,
+      "p50": 13.902999999999999,
+      "p95": 27.333443599999985,
+      "p99": 49.38265482000003
+    },
+    "host_receive_to_observation": {
+      "n": 30,
+      "p50": 0.356167,
+      "p95": 0.45299969999999995,
+      "p99": 0.46252160999999997
+    },
+    "frame_to_completed_software_step": {
+      "n": 30,
+      "p50": 14.489125000000001,
+      "p95": 27.805258149999986,
+      "p99": 49.80214764000003
+    }
+  },
+  "peak_rss_raw": 163479552,
+  "rss_units": "bytes macOS / KiB Linux; peak, not current memory stability",
+  "physical_output": false,
+  "camera_to_actuation_ms": null,
+  "command_to_physical_motor_ms": null
+}

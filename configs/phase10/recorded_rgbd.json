@@ -1,0 +1,8 @@
+{
+  "schema":1,
+  "mode":"offline_replay",
+  "input":{"kind":"rgb_recording","path":"data/phase3/tum-fr1-xyz-smoke-v2/manifest.json","model_config":"configs/phase7/yolox_nano_threads2.json"},
+  "transport":{"kind":"none"},
+  "duration_s":30,
+  "max_frames":30
+}

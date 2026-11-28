@@ -1,7 +1,18 @@
 """Bounded latest-first transport shared by camera capture and the live runtime."""
 
 import threading
+import time
 from collections import deque
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class DropEvent:
+    sequence: int | None
+    epoch: int | None
+    host_s: float | None
+    reason: str
+    reported_host_s: float
 
 
 class LatestObservations:
@@ -12,6 +23,25 @@ class LatestObservations:
         self.lock = threading.Condition()
         self.seen = self.dropped = self.coalesced = self.high_water = 0
         self.closed = False
+        self.on_drop = None
+        self.drop_sink_failures = 0
+
+    def _drop(self, item, reason):
+        if self.on_drop is None:
+            return
+        observation = item[0] if isinstance(item, tuple) else item
+        sample = getattr(observation, "rgb", None)
+        event = DropEvent(
+            getattr(sample, "sequence", None),
+            getattr(observation, "epoch", None),
+            getattr(sample, "host_s", None),
+            reason,
+            time.monotonic(),
+        )
+        try:
+            self.on_drop(event)
+        except Exception:
+            self.drop_sink_failures += 1
 
     def put(self, item):
         with self.lock:
@@ -20,6 +50,7 @@ class LatestObservations:
             self.seen += 1
             if len(self.queue) == self.queue.maxlen:
                 self.dropped += 1
+                self._drop(self.queue[0], "capacity_overwrite")
             self.queue.append(item)
             self.high_water = max(self.high_water, len(self.queue))
             self.lock.notify_all()
@@ -34,13 +65,17 @@ class LatestObservations:
             skipped = len(self.queue) - 1
             self.dropped += skipped
             self.coalesced += skipped
+            for old in list(self.queue)[:-1]:
+                self._drop(old, "latest_frame_coalescing")
             item = self.queue.pop()
             self.queue.clear()
             return item
 
-    def discard(self):
+    def discard(self, reason="source_invalidation"):
         with self.lock:
             self.dropped += len(self.queue)
+            for old in self.queue:
+                self._drop(old, reason)
             self.queue.clear()
 
     def close(self):
@@ -57,4 +92,5 @@ class LatestObservations:
                 dropped=self.dropped,
                 coalesced=self.coalesced,
                 high_water=self.high_water,
+                drop_sink_failures=self.drop_sink_failures,
             )

@@ -1,0 +1,180 @@
+{
+  "schema": "echotouch.runtime.summary.v1",
+  "mode": "offline_replay",
+  "run_id": "a97aa600c29349d791b3a7deb989e2f5",
+  "mode_history": [
+    {
+      "from": null,
+      "to": "offline_replay",
+      "reason": "operator_selected_config",
+      "host_s": 517051.492802708
+    }
+  ],
+  "config": {
+    "schema": 1,
+    "mode": "offline_replay",
+    "input": {
+      "kind": "evidence_replay",
+      "scenario": "approaching",
+      "seed": 10100,
+      "path": "results/local/phase10/phase-complete/baseline/inputs.jsonl",
+      "camera_config": null,
+      "model_config": null,
+      "detection_replay": null
+    },
+    "transport": {
+      "kind": "native",
+      "port": null,
+      "address": null,
+      "device": null
+    },
+    "logging": {
+      "capacity": 64,
+      "max_event_bytes": 262144,
+      "max_bytes": 33554432,
+      "close_timeout_s": 2
+    },
+    "policy": "configs/phase8/policy.json",
+    "scheduler_method": "risk_gated",
+    "duration_s": 8,
+    "max_frames": 40,
+    "max_age_s": 0.25,
+    "frozen_window_s": 1,
+    "dashboard": false,
+    "dashboard_port": 8765,
+    "faults": []
+  },
+  "config_sha256": "e8ceb6260b4eb81d92978ba7a4140545b2c5b3820d6976e8e69eac16961154b9",
+  "references": {
+    "configs/phase8/policy.json": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b",
+    "results/local/phase10/phase-complete/baseline/inputs.jsonl": "d99e4d91787f4b1f4ff9d0943138ce206437a153f620f34c0f8e2497acee60bc"
+  },
+  "effective_risk_policy": {
+    "schema": 1,
+    "revision": "phase8-fixed-before-evaluation-v1",
+    "max_candidates": 128,
+    "history_length": 32,
+    "retention_s": 0.6,
+    "evidence_half_life_s": 0.3,
+    "persistence_s": 0.4,
+    "minimum_observations": 3,
+    "min_confidence": 0.6,
+    "max_depth_std_m": 0.35,
+    "max_age_s": 0.25,
+    "dedup_s": 1.2,
+    "intent_ttl_s": 0.4,
+    "duty_window_s": 2.0,
+    "duty_limit_s": 0.5,
+    "notification_budget": 4,
+    "weights": {
+      "distance": 0.45,
+      "motion": 0.35,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    },
+    "crowded_weights": {
+      "distance": 0.35,
+      "motion": 0.45,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    }
+  },
+  "source_sha256": "3d1b4e873f7a82cf05ba53206cb0306d0bb151daeb6dfabb833db8eac9120a40",
+  "physical_output": false,
+  "physical_guidance_qualified": false,
+  "operator_activation_requested": true,
+  "timing_scope": "host CPU durations; synthetic/recorded clocks labeled; no physical actuation latency",
+  "controller": {
+    "device": 123,
+    "boot": 1,
+    "session": 1,
+    "firmware": 900,
+    "dry_run": true
+  },
+  "duration_s": 0.013931041001342237,
+  "frames": 40,
+  "counts": {
+    "frames": 40,
+    "rejected_frames": 0,
+    "model_frames": 0,
+    "native_acknowledged": 3
+  },
+  "errors": [],
+  "safety_history": [
+    {
+      "from": "STARTING",
+      "to": "DIAGNOSTIC",
+      "monotonic_s": 0,
+      "reasons": [
+        "startup_complete_no_guidance_permission"
+      ]
+    },
+    {
+      "from": "DIAGNOSTIC",
+      "to": "READY_FOR_VALIDATION",
+      "monotonic_s": 0.0,
+      "reasons": [
+        "physical_guidance_still_unqualified"
+      ]
+    },
+    {
+      "from": "READY_FOR_VALIDATION",
+      "to": "SHUTDOWN",
+      "monotonic_s": 8.8,
+      "reasons": [
+        "run_complete"
+      ]
+    }
+  ],
+  "final_state": "SHUTDOWN",
+  "inputs_sha256": "d99e4d91787f4b1f4ff9d0943138ce206437a153f620f34c0f8e2497acee60bc",
+  "logical_decision_sha256": "e71618c37bef0a887d67990a4e2e598b3bd305dbb9730f0e266f599be151872f",
+  "log": {
+    "capacity": 64,
+    "pending_upper_bound": 0,
+    "written": 40,
+    "bytes": 279173,
+    "writer_failed": false,
+    "counts": {
+      "submitted": 40
+    },
+    "complete": true
+  },
+  "camera": null,
+  "latency_ms": {
+    "observation_to_decision": {
+      "n": 40,
+      "p50": 0.08685399999999999,
+      "p95": 0.15117019999999992,
+      "p99": 0.19211375
+    },
+    "frame_to_completed_software_step": {
+      "n": 40,
+      "p50": 0.256854,
+      "p95": 0.4500440499999999,
+      "p99": 0.503483
+    },
+    "decision_to_command": {
+      "n": 3,
+      "p50": 0.012417,
+      "p95": 0.08865419999999999,
+      "p99": 0.09543084
+    },
+    "command_to_ack": {
+      "n": 3,
+      "p50": 0.060292,
+      "p95": 0.06809140000000001,
+      "p99": 0.06878468
+    }
+  },
+  "sensor_recovery_s": [],
+  "command_to_physical_motor_ms": null,
+  "camera_to_actuation_ms": null,
+  "processed_observation_fps": 2871.2857851861936,
+  "model_processing_fps": 0.0,
+  "peak_rss_raw": 48627712,
+  "rss_units": "bytes macOS / KiB Linux; peak, not current memory stability",
+  "success": true
+}

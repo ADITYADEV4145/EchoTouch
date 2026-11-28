@@ -226,6 +226,7 @@ class Dashboard:
         self.server = None
         self.recording_options = {}
         self.enable_images = True
+        self.allow_recording = True
         self.depth_values = None
 
     def invalidate(self, reason, metrics=None):
@@ -360,6 +361,9 @@ class Dashboard:
                 self.send(404, b"{}")
 
             def do_POST(self):
+                if not dashboard.allow_recording:
+                    self.send(403, b"{}")
+                    return
                 host = f"127.0.0.1:{self.server.server_port}"
                 if (
                     self.path != "/api/record"

@@ -1,0 +1,412 @@
+{
+  "camera_loss": {
+    "sensor_recovery_s": [
+      0.19999999999999996
+    ],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 261850,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.142521,
+        "p95": 0.28265419999999986,
+        "p99": 0.5680377699999998
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.2560205,
+        "p95": 0.45412324999999987,
+        "p99": 0.7314476399999998
+      }
+    }
+  },
+  "missing_depth": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 283873,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.07297899999999999,
+        "p95": 0.17568894999999965,
+        "p99": 0.3766068699999999
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.23075,
+        "p95": 0.5282871499999999,
+        "p99": 0.56867348
+      },
+      "decision_to_command": {
+        "n": 3,
+        "p50": 0.008333,
+        "p95": 0.039346099999999995,
+        "p99": 0.04210282
+      },
+      "command_to_ack": {
+        "n": 3,
+        "p50": 0.081,
+        "p95": 0.09915030000000001,
+        "p99": 0.10076366
+      }
+    }
+  },
+  "slow_inference": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 261736,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.130896,
+        "p95": 0.26008689999999945,
+        "p99": 0.50056088
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.2293125,
+        "p95": 0.5648375,
+        "p99": 0.63761624
+      }
+    }
+  },
+  "frozen": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 261711,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.144979,
+        "p95": 0.28843894999999986,
+        "p99": 0.37926748999999993
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.248708,
+        "p95": 0.54126075,
+        "p99": 0.6287263799999999
+      }
+    }
+  },
+  "empty": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 276587,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.08225,
+        "p95": 0.1737152,
+        "p99": 0.1790405
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.265084,
+        "p95": 0.3903534999999997,
+        "p99": 0.50703286
+      },
+      "decision_to_command": {
+        "n": 3,
+        "p50": 0.011083,
+        "p95": 0.0985702,
+        "p99": 0.10634684
+      },
+      "command_to_ack": {
+        "n": 3,
+        "p50": 0.068625,
+        "p95": 0.0755631,
+        "p99": 0.07617982
+      }
+    }
+  },
+  "malformed": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 256228,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.144583,
+        "p95": 0.33642919999999993,
+        "p99": 0.41121212999999995
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.25245850000000003,
+        "p95": 0.51906455,
+        "p99": 0.6012403599999999
+      }
+    }
+  },
+  "disconnect": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 269812,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.0795,
+        "p95": 0.14529404999999995,
+        "p99": 0.18627049999999998
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.1823335,
+        "p95": 0.42832739999999975,
+        "p99": 0.50685501
+      },
+      "decision_to_command": {
+        "n": 2,
+        "p50": 0.055687999999999994,
+        "p95": 0.09673159999999999,
+        "p99": 0.10037992
+      },
+      "command_to_ack": {
+        "n": 1,
+        "p50": 0.018667,
+        "p95": 0.018667,
+        "p99": 0.018667
+      }
+    }
+  },
+  "lost_ack": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 269813,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.085812,
+        "p95": 0.18202295,
+        "p99": 0.19084338
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.21437450000000002,
+        "p95": 0.47225209999999973,
+        "p99": 62.20546511999994
+      },
+      "decision_to_command": {
+        "n": 2,
+        "p50": 0.057582999999999995,
+        "p95": 0.1004833,
+        "p99": 0.10429666
+      },
+      "command_to_ack": {
+        "n": 1,
+        "p50": 0.021334,
+        "p95": 0.021334,
+        "p99": 0.021334
+      }
+    }
+  },
+  "controller_reset": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 269826,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.082229,
+        "p95": 0.15578574999999992,
+        "p99": 0.18517262
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.2073335,
+        "p95": 0.47999824999999996,
+        "p99": 0.6245807599999998
+      },
+      "decision_to_command": {
+        "n": 2,
+        "p50": 0.1437705,
+        "p95": 0.18357705,
+        "p99": 0.18711541
+      },
+      "command_to_ack": {
+        "n": 1,
+        "p50": 0.018375,
+        "p95": 0.018375,
+        "p99": 0.018375
+      }
+    }
+  },
+  "queue_full": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 269812,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.07697899999999999,
+        "p95": 0.15196249999999994,
+        "p99": 0.17788313
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.1769165,
+        "p95": 0.3923833499999999,
+        "p99": 0.43376761999999996
+      },
+      "decision_to_command": {
+        "n": 2,
+        "p50": 0.049312499999999995,
+        "p95": 0.08405655,
+        "p99": 0.08714490999999999
+      },
+      "command_to_ack": {
+        "n": 1,
+        "p50": 0.01875,
+        "p95": 0.01875,
+        "p99": 0.01875
+      }
+    }
+  },
+  "resources": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 262584,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.132437,
+        "p95": 0.17977885,
+        "p99": 0.2675668799999999
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.2246455,
+        "p95": 0.3163457999999996,
+        "p99": 0.456241
+      }
+    }
+  },
+  "excessive_alerts": {
+    "sensor_recovery_s": [],
+    "log": {
+      "capacity": 64,
+      "pending_upper_bound": 0,
+      "written": 40,
+      "bytes": 261738,
+      "writer_failed": false,
+      "counts": {
+        "submitted": 40
+      },
+      "complete": true
+    },
+    "latency_ms": {
+      "observation_to_decision": {
+        "n": 40,
+        "p50": 0.1245,
+        "p95": 0.1892190999999997,
+        "p99": 0.31970714
+      },
+      "frame_to_completed_software_step": {
+        "n": 40,
+        "p50": 0.21616649999999998,
+        "p95": 0.42336699999999994,
+        "p99": 0.45650264
+      }
+    }
+  }
+}

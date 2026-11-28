@@ -1,0 +1,12 @@
+{
+  "initial_fault_test_coverage": "FAIL: injection before first command; corrected to second command atframe22, no risk tuning",
+  "native_cleanup": "FAIL: reproduced closed-handle C++ crash; guarded wrapper and cleanup tests now PASS",
+  "loopback_permission": "Sandbox bind denied; final full suite with loopback permission PASS",
+  "preserved_private_logs": {
+    "tests-first.txt": "016c5679c39430bf5fd6fbcc5f9c117a3f820f8ffd675208ab3eabb3ce5e419d",
+    "tests-full-first.txt": "3df7e734a9e2c720e051a7f6d94bba6a70d74c4e12e8c749f43b17023748c2a5",
+    "tests-full-second.txt": "92dc2f96baa6e6017def04766e51cec17d62fc8a7c271e04ca8525afea0fdc44",
+    "tests-complete.txt": "08cd6f6bc1820a5613c49b94b4efbc490f688e3c2a2bc08776df0b5fb68651c7"
+  },
+  "real_hardware": "No new board available; never credited simulation as physical validation"
+}
