@@ -1,0 +1,57 @@
+{
+  "project": "EchoTouch",
+  "program": "Infer-X EDGE Lab",
+  "date": "2026-11-27",
+  "artifact": "output/EchoTouch_Infer-X_Project_Update_Final.pptx",
+  "sha256": "d5c783caacca7a6896e3922cf4d03c5f0596316de2d0e6303bbc8f98eb3f9ac6",
+  "slides": 3,
+  "design": "White background, Arial, restrained grey rules; user requested simpler style after initial draft.",
+  "user_reported_progress": {
+    "VENTUNO_Q": "Powered on; EchoTouch repository cloned at bc6e599. Environment verification, application execution and on-device testing pending.",
+    "wristband": "Planned XIAO nRF52840, TCA9548A, four DRV2605L, four motors, two buttons and LiPo."
+  },
+  "evidence_sources": [
+    "https://github.com/ADITYADEV4145/EchoTouch/blob/bc6e599/docs/phase5/SOFTWARE_HANDOFF.md",
+    "results/phase5_offline_v5/summary.json",
+    "results/phase5_uno_v2/summary.json",
+    "docs/phase5/BENCH_PLAN.md"
+  ],
+  "visual_sources": {
+    "VENTUNO_Q": {
+      "publisher": "Arduino",
+      "url": "https://store.arduino.cc/products/ventuno-q",
+      "image": "https://store.arduino.cc/cdn/shop/files/ABX00181_01.iso_999x749.jpg?v=1784300672",
+      "accessed": "2026-11-27"
+    },
+    "Astra_Pro": "User-supplied November 3 hardware photograph; privately retained. No depth-stream validation inferred.",
+    "concept_images": "Built-in image generation; labeled proposed form factor. Not an actual study participant or completed device."
+  },
+  "concept_prompt_summary": "Bright neutral campus, conventional white cane, substantial removable shell around the cane containing VENTUNO Q, bar RGB-D camera physically attached to the same shell, wireless four-position wristband. No backpack processor, neon or glowing overlays.",
+  "claim_boundary": "No VENTUNO inference, actual motor latency, participant benefit or algorithmic superiority is claimed.",
+  "editability": [
+    {
+      "slide": 1,
+      "editable_text_boxes": 25,
+      "images": 1,
+      "navigation_links": 3,
+      "notes_characters": 1402
+    },
+    {
+      "slide": 2,
+      "editable_text_boxes": 53,
+      "images": 3,
+      "navigation_links": 3,
+      "notes_characters": 2733
+    },
+    {
+      "slide": 3,
+      "editable_text_boxes": 60,
+      "images": 0,
+      "navigation_links": 3,
+      "notes_characters": 2229
+    }
+  ],
+  "animation": "Native fade transitions, four on-click roadmap reveals; static content remains readable when animations are disabled.",
+  "document_author": "ADITYA PUNJANI",
+  "physical_packaging": "User corrected the design: VENTUNO Q in shell around the cane, attached to camera assembly. Proposed form factor only; exact fit, weight/balance, power, cooling and applicable radio/body separation unvalidated."
+}
