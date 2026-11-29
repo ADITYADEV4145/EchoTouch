@@ -1,0 +1,11 @@
+{
+  "static_contract": "PASS",
+  "live_config": "PASS",
+  "linux_unit_syntax": "PASS",
+  "target_service": "NOT TESTED",
+  "scope": "Static diagnostic service audit plus optional Linux unit syntax verification.\n\nNever installs/starts/enables a service or checks real device access.\n",
+  "warnings": [],
+  "analyzer_exit": 0,
+  "analyzer_log": "",
+  "substitution": "ExecStart executable fixture only; target paths unchanged"
+}

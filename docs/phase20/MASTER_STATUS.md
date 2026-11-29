@@ -76,6 +76,41 @@ motor voltage/current/polarity, channel mapping and waveforms, vibration onset/o
 independent cutoff/back-power, MCU lockup stop, emergency persistence across interrupted
 writes, real RF authentication/latency/body effects and user pattern comprehension.
 
+## Other high-priority and medium-priority findings
+
+**High — perception coverage is unvalidated.** The Phase7 physical180s run recorded
+337 detections across45 local IDs but **zero confirmed observations**. Conservative
+tracking functions, but that result does not establish usable persistent hazard coverage.
+The detector uses COCO80; stairs/drop-offs/thin obstacles and mobility-specific failure
+coverage have no independent evaluation. Keep thresholds fixed until representative
+recordings/identity labels and class/size/distance failure strata support a change.
+Verify per-recording tracking/association/hazard errors, not detection totals.
+
+**High — moving-cane geometry is unresolved.** Image translation/expansion is not metric
+velocity/TTC or full ego-motion. Camera-to-body/ground axes, occlusion and motion-induced
+invalidity require B4. Four image sectors/pattern IDs have no established perceptual
+or maneuver meaning. Withhold guidance rather than reinterpret a camera bearing as an
+instruction to turn. Verify actual reference trajectories and accessible cue meaning
+under separately approved protocols.
+
+**High — runtime and data reproducibility have boundaries.** Historical Phase7 live
+processing intentionally dropped58.88% of application frames using bounded latest-frame
+backpressure; hardware drops/exposure timing were unknown. This is not itself a queue
+bug, but its effect on brief hazards is unmeasured. Seed regeneration was not bitwise
+portable across prior host/board runs; frozen serialized input is required for exact
+comparisons. Public source bundles omit private models/recordings/SDK and are not a
+complete deployable board image. Verify capture-to-decision coverage and asset/target
+versions separately from unit tests.
+
+**Medium — novelty and manuscript completeness remain conditional.** Existing literature
+register/comparison matrix/gap documents distinguish established sensory substitution,
+filtering/prioritization and uncertainty concepts from a potentially defensible matched
+scheduling evaluation. The rapid, singly extracted/access-limited review is not an
+exhaustive novelty search. Current manuscript explicitly avoids first/superiority/benefit
+claims and retains not-performed placeholders. This audit checked historical source/table
+exports; it did not establish a new literature search, DOI, author affiliation, artifact
+DOI, submission deadline or publication readiness. Complete F5/F6 before broader claims.
+
 ## Safety audit and defects
 
 Central supervisor and release wrapper inhibit guidance, default to diagnostics,
@@ -102,7 +137,9 @@ sanitizer negative control, diagnostic unit contract/syntax checks, structured e
 and a real wall-clock software lifecycle resource screen. Stable perception/risk/
 scheduler rules and historical outcomes were preserved. Dependency lock/compatibility
 checks establish reproducible resolution, not freedom from vulnerabilities or bitwise
-OS/toolchain/model portability. See BUILD_AND_CI.md for remaining hygiene gates.
+OS/toolchain/model portability. Hosted Linux ASan/UBSan and systemd structural checks passed at dc065d2, alongside
+deployment and all four research Python jobs. macOS timeout attempts remain incomplete.
+See BUILD_AND_CI.md for remaining hygiene gates.
 
 ## Research findings that constrain the claim
 

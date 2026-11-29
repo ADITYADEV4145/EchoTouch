@@ -12,7 +12,7 @@
   "lock": "PASS",
   "dependency_compatibility": "PASS",
   "asan_macos": "INCOMPLETE timeout, negative control incomplete",
-  "linux_ci": "PENDING",
+  "linux_ci": "PASS dc065d2, deployment and four Python research jobs",
   "service_static": "PASS",
   "service_target": "NOT TESTED",
   "fresh_adb": "successful enumeration, zero devices",
@@ -50,6 +50,7 @@
   "file_sha256": {
     "docs/phase20/evidence/asan-sandbox.json": "9607395edc0a0b81cb3afa0f284aaa1d139ff0c1c9143502effab4df31ff7ebe",
     "docs/phase20/evidence/asan-unrestricted.json": "863842f679fd35918ceee79ca00f74c7b184a23c23ceeccd8e645574d8278abb",
+    "docs/phase20/evidence/ci-results.json": "efaf9806fec0c5d258d641061b92fbfa5dce0062b4eb17d4a13eabd81aaf899b",
     "docs/phase20/evidence/endurance-samples.csv": "603882ba8c1e95bc52da1469fb7c12974c52f71c68430ac38b96958a458da23b",
     "docs/phase20/evidence/endurance-summary.json": "32b4daf6cda99475e0c1bde2c34ae59da018f3d019d12cad932d9d797101722a",
     "docs/phase20/evidence/faults.json": "0ad8b841476aa823e9870082948199ff8012b3227f5b2d4dd21faea3b1519e1a",
@@ -71,7 +72,17 @@
     "docs/phase20/evidence/release-summary.json": "772702d0153791bb7b6621c381094c1cd8246d7799024ace52e6ff4592932198",
     "docs/phase20/evidence/requirements.csv": "3afefaa01f6c4867430cafbb59deaeebb38a3f422695bef21336ce5ecad0b116",
     "docs/phase20/evidence/requirements.json": "f32a7af3767093e2aa7a35bac0e2dc80bb276aa5610ef72304d7df86dc54a2ec",
+    "docs/phase20/evidence/sanitizers-linux.json": "4d0c514e4b041fabeb63afeef597d60696daa89e0eb5e64e921c35d12394b658",
+    "docs/phase20/evidence/service-linux.json": "5fc8b7c194d3bfb816649987bdce5e93b0d87b7cda680a794f228c5ea907ebbb",
     "docs/phase20/evidence/service.json": "b545f72de8398cbd7326b9bcd7f03ab0a36e03834c5fd34a68be5a3980abcb87",
     "docs/phase20/evidence/study-compare.json": "149faf11a70e29c8f1183184a7ef8e39f7942dbcd607da4f73bceb503a625ef0"
+  },
+  "asan_linux": "PASS v3/v4 scoped host corpus plus detected heap-overflow control",
+  "linux_unit_structure": "PASS executable fixture, target NOT TESTED",
+  "remote_suite": {
+    "passed": 687,
+    "skipped": 6,
+    "hardware_skips": 4,
+    "absent_optional_private_asset_skips": 2
   }
 }

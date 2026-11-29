@@ -57,3 +57,18 @@ all rerun locally: existing source/table checks, targeted historical regression 
 2400-run frozen study replay were used. CI retains the original study/analysis smoke.
 This distinguishes **all available unit tests rerun** from rerunning every experiment
 or independent validation campaign ever described in the repository.
+
+## Final remote evidence
+
+Both [research CI](https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46223328149)
+and [deployment CI](https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46223328246)
+passed for **dc065d2dbde67bb0b8c36c5dae04338c3362929f**. Research Python3.11–3.14
+jobs each passed687 tests with6 skips (four hardware, two unavailable optional private
+recording/model tests). Local689/4 includes those existing private assets. CI ran the
+original research study/analysis smoke and frozen Phase12 replay comparison too.
+Linux ASan+UBSan v3/v4 host harnesses exited0; the intentional heap-overflow control
+exited1 with the diagnostic required by the classifier. Linux systemd-analyze fixture
+exited0. [CI receipts](evidence/ci-results.json), [sanitizers](evidence/sanitizers-linux.json)
+and [service result](evidence/service-linux.json) bind these narrower software claims.
+The macOS timeout attempts remain INCOMPLETE; no physical/SDK/MCU HAL promotion follows.
+A subsequent documentation-only receipt commit does not change the tested code.

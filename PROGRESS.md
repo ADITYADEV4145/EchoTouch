@@ -641,3 +641,10 @@ cases pass;51 unactivated software sessions in300s,7MiB RSS growth/0 FD growth. 
 ASan binaries incl negative control time out even unrestricted: INCOMPLETE, not PASS.
 Linux CI/service syntax outcome recorded separately. Physical/participant NO-GO remains.
 See docs/phase20/IMPLEMENTATION_REPORT.md.
+
+Phase20 remote receipt: dc065d2 research Python3.11–3.14 and deployment CI all PASS,
+687 tests/6 skips per hosted job (four hardware plus two absent optional private assets).
+Linux ASan/UBSan v3/v4 host harnesses pass and intentional heap overflow is detected;
+Linux systemd structural fixture passes. macOS timeouts retained; actual service/device/
+SDK/actuator/assembly/research/participant gates unchanged. Receipt-only follow-up adds
+no tested-code changes; docs/phase20/evidence/ci-results.json binds exact source and jobs.

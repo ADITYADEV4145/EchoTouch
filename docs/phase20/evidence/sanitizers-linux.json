@@ -1,0 +1,65 @@
+{
+  "scope": "Bounded host ASan/UBSan checks; vendor SDK and physical HAL are excluded.",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "checks": [
+    {
+      "check": "v3",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined",
+        "deployment/phase12/native_sanitizer.cpp",
+        "-o",
+        "results/local/ci-asan/v3"
+      ],
+      "negative_control": false
+    },
+    {
+      "check": "v4",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined",
+        "deployment/phase20_sanitizer.cpp",
+        "-o",
+        "results/local/ci-asan/v4"
+      ],
+      "negative_control": false
+    },
+    {
+      "check": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined",
+        "results/local/ci-asan/negative.cpp",
+        "-o",
+        "results/local/ci-asan/negative"
+      ],
+      "negative_control": true
+    }
+  ],
+  "status": "PASS",
+  "excluded": [
+    "vendor SDK binaries",
+    "camera acquisition",
+    "MCU target HAL",
+    "physical actuation",
+    "all-path memory safety proof"
+  ]
+}

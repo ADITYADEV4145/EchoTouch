@@ -13,7 +13,10 @@ No new navigation algorithm, qualified physical route, dependency upgrade or ser
 installation. Four meaningful hygiene regressions added. Final local suite689 passed,
 four hardware skips; full source style/lock/compatibility checks and affected replays
 pass. Five cross-compilation checks pass;300s lifecycle screen passes. macOS ASan
-remains INCOMPLETE with failed negative control runtime; Linux CI is a distinct gate.
+remains INCOMPLETE with timed-out negative-control runtime. Hosted Linux CI passed
+both ASan/UBSan harnesses, the deliberate error control and systemd structural check.
+Deployment and all four research Python jobs passed at dc065d2 (687/6 per remote job;
+two optional private assets absent). Receipts are in evidence/ci-results.json.
 
 - [Master status and safety/readiness](MASTER_STATUS.md)
 - [Requirements traceability](TRACEABILITY.md)

@@ -19,7 +19,7 @@ checks. Full histories remain available for historical measured-source verificat
 
 Locked installation uses `uv sync --frozen --all-extras`, `uv lock --check --offline`
 and `uv pip check`. The dependency lock has hashes; Hatchling1.27.0 is pinned.
-Native build requires C++17 and records actual compiler/platform; Apple clang17 host
+Native build requires C++17 and records compiler path/platform; Apple clang17 host
 and Seeed core1.1.12/CLI1.6.0 cross-compiler are separate toolchains. No silent target
 upgrade or Qualcomm acceleration claim. Existing target Python3.12.3 packages were
 historically distinct from local3.12.9; a new exact target environment remains M3.
@@ -38,7 +38,9 @@ valid-pattern coverage. Existing valid-pattern behavior is unit/native-tested se
 All three macOS instrumented binaries timed out both sandboxed and unrestricted,
 including the deliberately failing control. Thus local **ASan INCOMPLETE**, neither
 memory-safety PASS nor a diagnosed application fault. Historical UBSan-only PASS remains
-separate. Linux CI runs the same tests; its result must be recorded separately.
+separate. Linux CI on dc065d2 passed both host harnesses and detected the deliberate heap overflow;
+see evidence/sanitizers-linux.json. This closes the scoped host sanitizer gate, not
+macOS runtime completion, exhaustive valid-path coverage or proprietary SDK/MCU HAL checks.
 Proprietary SDK libraries cannot be retroactively sanitized; Astra bridge/probe has
 fixture/syntax/build historical evidence and remains unqualified for actual acquisition.
 Bare-metal MCU target instrumentation/physical driver races are outside host ASan.
@@ -51,7 +53,8 @@ systemd-analyze, when available, validates a temporary unit with only ExecStart 
 by the current Python executable. This permits honest structural checking on CI without
 pretending the target's absolute executable exists. User/working directory/output path,
 sandbox directives and all other template fields remain unchanged. macOS lacks this
-analyzer; local Linux syntax check is UNAVAILABLE. The template is not installed or
+analyzer; local Linux syntax check is UNAVAILABLE. Hosted Linux structural verification passed
+with analyzer exit0 (evidence/service-linux.json). The template is not installed or
 started. Actual target execution/permissions/library paths/shutdown remain D2.
 
 ## Resource endurance scope
