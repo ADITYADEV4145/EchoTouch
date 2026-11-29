@@ -135,3 +135,11 @@ installed third-party Python packages, not first-party code, drivers or firmware
 Historical source archives contain the older vulnerable lock and must not be deployed.
 Use the patched current checkout/V5 evidence. Raw scans and package inventories:
 [evidence/dependency-audit.json](evidence/dependency-audit.json).
+
+Remote verification follow-up: the research workflow initially inherited a shallow
+Git-history failure, and nominal matrix jobs could run the repository's pinned3.12.
+Fixed full checkout and job-wide UV_PYTHON with a real-interpreter assertion. Actual
+3.11.14/3.12.12/3.13.12/3.14.3 now pass450 tests/6 explicit device/private-asset skips
+each; deployment contracts pass. Local452+4 includes the two licensed asset checks.
+Both original failure and corrected jobs remain in the116-row matrix and
+[CI_FOLLOWUP.md](CI_FOLLOWUP.md). No hardware success follows from these jobs.

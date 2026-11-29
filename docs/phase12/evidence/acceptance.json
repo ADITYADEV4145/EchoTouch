@@ -6,7 +6,7 @@
     "NOT TESTED",
     "PASS"
   ],
-  "entries": 114,
+  "entries": 116,
   "phase": 12,
   "physical_guidance_readiness": "BLOCKED",
   "rows": [
@@ -1315,14 +1315,34 @@
       "remaining_risk": "No exploit reproduction/security certification or target advisory scan",
       "requirement": "phase12:pillow_security_remediation",
       "source": "docs/phase12/evidence/dependency-audit.json"
+    },
+    {
+      "automated_test_evidence": "Phase11/release-before-fix research workflow failed historical Git integrity lookup",
+      "hardware_test_evidence": "Not hardware",
+      "implementation_status": "FAIL",
+      "owner_next_action": "CI maintainer: preserve history and real-interpreter assertion",
+      "performance_evidence": "No inference from job version names",
+      "remaining_risk": "Historical failure retained; checkout/interpreter fixed in e840c24",
+      "requirement": "phase12:historical_remote_ci_failure",
+      "source": "docs/phase12/evidence/remote-ci.json"
+    },
+    {
+      "automated_test_evidence": "Actual Python3.11.14/3.12.12/3.13.12/3.14.3:450 passed,6 explicit skips each",
+      "hardware_test_evidence": "No hardware;4 device gates and2 private-asset tests skipped",
+      "implementation_status": "PASS",
+      "owner_next_action": "CI maintainer: review/pin newer action versions with regression checks",
+      "performance_evidence": "CI capacity smoke/replay/lint pass; not hardware deadlines",
+      "remaining_risk": "Action runtime deprecation warnings; not all target architectures tested",
+      "requirement": "phase12:verified_remote_python_matrix",
+      "source": "docs/phase12/evidence/remote-ci.json"
     }
   ],
   "scope": "Experimental diagnostic software release candidate; no hardware/human qualification",
   "software_release_status": "PASS",
   "status_counts": {
     "BLOCKED": 14,
-    "FAIL": 3,
+    "FAIL": 4,
     "NOT TESTED": 35,
-    "PASS": 62
+    "PASS": 63
   }
 }

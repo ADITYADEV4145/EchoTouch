@@ -91,7 +91,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **14 · Wearable communication software** | Versioned CRC protocol, shared host/native/USB/BLE interfaces, two-button safety logic and XIAO firmware; USB/BLE/no-actuation builds pass | [Phase 9 report](docs/phase9/IMPLEMENTATION_REPORT.md) · [Wiring gates](docs/phase9/HARDWARE_AND_WIRING.md) |
 | **15 · Unified diagnostic runtime** | One config-selected coordinator, safety supervisor, bounded logging, end-to-end native ACK traces, fault scenarios and exact serialized replay | [Phase 10 report](docs/phase10/IMPLEMENTATION_REPORT.md) · [Run/reproduce](docs/phase10/REPRODUCE.md) |
 | **16 · Calibrated depth architecture** | Interchangeable adapters, strict units, clock pairing, calibration tools, robust association and temporal distance tests; explicit missing-depth behavior | [Phase 11 report](docs/phase11/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase11/DATASETS_AND_REPRODUCE.md) |
-| **17 · Experimental software release** | 114-entry acceptance matrix, strict/private runtime inputs and logs, manual annotation review, exact frozen study replay, component profiles and uninstalled deployment template | [Phase 12 report](docs/phase12/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase12/REPRODUCE.md) |
+| **17 · Experimental software release** | 116-entry acceptance matrix, strict/private runtime inputs and logs, manual annotation review, exact frozen study replay, component profiles and uninstalled deployment template | [Phase 12 report](docs/phase12/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase12/REPRODUCE.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -140,7 +140,8 @@ physical enable. [Protocol](docs/phase9/PROTOCOL.md) ·
 The release includes strict input parsing, private runtime logs, independent manual
 annotation/review tools, source-matched replay, component profiling and a headless
 Linux deployment template. **No service was installed or enabled.**
-The release also fixes the old Pillow dependency pin; the patched25-package
+[Linux CI passed on actual Python 3.11–3.14](https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46204146928).
+The release also fixes the old Pillow dependency pin; the patched 25-package
 advisory scan reports no known advisories, with its scope documented in the report.
 
 ![Synthetic baseline and ablation comparison](results/phase12_report_v2/comparison.png)

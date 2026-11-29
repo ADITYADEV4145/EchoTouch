@@ -1,0 +1,181 @@
+{
+  "actual_versions": {
+    "3.11": "3.11.14",
+    "3.12": "3.12.12",
+    "3.13": "3.13.12",
+    "3.14": "3.14.3"
+  },
+  "code_commit": "e840c240e4e0939a6a78bdf6d15abc8f499bd969",
+  "deployment_workflow": {
+    "conclusion": "success",
+    "jobs": [
+      {
+        "completedAt": "2026-11-28T23:57:14Z",
+        "conclusion": "success",
+        "databaseId": 141162277969,
+        "name": "mock",
+        "startedAt": "2026-11-28T23:56:31Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-28T23:56:32Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-28T23:56:31Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:56:35Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "startedAt": "2026-11-28T23:56:32Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:56:36Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@v6",
+            "number": 3,
+            "startedAt": "2026-11-28T23:56:35Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:56:37Z",
+            "conclusion": "success",
+            "name": "Run uv python install 3.12",
+            "number": 4,
+            "startedAt": "2026-11-28T23:56:36Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:56:39Z",
+            "conclusion": "success",
+            "name": "Run uv sync --frozen --all-extras --python 3.12",
+            "number": 5,
+            "startedAt": "2026-11-28T23:56:37Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:09Z",
+            "conclusion": "success",
+            "name": "Run uv run --frozen --all-extras python -m pytest -q tests deployment/tests",
+            "number": 6,
+            "startedAt": "2026-11-28T23:56:39Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:09Z",
+            "conclusion": "success",
+            "name": "Run uv run --frozen --all-extras ruff check deployment",
+            "number": 7,
+            "startedAt": "2026-11-28T23:57:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:09Z",
+            "conclusion": "success",
+            "name": "Run uv run --frozen --all-extras ruff format --check deployment",
+            "number": 8,
+            "startedAt": "2026-11-28T23:57:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:09Z",
+            "conclusion": "success",
+            "name": "Run uv run --frozen --all-extras python -m deployment.demo --output deployment/local/ci-trace.json",
+            "number": 9,
+            "startedAt": "2026-11-28T23:57:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:09Z",
+            "conclusion": "success",
+            "name": "Run uv run --frozen --all-extras python -m deployment.bench validate --ledger deployment/results/hardware_not_run.json",
+            "number": 10,
+            "startedAt": "2026-11-28T23:57:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:09Z",
+            "conclusion": "success",
+            "name": "Run uv run --frozen --all-extras python manuscript/tools/prepare_sources.py --measured-source-ref 0e42db363b13fcf4f29020bd0212daa48952d1a8",
+            "number": 11,
+            "startedAt": "2026-11-28T23:57:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:10Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@v6",
+            "number": 21,
+            "startedAt": "2026-11-28T23:57:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:10Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 22,
+            "startedAt": "2026-11-28T23:57:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-28T23:57:10Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 23,
+            "startedAt": "2026-11-28T23:57:10Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46203976448/job/141162277969"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46203976448"
+  },
+  "earlier_failure": {
+    "cause": "Shallow checkout omitted historical measured commit; matrix version labels also differed from actual runtime",
+    "phase11_commit": "d7ef0b48884ef6ae1f1e4377fff9fed2e3c38025",
+    "run": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46200102004",
+    "status": "FAIL"
+  },
+  "jobs": [
+    {
+      "name": "test (3.14)",
+      "status": "success",
+      "url": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46204146928/job/141162835153"
+    },
+    {
+      "name": "test (3.13)",
+      "status": "success",
+      "url": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46204146928/job/141162835395"
+    },
+    {
+      "name": "test (3.12)",
+      "status": "success",
+      "url": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46204146928/job/141162835410"
+    },
+    {
+      "name": "test (3.11)",
+      "status": "success",
+      "url": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46204146928/job/141162835418"
+    }
+  ],
+  "local_tests": {
+    "passed": 452,
+    "skipped": 4
+  },
+  "log_sha256": "f4ec3c70353b7cace824bb8c0c0f281661ff07d13e07b8e509bc82fe1d994083",
+  "maintenance": "Actions Node20 deprecation/forced Node24 warnings remain; tested jobs passed, action-version modernization not claimed",
+  "per_job_tests": {
+    "passed": 450,
+    "skip_scope": "4 actual-camera gates,2 optional private recording/model tests",
+    "skipped": 6
+  },
+  "research_run": "https://github.com/ADITYADEV4145/EchoTouch/actions/runs/46204146928",
+  "schema": 1,
+  "status": "PASS"
+}

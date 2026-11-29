@@ -463,8 +463,8 @@ units/alignment/clock/mount/latency evidence, then reviewed runtime qualificatio
 ## Phase12 — verified experimental software release (2026-11-28)
 
 Base d7ef0b4. Baseline433+5 (sandbox loopback skip); final452+4 with loopback exercised,
-Ruff/format/dependency compatibility pass. Audited83 upstream entries; final114-entry
-matrix keeps62 PASS/35 NOT TESTED/3 FAIL/14 BLOCKED with scope/evidence/owner. Strict
+Ruff/format/dependency compatibility pass. Audited83 upstream entries; final116-entry
+matrix keeps63 PASS/35 NOT TESTED/4 FAIL/14 BLOCKED with scope/evidence/owner. Strict
 shared JSON parsing, bounded replay reads and private0700 runtime outputs preserve
 interfaces. Manual annotation/reference/review/disagreement and session-leakage tools
 added, no real labels invented. Public frozen study/metrics/trace/dashboard, stage
@@ -493,3 +493,11 @@ pass. Repeated pip-audit2.10.1 on25 third-party packages finds0 known advisories
 V5 logical outcomes match pre-patch V4 exactly. Historical vulnerable snapshots/scan
 are retained for research, not deployment. Current release source
 7f022622e9af75dcdc448427b9aa38fa2c524c5ed285bcc966e86315d72cc96f.
+
+Phase12 CI follow-up e840c24 fixes inherited shallow-history integrity failure and
+false matrix labeling from .python-version overriding later uv runs. Full checkout,
+job-wide UV_PYTHON and actual-version assertion now pass all four Linux interpreter
+jobs (3.11.14/3.12.12/3.13.12/3.14.3),450 tests/6 skips each. Separate deployment CI
+passes. Six skips=4 physical-camera+2 deliberately private assets; local452+4 remains
+separate evidence. Final116-row matrix keeps63 PASS/35 NOT TESTED/4 FAIL/14 BLOCKED,
+including the historical failed workflow. Exact receipt:docs/phase12/evidence/remote-ci.json.
