@@ -501,3 +501,15 @@ jobs (3.11.14/3.12.12/3.13.12/3.14.3),450 tests/6 skips each. Separate deploymen
 passes. Six skips=4 physical-camera+2 deliberately private assets; local452+4 remains
 separate evidence. Final116-row matrix keeps63 PASS/35 NOT TESTED/4 FAIL/14 BLOCKED,
 including the historical failed workflow. Exact receipt:docs/phase12/evidence/remote-ci.json.
+
+## Phase13 — actual Astra driver investigation
+
+Added isolated stage-reporting native diagnostic, static USB/ELF inventory and bounded
+Python supervisor with retry ledger. Actual target ARM64 compile/SDK initialization/
+enumeration pass; privileged Device::open times out after~17.5s on kernel1089. No depth
+stream/frame. Two operator invocations retained. Missing OUT01 is not proven causal.
+480 unique software tests pass,4 physical skips (479+5 sandbox plus dashboard retry),
+Ruff/format,Phase0,1170 historical runs/936 rows,30-pair depth/model replay and native
+40-frame/12-fault simulation pass. These do not validate physical metrology. No target
+checkout/global driver/firmware/motor changes. Vendor package prepared, not sent;
+alternatives only screened, none substituted. See docs/phase13/IMPLEMENTATION_REPORT.md.

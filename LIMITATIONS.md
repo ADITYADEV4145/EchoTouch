@@ -182,3 +182,7 @@ do not authenticate humans or prevent omitted disagreements. No new independent 
 hazard labels, actual BLE/security/power/thermal/endurance measurements or unknown-vulnerability assurance. ASan runtime stalled; UBSan/randomized tests are not memory-safety
 proof. Private permissions do not retroactively secure old archives or exclude admins.
 Systemd deployment remains uninstalled and target validation NOT TESTED.
+
+Phase13 privileged Astra open still fails on6.8.0-1089-qcom with pinned2.3.0.86 SDK.
+Raw USB handle open is not SDK Device::open or a depth frame. Missing OUT01 alone
+cannot establish cause. Live metrology/guidance remains blocked; no alternative qualified.

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "pytest": {
+    "passed": 479,
+    "skipped": 5,
+    "scope": "full sandbox run"
+  },
+  "loopback_retry": {
+    "passed": 1,
+    "skipped": 0,
+    "scope": "affected previously skipped dashboard test with loopback access"
+  },
+  "unique_test_outcomes": {
+    "passed": 480,
+    "hardware_skipped": 4
+  },
+  "ruff": "PASS before Phase14 implementation",
+  "format": "PASS 302 files before Phase14 implementation",
+  "phase0": "PASS",
+  "historical_runs": 1170,
+  "historical_rows": 936,
+  "historical_match": true,
+  "recorded_rgbd_frames": 30,
+  "recorded_metric_hazards": 0,
+  "native_runtime": "PASS 40-frame replay and 12 fault cases; simulated controller",
+  "recorded_model_frames": 30,
+  "physical_depth": "FAIL device_open",
+  "physical_guidance": false,
+  "private_artifacts": {
+    "full-tests.txt": "94aae7ceb26c4cf7cb73d8b823c4c4fe0b7fb5e26554bf0e421c151c1e0b935a",
+    "loopback.txt": "b558ccb84641932c63ee515c7327594dfdcbb7b6483aa290170dad0a2cf8b848",
+    "regression/summary.json": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f",
+    "recorded/summary.json": "6bae8650084db9bbfcc2f403cb6458de9178126ff39403ca8d3a384e30195df6",
+    "runtime/summary.json": "30150c041959dea9b0384c2918aca76abfcbfe4b417ff154af632f554b4ef660",
+    "model/summary.json": "fb5cc491a6abbcf8b8ca7a7b88b64ce328e012152f17a8e7ec77da6c7b717d99"
+  }
+}

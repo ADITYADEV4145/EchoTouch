@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "scope": "Actual user-operated target trial; redacted numeric/stage evidence, no pixels",
+  "kernel": "6.8.0-1089-qcom",
+  "os": "Ubuntu 24.04.4 aarch64",
+  "sdk": "2.3.0.86-beta6",
+  "vid": "2bc5",
+  "depth_pid": "0403",
+  "rgb_pid": "0501",
+  "depth_descriptor_sha256": "629c139acf8353f0d420a2806824353c2a694e6fe094f47599a04c5fa9686b0f",
+  "probe_sha256": "455f0ca4a878f2808034edea5470e8b7ca13a26ade6a5e12adc780689bd716b1",
+  "libOpenNI2_sha256": "e5cc7f0246a8251ac887ac56e667301210388b1fcd038d99fae22738dabb58b7",
+  "liborbbec_sha256": "24e43298e83d74bb3ce8dcf3ca28979e6334603f9d0534542aa5891cc6764e4b",
+  "private_receipt_sha256": "d9a2e0d5bfab80ab7c612ff8b21bdfdd574f7debb3b4712442c9d0616577752e",
+  "raw_log_hashes": [
+    "ebf3cbc9e1d87f7160a5bff6af0b2ade4101f6faf48b62265ecb787f38decf4f",
+    "027b4930ce4bc4ff272b9a52ab0dbf9ee41289a3dde34e0c2e0c0eeaf278c7e7",
+    "2a1d30a16f84ead95b1140fbbf518c8bd8cf7e3fa128c7ae9dfb81dce5f1f8a4"
+  ],
+  "events": [
+    {
+      "schema": 1,
+      "stage": "PROBE_STARTED",
+      "host_s": 753.499141637,
+      "origin": "live_unverified"
+    },
+    {
+      "schema": 1,
+      "stage": "SDK_INITIALIZE_ATTEMPT",
+      "host_s": 753.499268929
+    },
+    {
+      "schema": 1,
+      "stage": "SDK_INITIALIZED",
+      "host_s": 753.512997289,
+      "sdk": "2.3.0.86"
+    },
+    {
+      "schema": 1,
+      "stage": "DEVICE_CANDIDATE",
+      "host_s": 753.513050726,
+      "vid": 11205,
+      "pid": 1027,
+      "name": "Astra"
+    },
+    {
+      "schema": 1,
+      "stage": "DEVICE_ENUMERATED",
+      "host_s": 753.513056404,
+      "vid": 11205,
+      "pid": 1027
+    },
+    {
+      "schema": 1,
+      "stage": "DEVICE_OPEN_ATTEMPT",
+      "host_s": 753.513059581
+    },
+    {
+      "schema": 1,
+      "stage": "ERROR",
+      "host_s": 770.999104282,
+      "operation": "device_open",
+      "detail": "Device::open failed: USB transfer timeout (USB URI redacted)",
+      "detail_truncated": false
+    },
+    {
+      "schema": 1,
+      "stage": "CLEANUP_STARTED",
+      "host_s": 770.999136521
+    },
+    {
+      "schema": 1,
+      "stage": "CLEANUP_COMPLETED",
+      "host_s": 771.099206808
+    }
+  ],
+  "result": "FAIL at DEVICE_OPEN_ATTEMPT",
+  "stream_created": false,
+  "valid_depth_frames": 0,
+  "depth_validated": false,
+  "physical_guidance": false,
+  "operator_exit_code": null,
+  "note": "Two operator invocations; stdout overwritten by second; two SDK logs retained. Not governed by Python retry ledger."
+}

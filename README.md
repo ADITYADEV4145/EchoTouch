@@ -346,3 +346,9 @@ docs/              Methods, literature, audits and engineering evidence
 ```
 
 The manuscript retains research-assistance disclosures. No participant outcomes, novelty claim or publication acceptance is implied. No project license has been selected; obtain permission before external redistribution.
+
+### Latest sensor investigation
+
+The VENTUNO Q sees the Astra Pro, but the isolated depth driver trial still fails
+before streaming. Software regression checks pass; physical calibration stays blocked.
+See [driver evidence and next steps](docs/phase13/IMPLEMENTATION_REPORT.md).
