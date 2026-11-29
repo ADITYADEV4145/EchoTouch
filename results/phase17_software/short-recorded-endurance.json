@@ -1,0 +1,19 @@
+{
+  "status": "FAIL",
+  "failures": [
+    "duration_incomplete"
+  ],
+  "observed_duration_s": 1.0437136669643223,
+  "requested_duration_s": 58.5,
+  "samples": 2,
+  "independent_sessions": 1,
+  "physical_validation": false,
+  "rss_change_mb": null,
+  "scope": "one diagnostic session; RSS change alone is not proof of a leak",
+  "battery_runtime_h": null,
+  "mount_validated": false,
+  "scheduled_duration_s": 60,
+  "endpoint_tolerance_s": 1.5,
+  "runtime_success": true,
+  "runtime_frames": 30
+}

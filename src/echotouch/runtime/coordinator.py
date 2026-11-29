@@ -517,6 +517,8 @@ class Coordinator(IntegrationSupport):
             emergency="emergency_disable" in reasons,
             bench_capable=bool(self.core and controller),
         )
+        if self.health_monitor:
+            h = self.health_monitor.merge(h)
         self.health = h
         if not h.camera:
             reasons.append("camera_unavailable")
@@ -759,6 +761,8 @@ class Coordinator(IntegrationSupport):
             "model_latency_ns": row.get("timing_ns", {}).get("inference_ns") if row else None,
             "fault_history": list(self.supervisor.history)[-16:],
         }
+        if self.health_monitor:
+            telemetry["system_health"] = self.health_monitor.latest
         self.counts["model_frames"] += bool(row and row["perception"]["status"] == "ok")
         record = {
             "schema": "echotouch.runtime.trace.v1",

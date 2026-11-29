@@ -218,3 +218,11 @@ operator permission until a new session. Offline processing explicitly drains fe
 for deterministic controls; live timing is not assumed deterministic. Compare inputs/
 policy/operator/feedback plus abstract expiry/suppression, not just empty decision hashes.
 Guidance remains unavailable in config and supervisor. User deferred all hardware checks.
+
+## Phase17 carried compute and measured reliability
+
+Use the latest requested camera-on-cane / separately carried VENTUNO layout. Geometry,
+materials, fasteners, force limits and battery part remain unresolved until measured.
+Do not map the manufacturer ambient range to die/contact limits. Optional exact-label
+Linux warnings cannot certify physical safety. Manual60/180/300s diagnostic proposals
+are not final intended-use endurance; blank thresholds remain BLOCKED.

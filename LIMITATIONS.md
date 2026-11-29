@@ -210,3 +210,11 @@ actual board/radio/cutoff timing needs measurement. Legacy depth metadata lacks 
 clock/mask/mount/source bindings; no metric value emitted. Native ACKs and30 recorded
 frames do not establish physical latency, user benefit or independent subjects. Power/
 thermal warning hardware adapter and physical guidance remain unavailable.
+
+## Phase17 physical reliability limits
+
+No actual mass/balance/dimensions/CAD fit, supply/certification, power waveform, ambient/
+case temperature, cable fixture, BLE wearing trial or endurance acceptance was measured.
+Read-only sensor tooling and synthetic arithmetic are software evidence. RSS covers
+only coordinator; cooling state/frequency do not prove throttling. Linux/sampler timing
+is not hard real-time and cannot replace independent motor-energy cutoff.

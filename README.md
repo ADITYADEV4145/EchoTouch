@@ -26,9 +26,9 @@
 
 A camera can produce many detections. A wearable cannot communicate all of them at once. EchoTouch investigates **which events matter, how uncertain they are, and when a tactile cue should be delivered, combined, delayed or suppressed**.
 
-The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
+The long-term aim is a camera near the white-cane handle, a separately carried VENTUNO Q enclosure and a wireless four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 16 integrates the existing runtime with seven explicit modes, bounded delivery queues, independent safety monitoring and frame-to-command telemetry. **592 software tests pass; four hardware tests remain skipped.** Matched replay and all 17 scripted fault/configuration cases pass. Hardware checks are deferred; Astra depth, physical calibration and navigation guidance remain blocked. [Phase 16 report](docs/phase16/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 17 adds bounded host health monitoring, diagnostic endurance tools and measured-build protocols for a cane camera with separately carried compute. **616 software tests pass; four hardware tests remain skipped.** Physical dimensions, power, cooling, cable and BLE acceptance still require lab measurements. [Phase 17 report](docs/phase17/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -96,6 +96,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **19 · Cane-mounted metrology tools** | Traceable profile bundles, masked surface/error checks, intrinsic/stereo/mount/clock/range tools and analytic controls; physical dataset remains empty | [Phase 14 report](docs/phase14/IMPLEMENTATION_REPORT.md) |
 | **20 · Independent wearable channels** | v4 firmware, per-channel timelines/expiry, persistent emergency gate, five target build checks and native/PTY diagnostics; physical output remains unqualified | [Phase 15 report](docs/phase15/IMPLEMENTATION_REPORT.md) |
 | **21 · Integrated runtime software** | Seven modes in the existing coordinator, v4 delivery queue, supervisor and causal timing; 40-frame native/replay match, 17 scripted fault/config controls and 30 recorded CPU frames; no new physical trials | [Phase 16 report](docs/phase16/IMPLEMENTATION_REPORT.md) · [Evidence](docs/phase16/evidence/checks.json) |
+| **22 · Physical reliability preparation** | Optional Linux health feeds the existing supervisor; diagnostic endurance and mass/power/ACK tools; measured mount, power, cooling, cable and maintenance protocols; physical acceptance remains blocked | [Phase 17 report](docs/phase17/IMPLEMENTATION_REPORT.md) · [Build and risks](docs/phase17/BUILD_MAINTENANCE_AND_RISKS.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 

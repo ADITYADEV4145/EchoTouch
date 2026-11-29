@@ -114,3 +114,12 @@ prior photo inventory; complete four-driver count remains unresolved. Exact EN
 access/cutoff circuit, voltage/current/pullups and motor profile must be qualified
 before physical mode. No flash/actuation was performed. Wiring and bench gates:
 docs/phase9/HARDWARE_AND_WIRING.md and HARDWARE_TEST_PROCEDURES.md.
+
+## Phase17 layout and physical reliability status
+
+Current requested layout is camera near cane handle with VENTUNO Q carried separately,
+cabled camera and wireless wristband. Exact assembled geometry and power remain
+unmeasured. Latest power/manual documentation distinguishes USB-C PD sink above5V
+from5V source mode; verify actual revision/input/polarity before any supply change.
+Current BOM, source links and build/thermal/cable gates:docs/phase17/POWER_AND_THERMAL.md
+and docs/phase17/BUILD_MAINTENANCE_AND_RISKS.md. No new hardware trial in this phase.

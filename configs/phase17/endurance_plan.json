@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "scope": "proposed non-actuating diagnostic bench stages, not completed trials",
+  "stages_s": [60, 180, 300],
+  "automatic_escalation": false,
+  "intended_continuous_use_s": null,
+  "final_endurance_duration_s": null,
+  "physical_thresholds_approved": false,
+  "minimum_fps": null,
+  "maximum_inference_p95_ms": null,
+  "maximum_process_rss_growth_mb": null,
+  "maximum_surface_temperature_c": null,
+  "ambient_c": null,
+  "acceptance": "BLOCKED until intended use, sensor limits, instruments and stop criteria are reviewed",
+  "stage_stop": "any health limit, unexpected heat/current, mount movement, cable/connector fault, power/fan failure, incomplete telemetry or operator stop",
+  "progression": "review each session; resolve failures; manually select next stage"
+}

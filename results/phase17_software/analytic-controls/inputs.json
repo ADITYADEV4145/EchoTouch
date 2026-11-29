@@ -1,0 +1,95 @@
+{
+  "health": {
+    "memory_available_mb": 20.0,
+    "power": {},
+    "thermal": {
+      "thermal_zone0:fixture": 80.0
+    }
+  },
+  "mechanical": {
+    "components": [
+      {
+        "baseline": true,
+        "evidence": "synthetic_scale",
+        "id": "cane",
+        "mass_kg": 1.0,
+        "x_m": 0.0
+      },
+      {
+        "baseline": false,
+        "evidence": "synthetic_scale",
+        "id": "attachment",
+        "mass_kg": 0.2,
+        "x_m": 0.5
+      }
+    ]
+  },
+  "power": [
+    {
+      "domain": "synthetic_input",
+      "evidence": "synthetic_meter",
+      "t_s": 0,
+      "watts": 12.0
+    },
+    {
+      "domain": "synthetic_input",
+      "evidence": "synthetic_meter",
+      "t_s": 1,
+      "watts": 12.0
+    },
+    {
+      "domain": "synthetic_input",
+      "evidence": "synthetic_meter",
+      "t_s": 2,
+      "watts": 12.0
+    }
+  ],
+  "short_endurance": [
+    {
+      "assessment": {
+        "status": "PASS"
+      },
+      "monotonic_s": 0
+    },
+    {
+      "assessment": {
+        "status": "PASS"
+      },
+      "monotonic_s": 1
+    },
+    {
+      "assessment": {
+        "status": "PASS"
+      },
+      "monotonic_s": 2
+    }
+  ],
+  "wireless": [
+    {
+      "expiry_s": 2.0,
+      "kind": "send",
+      "sequence": 1,
+      "session": "synthetic",
+      "t_s": 1.0
+    },
+    {
+      "kind": "ack",
+      "sequence": 1,
+      "session": "synthetic",
+      "t_s": 1.1
+    },
+    {
+      "kind": "ack",
+      "sequence": 1,
+      "session": "synthetic",
+      "t_s": 1.2
+    },
+    {
+      "expiry_s": 3.0,
+      "kind": "send",
+      "sequence": 2,
+      "session": "synthetic",
+      "t_s": 2.0
+    }
+  ]
+}

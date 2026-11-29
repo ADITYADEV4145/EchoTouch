@@ -1,0 +1,17 @@
+{
+  "available_ina232_sensors": [
+    0,
+    0,
+    0
+  ],
+  "available_linux_thermal_sensors": [
+    0,
+    0,
+    0
+  ],
+  "os_scope": "Mac host; Linux-only sensors absent; not board evidence",
+  "physical_validation": false,
+  "samples": 3,
+  "source_sha256": "8e7789cc994ace6d1985c01bdfb9bbdc3b6353d99d27bc330db950f62f37d6d2",
+  "status": "BLOCKED"
+}

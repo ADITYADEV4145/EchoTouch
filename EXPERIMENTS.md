@@ -180,3 +180,11 @@ run yields198 detection/351 track observations,0 qualified metric commands; depe
 frame counts are not accuracy. Public software traces/CSV/figure/source and private raw
 real traces are separately scoped in docs/phase16/IMPLEMENTATION_REPORT.md. All new
 hardware/physical timing gates NOT TESTED by user request.
+
+## Phase17 reliability controls
+
+Six analytic controls use explicitly synthetic mass/power/ACK/thermal values and retain
+expected blocked/incomplete cases. Actual host recorded30-frame diagnostic endurance
+rehearsal rejects a requested60s span; a shutdown-race failure was retained/fixed.
+Public scoped evidence:results/phase17_software; physical trials0. No host/recorded
+measurement is relabeled as fresh VENTUNO, BLE or mechanical validation.

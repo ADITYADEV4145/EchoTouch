@@ -1,0 +1,72 @@
+{
+  "mechanical": {
+    "added_mass_kg": 0.2,
+    "added_static_moment_nm": 0.980665,
+    "center_of_mass_x_m": 0.08333333333333334,
+    "mechanical_safety_validated": false,
+    "original_center_of_mass_x_m": 0.0,
+    "scope": "measured one-dimensional balance arithmetic only",
+    "shift_m": 0.08333333333333334,
+    "status": "PASS",
+    "total_mass_kg": 1.2
+  },
+  "missing_mechanical": {
+    "added_mass_kg": null,
+    "center_of_mass_x_m": null,
+    "mechanical_safety_validated": false,
+    "scope": "measured one-dimensional balance arithmetic only",
+    "status": "BLOCKED"
+  },
+  "power": {
+    "duration_s": 2,
+    "energy_wh": 0.006666666666666667,
+    "peak_sampled_watts": 12.0,
+    "peak_transient_captured": false,
+    "runtime_hours": null,
+    "scope": "one same-domain meter trace; no battery/runtime extrapolation",
+    "status": "PASS"
+  },
+  "short_endurance": {
+    "battery_runtime_h": null,
+    "failures": [
+      "duration_incomplete"
+    ],
+    "independent_sessions": 1,
+    "mount_validated": false,
+    "observed_duration_s": 2,
+    "physical_validation": false,
+    "requested_duration_s": 60,
+    "rss_change_mb": null,
+    "samples": 3,
+    "scope": "one diagnostic session; RSS change alone is not proof of a leak",
+    "status": "FAIL"
+  },
+  "thermal_fault": {
+    "assessment": {
+      "critical": [
+        "thermal_limit"
+      ],
+      "missing": [],
+      "physical_qualification": false,
+      "resource_failures": [],
+      "scope": "configured host threshold checks only; no thresholds means observational BLOCKED",
+      "status": "FAIL"
+    },
+    "state": "FAULT"
+  },
+  "wireless": {
+    "ack_fraction": 0.5,
+    "acknowledged": 1,
+    "duplicate_acks": 1,
+    "expired_acks": 0,
+    "failures": [],
+    "p50_ack_ms": 100.00000000000009,
+    "p95_ack_ms": null,
+    "p99_ack_ms": null,
+    "physical_delivery_verified": false,
+    "scope": "host single clock per session; ACK is not motor onset; no BLE qualification",
+    "sent": 2,
+    "status": "PASS",
+    "unknown_acks": 0
+  }
+}

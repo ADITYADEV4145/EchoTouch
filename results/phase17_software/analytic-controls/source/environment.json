@@ -1,0 +1,30 @@
+{
+  "calibration": null,
+  "config": {
+    "phase": 17,
+    "type": "analytic_controls"
+  },
+  "controller_firmware": null,
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": "hand-authored fixtures, no physical measurements",
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python3",
+  "execution_provider": "not_applicable_no_model",
+  "git_commit": "cec7b090d1db9b7fc68adb340a5e3934cb543a68",
+  "git_dirty": true,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "machine": "arm64",
+  "model": null,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": 0,
+  "source_sha256": "ef36fc5e3149f1f7b45fd7284e009646539968648fa634097ee41a0fc38a3483"
+}

@@ -1,0 +1,13 @@
+{
+  "controls": 6,
+  "expected_failures_retained": [
+    "short_endurance:FAIL",
+    "missing_mechanical:BLOCKED"
+  ],
+  "physical_trials": 0,
+  "physical_validation": "BLOCKED",
+  "schema": 1,
+  "scope": "analytic software correctness; all input numbers synthetic",
+  "source_sha256": "ef36fc5e3149f1f7b45fd7284e009646539968648fa634097ee41a0fc38a3483",
+  "status": "PASS"
+}

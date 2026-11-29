@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "layout": "Astra near handle; VENTUNO Q carried separately; cable link; wireless wristband",
+  "reference": "x along cane from selected grip datum, signed metres; all masses measured kilograms",
+  "components": [
+    {"id": "bare_cane", "baseline": true, "mass_kg": null, "x_m": null, "evidence": null},
+    {"id": "camera", "baseline": false, "mass_kg": null, "x_m": null, "evidence": null},
+    {"id": "mount", "baseline": false, "mass_kg": null, "x_m": null, "evidence": null},
+    {"id": "cane_borne_cable", "baseline": false, "mass_kg": null, "x_m": null, "evidence": null}
+  ],
+  "diameter_mm": null,
+  "grip_clearance_mm": null,
+  "camera_angle_deg": null,
+  "field_of_view_deg": null,
+  "compute_enclosure_external_mm": null,
+  "physical_fit_check": "BLOCKED"
+}

@@ -1,0 +1,22 @@
+{
+  "checked_date": "2026-11-28",
+  "method": "TinyFish search followed by official page fetches; source/sink distinction cross-checked",
+  "open_items": [
+    "Delivered supply profile/PD contract/polarity/revision",
+    "Actual pack/certification documents absent",
+    "Exact thermal-zone/INA232 mapping and meter agreement",
+    "Actual as-built geometry and connector fit"
+  ],
+  "sources": [
+    {
+      "physical_verification": false,
+      "supports": "PD input limits, DC connector limits, input monitor, active cooling and ambient range",
+      "url": "https://docs.arduino.cc/tutorials/ventuno-q/power-specifications"
+    },
+    {
+      "physical_verification": false,
+      "supports": "PD sink above5V vs5V source mode, board reference form factor",
+      "url": "https://docs.arduino.cc/tutorials/ventuno-q/user-manual"
+    }
+  ]
+}

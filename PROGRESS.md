@@ -557,3 +557,18 @@ failures retained/corrected. Initial ADB daemon permission failure was not enume
 user deferred all hardware checks, no retry/deploy/flash/pairing/actuation. Guidance
 remains impossible until independent physical prerequisites and reviewed implementation.
 See docs/phase16/IMPLEMENTATION_REPORT.md and HARDWARE_ACCEPTANCE.md.
+
+## Phase17 — physical reliability preparation and optional health instrumentation
+
+Latest layout: camera near cane handle, VENTUNO Q carried separately, cabled camera
+and wireless wristband. Added exact-label bounded Linux health collection and existing
+supervisor feed, diagnostic endurance wrapper, mass/power/ACK analysis and six synthetic
+controls.24 new tests; full616 pass/4 hardware skips, Ruff/format/dependencies;40-frame/
+3-native-ACK replay and17 controls,30 recorded pairs198/351 observations/zero qualified
+metric commands, legacy/Phase0 and1170 historical comparisons/936 rows pass. Corrected
+short-recording rehearsal succeeds as runtime but fails60s duration, as required.
+Normal-shutdown sampler race discovered in actual host rehearsal, retained and fixed
+with regression test; earlier613/615 suites are separate receipts. Hardware checks
+deferred; no new target/geometry/CAD-fit/power/thermal/BLE/motor/participant validation.
+Mechanical/BOM/mount/power/thermal/cable/BLE/endurance/build/maintenance/risk protocols
+and BLOCKED physical acceptance:docs/phase17/IMPLEMENTATION_REPORT.md.

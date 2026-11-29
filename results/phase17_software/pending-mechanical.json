@@ -1,0 +1,8 @@
+{
+  "status": "BLOCKED",
+  "mechanical_safety_validated": false,
+  "added_mass_kg": null,
+  "center_of_mass_x_m": null,
+  "scope": "measured one-dimensional balance arithmetic only",
+  "input_sha256": "522a95b6af9ab2b7efdf246eb8a269dfdde52c8cb2715dc4cf7513bee118a71b"
+}

@@ -1,0 +1,25 @@
+{
+  "initial_full_suite": {
+    "passed": 613,
+    "skipped": 4
+  },
+  "intermediate_full_suite": {
+    "note": "Later shutdown-race fix required another full run",
+    "passed": 615,
+    "skipped": 4
+  },
+  "lint": "Draft import/format/zip diagnostics corrected; no result alteration",
+  "physical_trials": 0,
+  "schema": 1,
+  "shutdown_race": {
+    "corrected_errors": [],
+    "corrected_runtime_success": true,
+    "corrected_summary_sha256": "5711b3c29213132eba3918afb1fd28a8a161ac618b7cfdbb1c10771f221a7bfb",
+    "endurance_still_fails": "duration_incomplete",
+    "failed_errors": [
+      "health_monitor_stale"
+    ],
+    "failed_summary_sha256": "74c702850ae6f95f3f8867370ff142ed480e662791ae0a40cf370afc94c0fbe6",
+    "mechanism": "Normal shutdown cancelled the sampler before supervision stopped; fixed order and stop recheck"
+  }
+}

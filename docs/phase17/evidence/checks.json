@@ -1,0 +1,88 @@
+{
+  "analytic_controls": {
+    "count": 6,
+    "status": "PASS",
+    "values": "synthetic, not physical measurements"
+  },
+  "dependency_check": {
+    "packages": 26,
+    "status": "PASS"
+  },
+  "guidance_available": false,
+  "historical": {
+    "event_rows": 936,
+    "match": true,
+    "runs": 1170
+  },
+  "legacy_runtime": "PASS; 40 frames/3 native ACKs/12 faults; separate prior-to-shutdown-fix receipt and final suite covers legacy paths",
+  "not_performed": [
+    "board access/deployment",
+    "live capture",
+    "mechanical measurement/CAD fit",
+    "supply/battery/certification verification on actual hardware",
+    "power/thermal/physical BLE trials",
+    "motor actuation",
+    "charging",
+    "participant handling"
+  ],
+  "phase": 17,
+  "phase0": "PASS",
+  "physical_acceptance": "BLOCKED",
+  "physical_trials": 0,
+  "private_log_sha256": {
+    "echotouch-phase17-corrected-short.txt": "a0e0f73cef0b1f4a10517fc1f2e02a86671ade517ad40ae132a352954f279fe2",
+    "echotouch-phase17-final-controls.txt": "5dfb6c391ff483bb6d460c71ff0785ec3c97099c9d530c6ff973d05c43a04563",
+    "echotouch-phase17-final-runtime.txt": "83da1050e0ad7ad860feb27004b8d468410e9b49e8979c815d87b2b54ab0f6e3",
+    "echotouch-phase17-historical.txt": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f",
+    "echotouch-phase17-legacy.txt": "9992c17b723dcfc773f22de18fd3ed78514c5b673db12597584ea0eb4c68843c",
+    "echotouch-phase17-phase0.txt": "8656d17ef61c0b8433f4bac20a3747726f64009292142da1f1a2d2f1df5c7bb3",
+    "echotouch-phase17-race-tests.txt": "875bf9b07f7d92acdf09d1b9eef0e954defe9e364746a827542fdb0c4429f54e",
+    "echotouch-phase17-release-tests.txt": "103e41ba15fec0645c5594e1e7cf7549997a9aef4a0c284c7b83b36cc69b6c13",
+    "echotouch-phase17-short-session.txt": "b759aa1cb906ce2b38545b51e7b47ac2f99cee90ccf73a2b8e6a5fbbc9628827"
+  },
+  "publication_archive_check": "PASS; every source entry SHA256 verified; no camera media/model/SDK binaries",
+  "pytest": {
+    "hardware_tests_enabled": false,
+    "loopback_exercised": true,
+    "new_tests": 24,
+    "passed": 616,
+    "seconds": 52.89,
+    "skipped": 4
+  },
+  "ruff_check": "PASS",
+  "ruff_format": "PASS",
+  "runtime_regression": {
+    "fault_configuration_cases": 17,
+    "frames": 40,
+    "native_pattern_acks": 3,
+    "qualified_metric_commands": 0,
+    "recorded_detections": 198,
+    "recorded_frames": 30,
+    "recorded_tracks": 351,
+    "replay_comparison": {
+      "abstract_decisions_identical": true,
+      "delivery_feedback_equivalent": true,
+      "effective_policy_identical": true,
+      "first": "19620375282fe15fd689c9afb34e3778a0fdd03edf07349c6736963641133c8e",
+      "frozen_inputs_identical": true,
+      "operator_activation_equivalent": true,
+      "physical_timing_deterministic": false,
+      "scope": "Equivalent inputs/policy/operator/feedback; clocks and physical timings excluded",
+      "second": "19620375282fe15fd689c9afb34e3778a0fdd03edf07349c6736963641133c8e",
+      "status": "PASS"
+    },
+    "status": "PASS"
+  },
+  "runtime_source_manifest_sha256": "ef36fc5e3149f1f7b45fd7284e009646539968648fa634097ee41a0fc38a3483",
+  "schema": 1,
+  "scope": "software and engineering preparation; hardware deferred",
+  "short_recorded_endurance": {
+    "expected_reason": "duration_incomplete",
+    "frames": 30,
+    "physical_validation": false,
+    "runtime_success": true,
+    "status": "FAIL"
+  },
+  "source_files_checked_unchanged": 203,
+  "source_manifest_sha256": "ef36fc5e3149f1f7b45fd7284e009646539968648fa634097ee41a0fc38a3483"
+}

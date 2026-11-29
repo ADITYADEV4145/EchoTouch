@@ -64,6 +64,7 @@ class IntegrationConfig:
     transport_timeout_s: float = 0.1
     supervisor_period_s: float = 0.02
     profile: str | None = None
+    health_profile: str | None = None
     geometry: str | None = None
     evidence_paths: tuple = ()
     physical_bench_output: bool = False
@@ -336,6 +337,7 @@ class RuntimeConfig:
         if self.schema == 2:
             for p in (
                 self.integration.profile,
+                self.integration.health_profile,
                 self.integration.geometry,
                 *self.integration.evidence_paths,
             ):
@@ -346,6 +348,10 @@ class RuntimeConfig:
                         if p == self.input.detection_replay or p in self.integration.evidence_paths
                         else 1048576,
                     )
+        if self.integration.health_profile:
+            from echotouch.runtime.reliability import HealthProfile
+
+            HealthProfile.load(self.integration.health_profile)
         return refs
 
     def json(self):

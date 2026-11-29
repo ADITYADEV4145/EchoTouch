@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "thermal_limits_c": {},
+  "power_sensor": null,
+  "voltage_range_v": null,
+  "min_available_mb": null,
+  "interval_s": 1,
+  "rationale": "Observation only. No sensor mapping or physical thresholds qualified. Overall acceptance BLOCKED."
+}

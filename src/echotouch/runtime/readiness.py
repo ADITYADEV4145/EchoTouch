@@ -88,8 +88,10 @@ def startup_report(config, *, caps=None, status=None, camera=None):
         [
             gate(
                 "power_thermal_warnings",
-                "NOT SUPPORTED",
-                "No verified power/thermal warning adapter installed",
+                "NOT TESTED" if config.integration.health_profile else "NOT SUPPORTED",
+                "Optional Linux telemetry; sensor mappings/thresholds require physical review"
+                if config.integration.health_profile
+                else "No reviewed power/thermal warning mapping installed",
             ),
             gate("live_depth", "BLOCKED", "Astra0403 open failure; no live depth authority"),
             gate(

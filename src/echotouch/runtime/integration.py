@@ -16,6 +16,7 @@ from echotouch.runtime.readiness import startup_report
 
 class IntegrationSupport:
     def init_integration(self):
+        self.health_monitor = None
         self.urgent_stop_task = None
         self.delivery_worker = None
         self.supervisor_task = None
@@ -78,6 +79,14 @@ class IntegrationSupport:
         (self.output / "startup.json").write_text(
             json.dumps(self.summary["startup_report"], indent=2)
         )
+        if self.config.integration.health_profile:
+            from echotouch.runtime.health_monitor import HealthMonitor
+
+            self.health_monitor = HealthMonitor(self, self.config.integration.health_profile)
+            await self.health_monitor.sample()
+            self.health_monitor.task = asyncio.create_task(
+                self.health_monitor.run(), name="echotouch-host-health"
+            )
         self.delivery_worker = DeliveryWorker(self)
         self.delivery_worker.start()
         self.supervisor_task = asyncio.create_task(
@@ -87,8 +96,19 @@ class IntegrationSupport:
     async def supervise_integration(self):
         while not self.stop.is_set():
             await asyncio.sleep(self.config.integration.supervisor_period_s)
+            if self.stop.is_set():
+                break
             self.supervisor_ticks += 1
             cause = None
+            if self.health_monitor:
+                monitor = self.health_monitor
+                if (
+                    monitor.task.done()
+                    or not monitor.latest
+                    or time.monotonic() - monitor.latest["monotonic_s"]
+                    > monitor.profile.interval_s * 3
+                ):
+                    cause = "health_monitor_stale"
             if self.log and self.log.progress[3]:
                 cause = "trace_writer_failed"
             if self.client and self.health.controller and self.client.host.state == "disconnected":
@@ -381,6 +401,8 @@ class IntegrationSupport:
                 await self.supervisor_task
             except asyncio.CancelledError:
                 pass
+        if self.health_monitor:
+            self.summary["system_health"] = await self.health_monitor.close()
         if self.delivery_worker:
             await self.delivery_worker.close()
         if self.urgent_stop_task:

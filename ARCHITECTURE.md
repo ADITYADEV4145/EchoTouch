@@ -247,3 +247,12 @@ intent/command IDs link causal v2 ledgers and delivery events. T0 uses host rece
 for live input; recorded/event clocks stay separate, physical T8 unavailable. Native
 simulation uses v4; real RGB/legacy depth stays metric-unqualified. Physical bench is
 a separate interactive single-motor action, not guidance. Schema1 and old APIs preserved.
+
+## Phase17 optional reliability diagnostics
+
+The existing schema2 Coordinator optionally owns HealthMonitor through a checksummed
+health_profile. Bounded read-only Linux sampling feeds the same supervisor, trace and
+summary; critical/unknown-required/stale sensors revoke permission. Sensor labels and
+thresholds are explicit and unqualified by default. The diagnostic endurance wrapper
+selects the same runtime with no transport; no new perception or safety authority.
+Camera stays near cane handle; compute is carried separately. See docs/phase17.
