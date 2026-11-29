@@ -1,6 +1,16 @@
 # EchoTouch manuscript and review package
 
-The current LaTeX manuscript is in `latex/main.tex`. Open the `latex/` folder in
+## Focused initial paper — November29,2026
+
+**Aditya Punjani, University of Wisconsin–Madison.**
+[PDF](../output/pdf/echotouch-initial-paper.pdf) · [Full Markdown](initial-paper/draft.md) ·
+[LaTeX](initial-paper/main.tex) · [Build, source/evidence and review notes](initial-paper/README.md).
+This ten-page initial paper organizes the frozen Phase18 study into one coherent report;
+it preserves unfavorable results and missing hardware/participant evidence. The requested
+academic-paper skill guided drafting, with its adaptation/provenance recorded. The older
+chronological manuscript below remains unchanged. Author declarations are still pending.
+
+The chronological LaTeX manuscript is in `latex/main.tex`. Open the `latex/` folder in
 Codex for source editing and the compiled preview. It is a venue-neutral exploratory
 research draft with explicit missing-study placeholders, not an archival submission.
 

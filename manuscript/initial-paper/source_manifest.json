@@ -1,0 +1,17 @@
+{
+  "manuscript/initial-paper/paper.md": "55b67025d66b4aa27f6cc7fadce593df03096d9bef3b155da95c57827ea1e12b",
+  "manuscript/initial-paper/references.json": "141851b0bb8115d16ddf24300bf233abe3c02916e48284c4128dfbe661e20bbf",
+  "manuscript/initial-paper/build.py": "c65853a7015b5f03b4228c3817e34f8f12ea53cf996c94c4a079da91b1ad3e09",
+  "manuscript/initial-paper/main.tex": "3adfa2a0a6d600738750cc845a53cf02a4fcf6cf85baa1e3ac36e847f02ff5c4",
+  "results/phase18_analysis_v2/baseline_table.csv": "8d4c3e9a2d81dae5ebe2c89f5b4f2f7a980ad39ff1452d58360a98768ed154ce",
+  "results/phase18_analysis_v2/summary.json": "9b76fb1b2d3aeed1c3281a1c1c89924dd1680fe6505d6bb2d3ddba01e9af4030",
+  "results/phase18_analysis_v2/calibration.json": "c8af8a29100fe7f96e6f6004ab8bf87cb2bc43670e2a094d0115cf22232c3b14",
+  "configs/phase18/experiment.json": "bc6d99ecc59022237464ddb37a57b0c7087c122311d5c513a5a4fc1a558fa3f6",
+  "configs/phase8/policy.json": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b",
+  "src/echotouch/research/risk.py": "158376b37e8de9970551505708dab018fcc8f97e024b28fa4e8e8c2b19180d98",
+  "src/echotouch/research/scheduling.py": "b7d47e3d097db53d9cd634fe6c5f4baa1b67ae19f365371006079813712c03c6",
+  "src/echotouch/research/intelligence.py": "e6ed3705308c898c375cd129b87846a4cbb4731c874893c6ab458755a220d0f5",
+  "phase12/evaluate.py": "d293304b942296cd6fe8191ea7beffd05793668b417c15fc6bb88b14afcf074c",
+  "phase18/calibration.py": "9b3b49bacc4fdc6ee3568c437616bcc7578e8440f59af6675712980b39a2f4a1",
+  "docs/phase18/PROTOCOL.md": "d223856cf4a1e949721c3656c29944262d6f2e249ca08b3228fcc29640aa800c"
+}

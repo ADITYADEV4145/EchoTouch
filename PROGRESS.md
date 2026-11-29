@@ -648,3 +648,17 @@ Linux ASan/UBSan v3/v4 host harnesses pass and intentional heap overflow is dete
 Linux systemd structural fixture passes. macOS timeouts retained; actual service/device/
 SDK/actuator/assembly/research/participant gates unchanged. Receipt-only follow-up adds
 no tested-code changes; docs/phase20/evidence/ci-results.json binds exact source and jobs.
+
+## Phase21 — focused initial research paper
+
+Prepared a separate ten-page initial paper from the frozen Phase18 study, using the
+requested academic-paper skill pinned2ca37dc0. Source-accurate mathematical method,
+ten-method table/two grayscale figures, six verified references with access boundaries,
+claim/source hashes and scoped assistant methods/citation review. User confirmed Aditya
+Punjani / University of Wisconsin–Madison and requested removal of four declaration
+sections shown in a screenshot; PDF/Markdown/LaTeX reflect both instructions. Companion
+provenance remains truthful; no formal ARS approval/peer-review/submission claim or AI
+contributor. Existing manuscript/results preserved;689 tests/four hardware skips,
+Ruff/format and2400-run frozen replay comparison pass; final ten pages visually checked.
+No new experiment/hardware/participant evidence. See manuscript/initial-paper/README.md
+and docs/phase21/IMPLEMENTATION_REPORT.md. Physical/research readiness gates unchanged.

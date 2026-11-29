@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "scope": "initial paper drafting, no new experiment or hardware evidence",
+  "base_commit": "dfd491ab2dbf65776d72ba4673230d27074b2b75",
+  "skill_repository": "https://github.com/Imbad0202/academic-research-skills",
+  "skill_commit": "2ca37dc0feced1c915b0224027fb5acc399ad8f2",
+  "skill_file_sha256": "7cae675b3f7bc6bcc2207aad29bc5cb2c59f962e96026db956fd4f032d542192",
+  "formal_ars_pipeline": "NOT EXECUTED; adapted initial drafting only",
+  "author": "Aditya Punjani",
+  "affiliation": "University of Wisconsin–Madison",
+  "removed_sections_user_requested": [
+    "Author contributions and acknowledgments",
+    "Conflicts of interest",
+    "Funding",
+    "Research-assistance disclosure"
+  ],
+  "removed_sections_check": "PASS Markdown and LaTeX",
+  "pytest": {
+    "passed": 689,
+    "hardware_skipped": 4,
+    "loopback_exercised": true
+  },
+  "ruff": "PASS",
+  "format": "PASS",
+  "frozen_study_replay": "PASS 2400 configurations; no new outcomes",
+  "pdf": {
+    "pages": 10,
+    "rendered_and_inspected": 10,
+    "large_scale_inspection": [
+      "title and author",
+      "policy figure",
+      "reference page"
+    ],
+    "tex_layout_warnings": 0,
+    "tagged": false,
+    "accessibility_certification": "NOT PERFORMED"
+  },
+  "references": 6,
+  "tables_methods": 10,
+  "figure_families": 2,
+  "physical_trials": 0,
+  "participant_trials": 0,
+  "file_sha256": {
+    "output/pdf/echotouch-initial-paper.pdf": "ebc79676f9defe68bf86e370bec16b1febefbbd0a59bd7efe44cbe27ce67732a",
+    "manuscript/initial-paper/CITATION_LEDGER.md": "8cfc747e8bc0414ef437184ecf6c432e95d8af82bbaa4477df5b5ac466cc47c5",
+    "manuscript/initial-paper/CLAIM_EVIDENCE.md": "60d9deaf1fa0e28090aa6ac6be68e1587d729abad8e49c6baf8d0cdf445b15d3",
+    "manuscript/initial-paper/DRAFTING_RECORD.md": "af99b1c03b295f14611913d552c47dbe984cc7b847c0df914eb6a636cef8b552",
+    "manuscript/initial-paper/README.md": "20ab80c87905486115dd10b0c7cf04493501def834665596a78db97aef14d896",
+    "manuscript/initial-paper/REVIEW_NOTES.md": "bba89742162f069a0e8930ea11b3ac0da86f05c89f73bd0178e1a96a11433648",
+    "manuscript/initial-paper/build.py": "c65853a7015b5f03b4228c3817e34f8f12ea53cf996c94c4a079da91b1ad3e09",
+    "manuscript/initial-paper/draft.md": "55bef5d7c5f68c1e07c9a4a20c7376f01a6ebea3b4daf277eedee7305873f3de",
+    "manuscript/initial-paper/main.tex": "3adfa2a0a6d600738750cc845a53cf02a4fcf6cf85baa1e3ac36e847f02ff5c4",
+    "manuscript/initial-paper/paper.md": "55b67025d66b4aa27f6cc7fadce593df03096d9bef3b155da95c57827ea1e12b",
+    "manuscript/initial-paper/references.json": "141851b0bb8115d16ddf24300bf233abe3c02916e48284c4128dfbe661e20bbf",
+    "manuscript/initial-paper/results_table.tex": "442dd409731bf7478506466ffb307f9810eac739a74e6c43e5112d5d6a9a9b81",
+    "manuscript/initial-paper/source_manifest.json": "2f31c782f7ffa154057c3d2648465dcd6f2f7522e83c9ea8d5de0854ae87db58",
+    "manuscript/initial-paper/figures/evidence-boundary.pdf": "434a4e95b937cc49f1533d426de13d9747bb0e83557674c94f081a43fe8acf2b",
+    "manuscript/initial-paper/figures/evidence-boundary.png": "96bfe636434c855baab44ee4457006167be059f4290b6d2b7c681cb8be5d06c5",
+    "manuscript/initial-paper/figures/policy-tradeoff.pdf": "40edad8315e06d05595f12302d6bb0e227118199a874b3df71de1b8560473f22",
+    "manuscript/initial-paper/figures/policy-tradeoff.png": "fd903edca8a7bec435938e8ca78c94ad5d5a5e8a43b37db0c6ee98e00f061f82",
+    "docs/phase21/evidence/replay.json": "149faf11a70e29c8f1183184a7ef8e39f7942dbcd607da4f73bceb503a625ef0",
+    "docs/phase21/evidence/build.txt": "3d40c65056dfdb1e20b41dbc58e90d74ac38e08ddf89b793cbc5d80d438ba792",
+    "docs/phase21/evidence/pytest.txt": "663f6ede29e32a682e208fec0a3ada7245963521c84268a44b4b8dc274df5b17",
+    "docs/phase21/evidence/lint.txt": "7eefa6427bcd6fd61827bcc18456bba469ba0fa2918af36aba8248bb6dab613a"
+  }
+}

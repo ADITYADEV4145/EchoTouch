@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\small
+\caption{Held-out synthetic outcomes;160 hazard episodes per method. Cues/min normalizes short sequences, not sustained deployment.}
+\begin{tabular}{lrrrrr}\toprule
+Method & Missed & Late & Missed+late & False cues & Cues/min\\\midrule
+Distance threshold & 29 & 107 & 136 & 520 & 28.20\\
+Fixed priority & 23 & 114 & 137 & 490 & 27.86\\
+Temporal threshold & 15 & 121 & 136 & 262 & 20.32\\
+Legacy adaptive & 12 & 94 & 106 & 359 & 26.02\\
+Fixed risk & 6 & 91 & 97 & 89 & 16.05\\
+Context risk & 9 & 84 & 93 & 98 & 16.12\\
+Uncertainty gated & 24 & 89 & 113 & 63 & 13.88\\
+Same score, no extra gate & 8 & 101 & 109 & 95 & 15.82\\
+No motion gate & 24 & 89 & 113 & 63 & 13.88\\
+No deduplication & 20 & 90 & 110 & 63 & 19.72\\
+\bottomrule\end{tabular}\end{table}
