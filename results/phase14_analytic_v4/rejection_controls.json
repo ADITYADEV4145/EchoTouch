@@ -1,0 +1,239 @@
+[
+  {
+    "axial_diagnostic_m": 4.0,
+    "calibration_id": "analytic14",
+    "case": "stale",
+    "distance_m": null,
+    "error_envelope_m": 0.001,
+    "invalid_fraction": 0.0,
+    "mad_m": 0.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 4.010143388957557,
+    "reasons": [
+      "depth_stale_or_clock_discontinuity"
+    ],
+    "representative_point_m": [
+      -0.07500000000000001,
+      -0.275,
+      4.0
+    ],
+    "sample_sd_m": 0.0,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  },
+  {
+    "axial_diagnostic_m": 4.0,
+    "calibration_id": "analytic14",
+    "case": "unpaired",
+    "distance_m": null,
+    "error_envelope_m": 0.001,
+    "invalid_fraction": 0.0,
+    "mad_m": 0.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 4.010143388957557,
+    "reasons": [
+      "pair_unavailable_or_outside_tolerance"
+    ],
+    "representative_point_m": [
+      -0.07500000000000001,
+      -0.275,
+      4.0
+    ],
+    "sample_sd_m": 0.0,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  },
+  {
+    "axial_diagnostic_m": 4.0,
+    "calibration_id": "analytic14",
+    "case": "motion",
+    "distance_m": null,
+    "error_envelope_m": 0.001,
+    "invalid_fraction": 0.0,
+    "mad_m": 0.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 4.010143388957557,
+    "reasons": [
+      "motion_quality_unknown"
+    ],
+    "representative_point_m": [
+      -0.07500000000000001,
+      -0.275,
+      4.0
+    ],
+    "sample_sd_m": 0.0,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  },
+  {
+    "axial_diagnostic_m": 4.0,
+    "calibration_id": "analytic14",
+    "case": "mount",
+    "distance_m": null,
+    "error_envelope_m": 0.001,
+    "invalid_fraction": 0.0,
+    "mad_m": 0.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 4.010143388957557,
+    "reasons": [
+      "mount_unverified_or_shifted"
+    ],
+    "representative_point_m": [
+      -0.07500000000000001,
+      -0.275,
+      4.0
+    ],
+    "sample_sd_m": 0.0,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  },
+  {
+    "axial_diagnostic_m": 4.0,
+    "calibration_id": "analytic14",
+    "case": "unknown_error",
+    "distance_m": null,
+    "error_envelope_m": null,
+    "invalid_fraction": 0.0,
+    "mad_m": 0.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 4.010143388957557,
+    "reasons": [
+      "required_error_bound_unknown"
+    ],
+    "representative_point_m": [
+      -0.07500000000000001,
+      -0.275,
+      4.0
+    ],
+    "sample_sd_m": 0.0,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  },
+  {
+    "axial_diagnostic_m": 4.0,
+    "calibration_id": "analytic14",
+    "case": "occluded",
+    "distance_m": null,
+    "error_envelope_m": 0.001,
+    "invalid_fraction": 0.0,
+    "mad_m": 0.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 4.010143388957557,
+    "reasons": [
+      "occlusion_requires_new_support"
+    ],
+    "representative_point_m": [
+      -0.07500000000000001,
+      -0.275,
+      4.0
+    ],
+    "sample_sd_m": 0.0,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  },
+  {
+    "axial_diagnostic_m": null,
+    "calibration_id": "analytic14",
+    "case": "zero",
+    "distance_m": null,
+    "error_envelope_m": null,
+    "invalid_fraction": 1.0,
+    "mad_m": null,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": null,
+    "reasons": [
+      "insufficient_valid_surface_support",
+      "required_error_bound_unknown"
+    ],
+    "representative_point_m": null,
+    "sample_sd_m": null,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 0.0,
+    "valid_samples": 0
+  },
+  {
+    "axial_diagnostic_m": null,
+    "calibration_id": "analytic14",
+    "case": "saturated",
+    "distance_m": null,
+    "error_envelope_m": null,
+    "invalid_fraction": 1.0,
+    "mad_m": null,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": null,
+    "reasons": [
+      "insufficient_valid_surface_support",
+      "required_error_bound_unknown"
+    ],
+    "representative_point_m": null,
+    "sample_sd_m": null,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 0.0,
+    "valid_samples": 0
+  },
+  {
+    "axial_diagnostic_m": 3.0,
+    "calibration_id": "analytic14",
+    "case": "mixed",
+    "distance_m": null,
+    "error_envelope_m": 0.001,
+    "invalid_fraction": 0.0,
+    "mad_m": 1.0,
+    "origin": "synthetic",
+    "physical_guidance": false,
+    "profile_id": "analytic14",
+    "quality": "unavailable",
+    "radial_diagnostic_m": 3.006658038334397,
+    "reasons": [
+      "mixed_surface_or_depth_discontinuity"
+    ],
+    "representative_point_m": [
+      0.025,
+      -0.025,
+      4.0
+    ],
+    "sample_sd_m": 1.0025608539581299,
+    "timestamp_s": 13.0,
+    "uncertainty_kind": "conditional_engineering_envelope_not_probability",
+    "valid_fraction": 1.0,
+    "valid_samples": 196
+  }
+]

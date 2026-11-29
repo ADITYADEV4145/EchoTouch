@@ -1,0 +1,87 @@
+{
+  "alignment_error_px": 0.0,
+  "camera_to_cane": {
+    "from_frame": "camera_optical",
+    "rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "to_frame": "cane_fixture",
+    "translation_m": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clock_error_bound_s": 0.0,
+  "clock_offset_s": 0.0,
+  "depth": {
+    "firmware": null,
+    "identity_evidence": "analytic identity",
+    "mode": "analytic",
+    "pid": "0000",
+    "pixel_format": "u16_le_mm",
+    "resolution": [
+      16,
+      16
+    ],
+    "serial": null,
+    "source_id": "depth",
+    "vid": "0000"
+  },
+  "depth_reprojection_px": 0.0,
+  "depth_scale_m": 0.001,
+  "evidence_sha256": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "geometry_sha256": "86936e7f5b1b8b03a0b76b951b7510fa7369a157b869f0ca892a602c8931b82b",
+  "host_timestamp_semantics": "analytic host receipt",
+  "invalid_values": [
+    0,
+    65535
+  ],
+  "max_mount_delta_deg": 2.0,
+  "mount_domain": "analytic stationary only",
+  "mount_id": "fixture",
+  "origin": "synthetic",
+  "pairing_tolerance_s": 0.005,
+  "profile_id": "analytic14",
+  "quality_characteristics": "exact quantized planes",
+  "revision": "1",
+  "rgb": {
+    "firmware": null,
+    "identity_evidence": "analytic identity",
+    "mode": "analytic",
+    "pid": "0000",
+    "pixel_format": "u16_le_mm",
+    "resolution": [
+      16,
+      16
+    ],
+    "serial": null,
+    "source_id": "rgb",
+    "vid": "0000"
+  },
+  "rgb_reprojection_px": 0.0,
+  "schema": 1,
+  "sensor_timestamp_semantics": "analytic sensor exposure",
+  "valid_from_utc": "2026-01-01T00:00:00+00:00",
+  "valid_range_m": [
+    0.1,
+    5.0
+  ],
+  "valid_until_utc": "2027-01-01T00:00:00+00:00"
+}

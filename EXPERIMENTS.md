@@ -153,3 +153,12 @@ and exploratory block intervals reported. Phase12 profile_v2 records200 post-war
 stage samples. components_v2 records16-object tracking/scoring/scheduling; initial
 component harness failed before measurement and is retained. No physical timing,
 CVE-freedom, target WCET or participant-benefit inference. Full report:docs/phase12.
+
+## Phase14 — calibration correctness controls
+
+results/phase14_analytic_v4 contains20 exact synthetic plane observations at five ranges,
+9 negative controls, candidate mount/clock controls, CSV/JSON and frozen source. Analysis
+SVG/PNG is floating-point residual only. No real physical observations; separate
+phase14_physical_empty_v1 reports BLOCKED_NO_OBSERVATIONS with null metrics. Tests
+exercise simulated physical-shaped input solely for statistics correctness; those fixtures
+are never exported as physical measurements. Details:docs/phase14/IMPLEMENTATION_REPORT.md.

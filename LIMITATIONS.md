@@ -186,3 +186,10 @@ Systemd deployment remains uninstalled and target validation NOT TESTED.
 Phase13 privileged Astra open still fails on6.8.0-1089-qcom with pinned2.3.0.86 SDK.
 Raw USB handle open is not SDK Device::open or a depth frame. Missing OUT01 alone
 cannot establish cause. Live metrology/guidance remains blocked; no alternative qualified.
+
+Phase14 metrology is analytically tested, not a measured camera qualification. Actual
+Astra K/distortion, units, alignment, exposure clocks and cane pose/error domains remain
+unknown. Public zero/tiny plane residuals are numerical correctness only. Within-mask SD
+is not sensor accuracy or temporal repeatability. Conditional bounds require independently
+justified components. Session bootstrap needs real independence, not renamed recordings.
+Surface estimator is not enabled in the production runtime; no moving-cane guidance.

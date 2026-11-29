@@ -1,0 +1,61 @@
+{
+  "companion_reasons": [
+    "geometry_missing_or_changed"
+  ],
+  "geometry": null,
+  "hardware_qualified": false,
+  "input_sha256": "3f9f8a089f03c0ab028c150e9f2569f096e81ae919526e8b9516d5217cfa7402",
+  "physical_guidance": false,
+  "profile": {
+    "alignment_error_px": null,
+    "camera_to_cane": null,
+    "clock_error_bound_s": null,
+    "clock_offset_s": null,
+    "depth": {
+      "firmware": null,
+      "identity_evidence": "Phase13 actual enumeration; SDK device_open fails",
+      "mode": null,
+      "pid": "0403",
+      "pixel_format": null,
+      "resolution": null,
+      "serial": null,
+      "source_id": "astra-depth-pending-binding",
+      "vid": "2bc5"
+    },
+    "depth_reprojection_px": null,
+    "depth_scale_m": null,
+    "evidence_sha256": [
+      "ed320e50744d163725aae5c804ce4a7740d7b2594842132836980dfb5f357112"
+    ],
+    "geometry_sha256": null,
+    "host_timestamp_semantics": "Monotonic receipt required; actual capture binding unmeasured",
+    "invalid_values": [],
+    "max_mount_delta_deg": 2.0,
+    "mount_domain": "UNMEASURED; cane handle mount intended",
+    "mount_id": null,
+    "origin": "live",
+    "pairing_tolerance_s": 0.005,
+    "profile_id": "astra-pro-0403-pending",
+    "quality_characteristics": "UNKNOWN; no actual depth frames",
+    "revision": "1",
+    "rgb": {
+      "firmware": null,
+      "identity_evidence": "Phase13 USB inventory; serial/mode not qualified",
+      "mode": null,
+      "pid": "0501",
+      "pixel_format": null,
+      "resolution": null,
+      "serial": null,
+      "source_id": "astra-rgb-pending-binding",
+      "vid": "2bc5"
+    },
+    "rgb_reprojection_px": null,
+    "schema": 1,
+    "sensor_timestamp_semantics": "UNKNOWN",
+    "valid_from_utc": "2026-11-28T00:00:00+00:00",
+    "valid_range_m": null,
+    "valid_until_utc": "2027-01-01T00:00:00+00:00"
+  },
+  "rgb_to_depth": null,
+  "schema": 1
+}

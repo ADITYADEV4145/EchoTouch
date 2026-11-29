@@ -190,3 +190,12 @@ its different health/duty/eligibility gates. Manual label/review tools cannot ce
 truth; actual labels and association QA remain required. Keep ASan runtime stalls,
 initial harness failure and adverse complete-miss results visible. Do not install
 services or promote current-host preflight into real VENTUNO qualification.
+
+## Phase14 — qualify measurements before live integration
+
+Preserve Phase11 geometry/source interfaces; add metrology profiles, independently timed
+candidate fits, depth-grid surface support and session analysis. Use unknowns and named
+conditional bounds rather than translating heuristic confidence/RMS/MAD into probability.
+No live qualification flag or automatic clock/calibration installation. A shifted mount
+requires explicit reset/review. Cane frame requires a surveyed fixture, never assumed
+gravity or ego-motion. Actual missing depth blocks physical acceptance, not offline tools.

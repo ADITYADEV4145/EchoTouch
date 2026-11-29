@@ -1,0 +1,12 @@
+{
+  "drift_bound_ppm": 30.0,
+  "max_fit_residual_s": 3.552713678800501e-15,
+  "provenance": "analytic external event correspondences",
+  "rate": 1.00002,
+  "reference_anchor_s": 19.999999999999996,
+  "reference_clock": "analytic_reference",
+  "reference_error_s": 0.0001,
+  "sensor_anchor_s": 0.0,
+  "sensor_clock": "analytic_sensor",
+  "valid_until_sensor_s": 19.0
+}

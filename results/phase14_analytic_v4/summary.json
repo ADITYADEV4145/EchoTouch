@@ -1,0 +1,30 @@
+{
+  "artifacts": {
+    "analytic_geometry.json": "33e6f5fa2ec83e3ff77adecef757e05f0b01bf37e7ef54980789198d100197dc",
+    "analytic_profile.json": "35c10e148dca0673a082b187704c1e22f590d379e9f161175c8bf55e532f92cd",
+    "clock_control.json": "a523d0e0644f7a858e3e83a46bcf8a47b1bcf1c89d76ab7003366a5d5cbb7e39",
+    "mount_control.json": "15088d0174fc0bf0511171e73fb7f7f8afc708d67d1c2567d21b9fe95dc20227",
+    "range_observations.csv": "5d49331d48468f62dcef90a9cd24127ff592c9b8f0406bcc1db2f08f9ed08cd4",
+    "range_observations.json": "42bf247036709f19ca9cd6a81b45ef4190ff1a627a3298f3221d469007079b7d",
+    "range_summary.json": "57107316e035641c6645df5d790a26e6fe6a36d11755706ec341ed6e2e345860",
+    "rejection_controls.json": "d1716d150ecf8418e6b55a356ab4a489c10c10e51bdbc1f31b76ee1e0e99e6f6",
+    "source_manifest.json": "6d736942a1e8aec8c5fa45eb560cbca0e10cf34718cc7a4a60fc600f800359e0",
+    "source_snapshot.zip": "1006de7014092ea30b55904ed586a05619ea7b300e29ffe06a0e6e5bbf8ca916"
+  },
+  "git_commit": "93b93141416f0b4bebe65899311b6b3cc83104ea",
+  "git_dirty": true,
+  "hardware_acceptance": "BLOCKED",
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "numpy_version": "2.5.4",
+  "opencv_version": "4.14.0.94",
+  "origin": "analytic",
+  "physical_guidance": false,
+  "physical_observations": 0,
+  "plane_observations": 20,
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "rejection_controls": 9,
+  "schema": 1,
+  "scope": "Exact analytic correctness, not physical accuracy or scheduler benefit",
+  "source_sha256": "6d736942a1e8aec8c5fa45eb560cbca0e10cf34718cc7a4a60fc600f800359e0"
+}

@@ -1,0 +1,17 @@
+{
+  "bootstrap_seed": 1401,
+  "ci_scope": "Available-measurement MAE; independent sessions required; not a bound",
+  "equal_session_mae_m": null,
+  "failure_fraction": null,
+  "groups": [],
+  "hardware_qualified": false,
+  "held_out_sessions_with_available_measurements": 0,
+  "independence_design": null,
+  "input_sha256": "4900797b492397521a60958b5e500c771ed5e5e22c1dee75140bb9ac6e36d536",
+  "observations": 0,
+  "origin": "physical",
+  "schema": 1,
+  "session_bootstrap_95pct_ci_m": null,
+  "sessions": 0,
+  "status": "BLOCKED_NO_OBSERVATIONS"
+}

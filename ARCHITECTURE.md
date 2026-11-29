@@ -218,3 +218,13 @@ contracts, freeze/replay existing study inputs and export profiles. Labels remai
 outside scheduler inputs. Deploy preflight/launcher permits headless live RGB only,
 transport none, no physical activation. Systemd template is uninstalled; all actual
 qualification gates remain distinct. Existing application entry point is unchanged.
+
+## Phase14 metrology boundary
+
+Additive echotouch.metrology consumes existing DepthFrame/Calibration contracts and
+explicit depth-grid support; SurfaceEngine wraps existing Validator and latches source/
+clock/mount faults. SurfaceResult exposes distance-or-null, origin, timestamp, calibration/
+profile IDs, conditional error envelope, dispersion and reasons. Legacy Synchronizer
+remains pairing authority. Live/recorded profiles always abstain; no production hazard/
+actuator wiring. Profile bundles pin geometric/evidence companions. See
+docs/phase14/METHODS.md and docs/phase14/REPRODUCE.md.

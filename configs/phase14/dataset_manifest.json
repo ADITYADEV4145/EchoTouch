@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "EchoTouch metrology",
+  "physical_dataset_status": "BLOCKED_NO_DEPTH_NO_INDEPENDENT_MEASUREMENTS",
+  "physical_recordings": 0,
+  "physical_license": "NOT_CREATED; investigator must determine consent/license before distribution",
+  "analytic_generator": "phase14.verify",
+  "analytic_license": "repository LICENSE applies",
+  "splits": "Analytic sessions0,1 development;2,3,4 held_out correctness only. Physical sessions/recordings split before fitting; no overlap.",
+  "preprocessing": "Explicit units/sentinels; depth-grid support erosion; no colorized depth target; all failure rows retained.",
+  "annotation_definitions": "Independent surface axial or radial range with same reference quantity, reference error/evidence hash; never detector labels as truth.",
+  "privacy": "Private raw captures and device serials excluded from Git; numeric/hash-only receipts reviewed before publication."
+}

@@ -352,3 +352,19 @@ The manuscript retains research-assistance disclosures. No participant outcomes,
 The VENTUNO Q sees the Astra Pro, but the isolated depth driver trial still fails
 before streaming. Software regression checks pass; physical calibration stays blocked.
 See [driver evidence and next steps](docs/phase13/IMPLEMENTATION_REPORT.md).
+
+### Calibration and cane-mounted measurement
+
+The calibration software now includes hardware-bound profiles, surface measurements,
+clock and mount checks, and repeatable analysis tools. **509 tests pass; four hardware
+tests remain skipped.** Physical depth/calibration is still blocked, so these checks
+do not establish accuracy or enable cane guidance.
+
+| Completed in software | Next physical milestones |
+|---|---|
+| Calibration and timing tools; masked surface checks; explicit uncertainty/failure reports | Resolve Astra depth driver; collect independent calibration and distance references |
+| Analytic controls and session-based analysis | Validate alignment, clocks, mount stability and moving-cane sensitivity |
+
+[Implementation and measured scope](docs/phase14/IMPLEMENTATION_REPORT.md) ·
+[Lab protocol](docs/phase14/HARDWARE_PROTOCOL.md) ·
+[Reproduce the software](docs/phase14/REPRODUCE.md)

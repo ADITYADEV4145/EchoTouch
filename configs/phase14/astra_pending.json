@@ -1,0 +1,50 @@
+{
+  "profile_id": "astra-pro-0403-pending",
+  "revision": "1",
+  "origin": "live",
+  "rgb": {
+    "source_id": "astra-rgb-pending-binding",
+    "vid": "2bc5",
+    "pid": "0501",
+    "serial": null,
+    "firmware": null,
+    "mode": null,
+    "resolution": null,
+    "pixel_format": null,
+    "identity_evidence": "Phase13 USB inventory; serial/mode not qualified"
+  },
+  "depth": {
+    "source_id": "astra-depth-pending-binding",
+    "vid": "2bc5",
+    "pid": "0403",
+    "serial": null,
+    "firmware": null,
+    "mode": null,
+    "resolution": null,
+    "pixel_format": null,
+    "identity_evidence": "Phase13 actual enumeration; SDK device_open fails"
+  },
+  "geometry_sha256": null,
+  "evidence_sha256": [
+    "ed320e50744d163725aae5c804ce4a7740d7b2594842132836980dfb5f357112"
+  ],
+  "valid_from_utc": "2026-11-28T00:00:00+00:00",
+  "valid_until_utc": "2027-01-01T00:00:00+00:00",
+  "depth_scale_m": null,
+  "valid_range_m": null,
+  "invalid_values": [],
+  "quality_characteristics": "UNKNOWN; no actual depth frames",
+  "rgb_reprojection_px": null,
+  "depth_reprojection_px": null,
+  "alignment_error_px": null,
+  "mount_id": null,
+  "camera_to_cane": null,
+  "mount_domain": "UNMEASURED; cane handle mount intended",
+  "max_mount_delta_deg": 2.0,
+  "host_timestamp_semantics": "Monotonic receipt required; actual capture binding unmeasured",
+  "sensor_timestamp_semantics": "UNKNOWN",
+  "clock_offset_s": null,
+  "clock_error_bound_s": null,
+  "pairing_tolerance_s": 0.005,
+  "schema": 1
+}

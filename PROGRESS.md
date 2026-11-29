@@ -513,3 +513,16 @@ Ruff/format,Phase0,1170 historical runs/936 rows,30-pair depth/model replay and 
 40-frame/12-fault simulation pass. These do not validate physical metrology. No target
 checkout/global driver/firmware/motor changes. Vendor package prepared, not sent;
 alternatives only screened, none substituted. See docs/phase13/IMPLEMENTATION_REPORT.md.
+
+## Phase14 — moving-cane metrology software
+
+Built versioned traceable sensor/geometry/cane/timing profile bundles, masked surface
+statistics/error envelopes, latched invalidation, offline target capture processing and
+intrinsic/stereo/mount/clock/range/drift CLI reports. Reused Phase11 contracts/pairing and
+kept production runtime unchanged.29 new tests; full509 pass/4 hardware skips, affected31
+rerun, Ruff/format/dependency checks and Phase0/historical/recorded/native/frozen replay
+verification. Public20-plane-observation/9-rejection analytic controls show correctness
+only. Physical dataset empty, all metric accuracy/alignment/synchronization/mount/motion
+acceptance BLOCKED. Actual camera device_open still fails; no guessed matrices, live
+qualification, compensation, hardware actuation or participant evidence. Lab protocol,
+evidence matrix and next actions:docs/phase14/IMPLEMENTATION_REPORT.md.
