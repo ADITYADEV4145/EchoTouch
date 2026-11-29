@@ -24,10 +24,10 @@ from echotouch.wearable.protocol import (
 class SerialLink:
     """POSIX CDC port,115200 8N1. Never selects a port or uploads a sketch."""
 
-    def __init__(self, port):
+    def __init__(self, port, *, framer=None):
         self.port = port
         self.fd = None
-        self.framer = Framer()
+        self.framer = framer if framer is not None else Framer()
         self.queue = deque(maxlen=4)
 
     async def open(self):
@@ -172,6 +172,12 @@ async def bluez_security(client):
 class BleLink:
     """Exact bonded peer, encrypted GATT. BLE control stays off in default firmware."""
 
+    service_uuid = SERVICE
+    command_uuid = COMMAND_UUID
+    status_uuid = STATUS_UUID
+    button_uuid = BUTTON_UUID
+    fragment_type = BleFragments
+
     def __init__(self, address, *, security_check=bluez_security, client_factory=None):
         self.address = address
         self.security_check = security_check
@@ -186,7 +192,7 @@ class BleLink:
         if key not in self.assemblers and len(self.assemblers) >= 2:
             self.fault = "unknown characteristic"
             return
-        assembler = self.assemblers.setdefault(key, BleFragments())
+        assembler = self.assemblers.setdefault(key, self.fragment_type())
         try:
             packet = assembler.feed(data, int(time.monotonic() * 1000))
             if packet is not None:
@@ -204,14 +210,14 @@ class BleLink:
             await self.client.connect()
             if not await self.security_check(self.client):
                 raise PermissionError("existing OS-verified bonded/trusted peer required")
-            service = self.client.services.get_service(SERVICE)
+            service = self.client.services.get_service(self.service_uuid)
             if service is None or any(
                 service.get_characteristic(u) is None
-                for u in (COMMAND_UUID, STATUS_UUID, BUTTON_UUID)
+                for u in (self.command_uuid, self.status_uuid, self.button_uuid)
             ):
-                raise ValueError("v3 GATT mismatch")
-            await self.client.start_notify(STATUS_UUID, self.notification)
-            await self.client.start_notify(BUTTON_UUID, self.notification)
+                raise ValueError("configured GATT mismatch")
+            await self.client.start_notify(self.status_uuid, self.notification)
+            await self.client.start_notify(self.button_uuid, self.notification)
         except Exception:
             await self.close()
             raise
@@ -220,7 +226,7 @@ class BleLink:
         if self.fault or not self.client or not self.client.is_connected:
             raise ConnectionError(self.fault or "BLE disconnected")
         for part in fragments(data):
-            await self.client.write_gatt_char(COMMAND_UUID, part, response=True)
+            await self.client.write_gatt_char(self.command_uuid, part, response=True)
 
     async def read(self, timeout=0.1):
         if self.fault:

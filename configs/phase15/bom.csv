@@ -1,0 +1,14 @@
+item,part_number,required_quantity,photo_supported_quantity,availability,voltage_interface,typical_motor_current_A_at3V
+mcu,"XIAO nRF52840 Sense, revision TBD",1,,UNCONFIRMED,3.3V logic; USB/BLE,
+motor,Adafruit1201 ERM,4,4,PHOTO_ONLY,rated2.5–3.8V; two-wire,0.06
+driver,Adafruit2305 DRV2605L,4,2,AT_LEAST_TWO_PHOTO_ONLY,3–5V breakout; I2C0x5a,
+mux,Adafruit2717 TCA9548A,1,1,PHOTO_ONLY,3–5V breakout; I2C0x70,
+button,Tactile switch part TBD,2,2,PHOTO_ONLY,active-low3.3V GPIO,
+battery,Protected1S pack part TBD,1,,MISSING_FROM_VERIFIED_INVENTORY,rated limits TBD,
+charger,Qualified charger/power-path part TBD,1,,UNQUALIFIED,must match cell/USB topology,
+regulator,Driver supply regulator part TBD,1,,UNCONFIRMED,candidate3.3V; peak sizing TBD,
+cutoff,Independent fail-off cutoff part TBD,1,,UNRESOLVED,3.3V control; back-power review required,
+protection,Fuse/current-limiter part TBD,1,,UNCONFIRMED,trip rating TBD from actual peak/wiring,
+harness,Keyed connectors/wire/strain relief TBD,,,UNCONFIRMED,current and polarity review,
+power_switch,Switch part TBD,1,,UNCONFIRMED,cell/load rating TBD,
+enclosure,Wrist shell/strap TBD,1,,UNCONFIRMED,no fit or skin/thermal validation,

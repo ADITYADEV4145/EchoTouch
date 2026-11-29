@@ -162,3 +162,11 @@ SVG/PNG is floating-point residual only. No real physical observations; separate
 phase14_physical_empty_v1 reports BLOCKED_NO_OBSERVATIONS with null metrics. Tests
 exercise simulated physical-shaped input solely for statistics correctness; those fixtures
 are never exported as physical measurements. Details:docs/phase14/IMPLEMENTATION_REPORT.md.
+
+## Phase15 — wearable software and compile controls
+
+Native and POSIX PTY status RTT use20 warmup+200 measured requests/path with outputs
+off, one host session, no USB MCU/radio/motor. Raw CSV/frozen code and final source hashes
+are in results/phase15_transport_release; builds/tests have separate scoped receipts
+in docs/phase15/evidence. No optimization or physical timing claim. Full physical test
+matrix is NOT TESTED; no board flashed and no circuit energized.

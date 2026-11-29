@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "failures": [
+    {
+      "case": "ctypes_ctor_smoke",
+      "reason": "Initial native smoke rejected handshake: incomplete ctypes argtypes signature; fixed complete assignment.",
+      "private_log_sha256": null,
+      "evidence": "Initial failure was returned in the tool transcript; no failed report file was created. Later smoke log is a corrected run, not failure evidence."
+    },
+    {
+      "case": "fragment_import",
+      "reason": "Initial test collection failed on removed fragments re-export; explicit alias restored.",
+      "private_log_sha256": "e01c1b0874549194259811db581c2419a92668621a5c714fc68519383debc955"
+    },
+    {
+      "case": "button_fifo_assertion",
+      "reason": "Initial test expected BOTH before CANCEL; now asserts both in actual FIFO order.",
+      "private_log_sha256": "36af85ea59be8c016578237bbd00acb1170d10773aa9577372a2d3d493e0a438"
+    },
+    {
+      "case": "build_source_changed",
+      "reason": "Source changed during compile; final hash guard rejected run. Not credited.",
+      "private_log_sha256": "fb5c5b759c509c014d99a320e6c0bfde9f35ec2dcb0dcc3e2ef978d0c5fab937"
+    }
+  ],
+  "earlier_build_scope": "v1,v2,v4 and intermediate final are development snapshots; only build-acceptance binds final firmware",
+  "hardware_trials": 0
+}

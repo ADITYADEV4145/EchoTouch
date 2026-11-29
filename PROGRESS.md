@@ -526,3 +526,19 @@ only. Physical dataset empty, all metric accuracy/alignment/synchronization/moun
 acceptance BLOCKED. Actual camera device_open still fails; no guessed matrices, live
 qualification, compensation, hardware actuation or participant evidence. Lab protocol,
 evidence matrix and next actions:docs/phase14/IMPLEMENTATION_REPORT.md.
+
+## Phase15 — independent wearable firmware and wired/BLE bench software
+
+Added actual XIAO v4 MCU/host endpoint, four independent patterns/amplitudes/source
+expiries, safety/duty/watchdogs, button FIFO and persistent one-boot emergency gate.
+Reused v3 host/framing/serial/BLE via default-preserving hooks; old firmware/results
+retained, no live hazard route.39 new tests; full548 pass/4 hardware skips;72 focused
+v4+v3 cases pass. Ruff/format/dependencies, Phase0,1170 historical comparisons/936 rows,
+40-frame native12-fault and30-frame recorded model replay pass. Five actual pinned-XIAO
+compile cases pass incl expected physical refusal and storage APIs. Actual core1.1.12
+verified; no automatic toolchain update. Native/PTY200 status timings/path, outputs off,
+are software only. Earlier ctypes/import/test-assumption failures and invalidated source-
+changing build retained; no hardware success invented. MCU/full4-driver set/power/cutoff
+unconfirmed, electrical review and all physical motor/USB/BLE/battery/persistence/thermal/
+user-recognition gates open. No flash, pairing, motor energy or user study. Details and
+exact next unpowered/operator actions:docs/phase15/IMPLEMENTATION_REPORT.md.

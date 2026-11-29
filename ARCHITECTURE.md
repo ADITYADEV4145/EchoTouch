@@ -228,3 +228,12 @@ profile IDs, conditional error envelope, dispersion and reasons. Legacy Synchron
 remains pairing authority. Live/recorded profiles always abstain; no production hazard/
 actuator wiring. Profile bundles pin geometric/evidence companions. See
 docs/phase14/METHODS.md and docs/phase14/REPRODUCE.md.
+
+## Phase15 — independent wristband bench endpoint
+
+Version4 echotouch.wristband reuses the bounded host/framing/USB/BlueZ transport via
+default-preserving factories. Legacy v3 remains unchanged on wire and firmware. New
+phase15 MCU core owns four independent RTP timelines, per-command source expiries,
+aggregate duty, fault and persistent emergency gates. Navigation ENABLED is reserved/
+unreachable; explicit permission is BENCH_TEST only. No perception-to-physical route
+added. Electrical cutoff/driver inventory and actual wearable qualification remain open.

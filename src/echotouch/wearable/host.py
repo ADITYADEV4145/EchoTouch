@@ -8,6 +8,12 @@ from echotouch.wearable.protocol import PATTERNS, Op, Packet, Result
 
 
 class Host:
+    packet_type = Packet
+    patterns = PATTERNS
+    firmware_id = 900
+    status_state_limit = 0
+    stop_ops = (Op.STOP_ALL,)
+
     def __init__(self, *, expected_device=None, physical_authorized=False):
         self.expected_device = expected_device
         self.physical_authorized = physical_authorized
@@ -38,7 +44,7 @@ class Host:
         self.seen_buttons.clear()
         self.capabilities = None
         self.challenge = secrets.randbits(32)
-        p = Packet(Op.HELLO, sequence=1, value=self.challenge)
+        p = self.packet_type(Op.HELLO, sequence=1, value=self.challenge)
         self.pending = (p, now, now + 100)
         return p.pack()
 
@@ -57,7 +63,7 @@ class Host:
         value=0,
     ):
         self._time(now)
-        if op == Op.STOP_ALL:
+        if op in self.stop_ops:
             self.pending = None  # emergency stop bypasses one-in-flight wait
             self.state = "disarmed"
         elif self.pending or self.state not in ("disarmed", "enabled"):
@@ -85,8 +91,8 @@ class Host:
         self.sequence += 1
         deadline = min(now + 250, (source_ms + 250) if source_ms is not None else now + 250)
         if op == Op.START_PATTERN:
-            default_mask, maximum = PATTERNS[pattern]
-            p = Packet(
+            default_mask, maximum = self.patterns[pattern]
+            p = self.packet_type(
                 op,
                 self.device,
                 self.boot,
@@ -102,7 +108,7 @@ class Host:
                 value,
             )
         else:
-            p = Packet(
+            p = self.packet_type(
                 op,
                 self.device,
                 self.boot,
@@ -119,7 +125,7 @@ class Host:
     def receive(self, data, now):
         self._time(now)
         try:
-            p = Packet.unpack(data)
+            p = self.packet_type.unpack(data)
         except ValueError:
             self.fail("invalid_response")
             raise
@@ -132,7 +138,7 @@ class Host:
                 or not p.device
                 or not p.boot
                 or not p.session
-                or p.duration_ms != 900
+                or p.duration_ms != self.firmware_id
                 or now >= deadline
                 or now - sent > 50
                 or (self.expected_device is not None and p.device != self.expected_device)
@@ -173,7 +179,12 @@ class Host:
         if (
             p.op not in (expected, Op.COMMAND_REJECT)
             or p.flags & ~63
-            or p.duration_ms
+            or (
+                p.duration_ms
+                and not (
+                    command.op == Op.DEVICE_STATUS and 0 < p.duration_ms <= self.status_state_limit
+                )
+            )
             or p.pattern
             or p.intensity
             or (p.op == Op.COMMAND_ACK and p.value not in (Result.OK, Result.DUPLICATE))

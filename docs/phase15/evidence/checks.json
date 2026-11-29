@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "base_commit": "b56a729",
+  "pytest": {
+    "passed": 548,
+    "hardware_skipped": 4,
+    "loopback_exercised": true
+  },
+  "new_wearable_tests": 39,
+  "legacy_v3_tests": 33,
+  "focused_tests": 72,
+  "ruff": "PASS",
+  "format": "PASS",
+  "dependency_compatibility": "PASS 26 packages",
+  "historical_comparison_runs": 1170,
+  "historical_event_rows": 936,
+  "historical_match": true,
+  "native_runtime_frames": 40,
+  "native_fault_cases": 12,
+  "native_mock_acks": 3,
+  "recorded_model_frames": 30,
+  "phase0": "PASS",
+  "compile_cases": {
+    "usb_dry": "PASS",
+    "ble_dry": "PASS",
+    "hal_no_actuation": "PASS",
+    "storage_compile_only": "PASS",
+    "unapproved_physical_must_fail": "PASS"
+  },
+  "usb_discovery": "Current Mac read-only scan returned0 child USB devices; not proof of physical inventory",
+  "physical_trials": 0,
+  "firmware_uploaded": false,
+  "motors_energized": false,
+  "ble_radio_tested": false,
+  "hardware_acceptance": "BLOCKED",
+  "source_digest": "bb39af567f31a23dc486be4b83eb4e53e4f3bd21865a8f26c5011d6df61e6065",
+  "private_log_sha256": {
+    "/tmp/echotouch-phase15-acceptance-full.txt": "e65ffa7e0e2f443713723d7f3415f59af69001501fbc178d0e3f066ab1c5dbe9",
+    "/tmp/echotouch-phase15-acceptance-tests.txt": "c85d18cfdd99e7e9208120fc5020f71f2d5eccf4e8849bb506ff81af62c8a8d1",
+    "/tmp/echotouch-phase15-build-acceptance.txt": "6793b52734c7d531f52ef9f8d965c18cbf7aca11ce654f0abf9d7d49a82bbd9d",
+    "/tmp/echotouch-phase15-historical.txt": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f",
+    "/tmp/echotouch-phase15-runtime.txt": "51dc3c710ed79c75b826f31acab7f4c89250ef73d3b2c3491e6ed13548eb1e3e",
+    "/tmp/echotouch-phase15-recorded.txt": "048b3a8b4b967980acae3e0efad4c19e586241a594f9338f94e0bdc08a5c8f71",
+    "/tmp/echotouch-phase15-phase0.txt": "47960c6e0a3efecf06e46078be0155372eabaa32c92b1e19857dd11ba3028933",
+    "/tmp/echotouch-phase15-final-focused.txt": "d60aa27493af384b4b9e96806d6616a4e4eb19c87dc01cb1b471de592c3f3a2f"
+  },
+  "toolchain_preflight": "Actual installed core1.1.12 verified; future mismatches now refused before compilation",
+  "final_focused_with_source_evidence_tests": 74
+}

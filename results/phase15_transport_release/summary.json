@@ -1,0 +1,32 @@
+{
+  "source_digest": "bb39af567f31a23dc486be4b83eb4e53e4f3bd21865a8f26c5011d6df61e6065",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.9",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.4.4.1)",
+  "native": {
+    "measured": 200,
+    "warmup": 20,
+    "errors": 0,
+    "rtt_ms": {
+      "p50": 0.035458,
+      "p95": 0.041671150000000004,
+      "p99": 0.08296449999999984
+    },
+    "maximum_mask": 0
+  },
+  "pty_serial": {
+    "measured": 200,
+    "warmup": 20,
+    "errors": 0,
+    "rtt_ms": {
+      "p50": 2.5155005,
+      "p95": 2.6912149,
+      "p99": 2.8651379199999996
+    },
+    "maximum_mask": 0
+  },
+  "physical_serial_latency": null,
+  "ble_latency": null,
+  "motor_latency": null,
+  "scope": "Measured software RTT to compiled native core; PTY is not USB hardware. No motors/MCU/radio."
+}

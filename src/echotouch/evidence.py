@@ -24,6 +24,8 @@ def freeze_package(output):
         root / "phase12",
         root / "phase13",
         root / "phase14",
+        root / "phase15",
+        root / "configs/phase15",
         root / "configs/phase14",
         root / "configs/phase13",
         root / "deployment/phase13",
@@ -43,13 +45,20 @@ def freeze_package(output):
                 and p.suffix
                 in (".py", ".cpp", ".swift", ".txt", ".json", ".service", ".html", ".h")
             )
-    for directory in (root / "firmware/core", root / "firmware/phase9", root / "phase9"):
+    for directory in (
+        root / "firmware/core",
+        root / "firmware/phase9",
+        root / "firmware/phase15",
+        root / "phase9",
+    ):
         if directory.exists():
             paths.update(
                 p
                 for p in directory.rglob("*")
                 if p.is_file() and p.suffix in (".py", ".cpp", ".hpp", ".ino", ".json")
             )
+    if (root / "tests/test_phase15_wristband.py").exists():
+        paths.add(root / "tests/test_phase15_wristband.py")
     if (root / "tests/test_phase14_metrology.py").exists():
         paths.add(root / "tests/test_phase14_metrology.py")
     if (root / "pyproject.toml").exists():

@@ -155,7 +155,8 @@ class Packet:
 class Framer:
     """Bounded stream decoder. Call tick during silence; every error must lock output."""
 
-    def __init__(self):
+    def __init__(self, packet_type=Packet):
+        self.packet_type = packet_type
         self.buffer = bytearray()
         self.started_ms = None
 
@@ -171,7 +172,7 @@ class Framer:
             raw = bytes(self.buffer[:SIZE])
             del self.buffer[:SIZE]
             try:
-                packets.append(Packet.unpack(raw))
+                packets.append(self.packet_type.unpack(raw))
             except ValueError:
                 self.reset()
                 raise
@@ -196,7 +197,8 @@ def fragments(data):
 
 
 class BleFragments:
-    def __init__(self):
+    def __init__(self, packet_type=Packet):
+        self.packet_type = packet_type
         self.data = bytearray()
         self.next_index = 0
         self.started = None
@@ -220,7 +222,7 @@ class BleFragments:
         if self.next_index == 3:
             result = bytes(self.data)
             self.reset()
-            Packet.unpack(result)
+            self.packet_type.unpack(result)
             return result
         return None
 

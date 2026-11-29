@@ -1,0 +1,62 @@
+{
+  "fqbn": "Seeeduino:nrf52:xiaonRF52840Sense",
+  "core": "1.1.12",
+  "cli": "arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:56Z",
+  "scope": "Compile only. No upload/flash/radio/motor execution; ephemeral BLE PIN not provisioned.",
+  "cases": {
+    "usb_dry": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 56208 bytes (6%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 7588 bytes (3%) of dynamic memory, leaving 229980 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "3c4fade3ac39193d2750ec476b7cb97ed0f45815589fd4fe1f7d644421972811"
+    },
+    "ble_dry": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 132248 bytes (16%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 14524 bytes (6%) of dynamic memory, leaving 223044 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "bc67461360fe6b96e1710221cefd65f49549cbcd1afd38a7d054a342b580f82f"
+    },
+    "hal_no_actuation": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 56416 bytes (6%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 7584 bytes (3%) of dynamic memory, leaving 229984 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "80a9e2cd4e994deb533aa0b7f7740b168ad827aadfd88b9d2f600e5c1379a18f"
+    },
+    "storage_compile_only": {
+      "status": "PASS",
+      "exit": 0,
+      "size_lines": [
+        "Sketch uses 84152 bytes (10%) of program storage space. Maximum is 811008 bytes.",
+        "Global variables use 11936 bytes (5%) of dynamic memory, leaving 225632 bytes for local variables. Maximum is 237568 bytes."
+      ],
+      "log_sha256": "7d81289e05514bb2ba0a87bd4061e22379f1854cd20b5ab9a4a9ed11a5286038"
+    },
+    "unapproved_physical_must_fail": {
+      "status": "PASS",
+      "exit": 1,
+      "size_lines": [],
+      "log_sha256": "0834274d5560dac6aa4af693ec6cdde53fb0904c5fcd63c14376802a90407973",
+      "expected_error_found": true
+    }
+  },
+  "firmware_sources": {
+    "firmware/core/wrist.cpp": "4911937b15caa1467c051b70df25a4c5c62acad8e0fab639788a7223b13a364d",
+    "firmware/phase9/controller.hpp": "3d845287155106ae2d72359e029d66fc963db7cd2a02aa88f2793d5416231ea9",
+    "firmware/phase9/native.cpp": "bf018180d195f6f732fc89dec16e24753dd613274661c4fdf2f36dc9922e6be1",
+    "firmware/phase9/wearable/wearable.ino": "7afef0fec5d62b0d3228e9829dcb3966d997b688239c6398f70116ff40c7b532",
+    "firmware/phase9/wearable/config.hpp": "1bc69bc0fa3d37df5828d6310548e0b33921e9a9509ebb25eb0b69d24303dfc3",
+    "firmware/phase15/controller.hpp": "d1326d2ba622d894daedba99b3911730da8e7b930df74b65e6fba3dc71a3b4fc",
+    "firmware/phase15/native.cpp": "3b61e77efee66f243f452ef6be950115ce99323665d6d2a65fa3ad28860ae4b6",
+    "firmware/phase15/wearable/wearable.ino": "528752e1b2f2e863c4f16661cb7764374b57184efefa10c2a72e5281cab2f3d8",
+    "firmware/phase15/wearable/config.hpp": "3208e4c18a8fc63b3eb60306ab09f0ddc4bd49de60f5339fa0c4ef164f1b5068"
+  }
+}

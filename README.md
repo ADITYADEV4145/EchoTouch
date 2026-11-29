@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a removable cane-mounted sensing unit and a four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 12 adds release-wide verification, independent annotation/review tools, deployment checks and a controlled 10-method synthetic study. **452 local tests pass.** The gated scheduler still shows adverse miss/latency trade-offs; live calibrated depth and physical guidance remain blocked. [Phase 12 report](docs/phase12/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 15 adds independent-channel wristband firmware, USB/BLE bench tools and emergency/expiry checks. **548 software tests pass; four hardware tests remain skipped.** XIAO target compile checks pass, but no wrist MCU has been flashed or motor powered. Astra depth, physical calibration and navigation guidance remain blocked. [Phase 15 report](docs/phase15/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -92,6 +92,10 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **15 · Unified diagnostic runtime** | One config-selected coordinator, safety supervisor, bounded logging, end-to-end native ACK traces, fault scenarios and exact serialized replay | [Phase 10 report](docs/phase10/IMPLEMENTATION_REPORT.md) · [Run/reproduce](docs/phase10/REPRODUCE.md) |
 | **16 · Calibrated depth architecture** | Interchangeable adapters, strict units, clock pairing, calibration tools, robust association and temporal distance tests; explicit missing-depth behavior | [Phase 11 report](docs/phase11/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase11/DATASETS_AND_REPRODUCE.md) |
 | **17 · Experimental software release** | 116-entry acceptance matrix, strict/private runtime inputs and logs, manual annotation review, exact frozen study replay, component profiles and uninstalled deployment template | [Phase 12 report](docs/phase12/IMPLEMENTATION_REPORT.md) · [Reproduce](docs/phase12/REPRODUCE.md) |
+
+| **18 · Actual Astra driver investigation** | Exact ARM64/USB evidence and bounded native probe; SDK enumeration passes, device open still times out; no depth frames | [Phase 13 failed trial and next steps](docs/phase13/IMPLEMENTATION_REPORT.md) |
+| **19 · Cane-mounted metrology tools** | Traceable profile bundles, masked surface/error checks, intrinsic/stereo/mount/clock/range tools and analytic controls; physical dataset remains empty | [Phase 14 report](docs/phase14/IMPLEMENTATION_REPORT.md) |
+| **20 · Independent wearable channels** | v4 firmware, per-channel timelines/expiry, persistent emergency gate, five target build checks and native/PTY diagnostics; physical output remains unqualified | [Phase 15 report](docs/phase15/IMPLEMENTATION_REPORT.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -355,9 +359,9 @@ See [driver evidence and next steps](docs/phase13/IMPLEMENTATION_REPORT.md).
 
 ### Calibration and cane-mounted measurement
 
-The calibration software now includes hardware-bound profiles, surface measurements,
-clock and mount checks, and repeatable analysis tools. **509 tests pass; four hardware
-tests remain skipped.** Physical depth/calibration is still blocked, so these checks
+The Phase14 calibration milestone added hardware-bound profiles, surface measurements,
+clock and mount checks, and repeatable analysis tools. **Its test run passed509 tests,
+with four hardware skips.** Physical depth/calibration is still blocked, so these checks
 do not establish accuracy or enable cane guidance.
 
 | Completed in software | Next physical milestones |
@@ -368,3 +372,16 @@ do not establish accuracy or enable cane guidance.
 [Implementation and measured scope](docs/phase14/IMPLEMENTATION_REPORT.md) ·
 [Lab protocol](docs/phase14/HARDWARE_PROTOCOL.md) ·
 [Reproduce the software](docs/phase14/REPRODUCE.md)
+
+### Wristband firmware and bench tools
+
+Four channels now have independent pattern timing, amplitudes and command expiry.
+The new firmware includes stop, duty/watchdog and emergency-latch handling, with USB
+and optional secured BLE host tools. **548 software tests pass; four hardware tests
+remain skipped.** XIAO target builds pass; no board has been flashed or motor powered.
+
+The physical next steps are to confirm the MCU/four-driver inventory, review the
+independent cutoff and power circuit, then run explicitly approved off-body tests.
+[Implementation and evidence](docs/phase15/IMPLEMENTATION_REPORT.md) ·
+[BOM and wiring](docs/phase15/BOM_AND_ELECTRICAL.md) ·
+[Bring-up checklist](docs/phase15/BRINGUP_AND_VALIDATION.md)

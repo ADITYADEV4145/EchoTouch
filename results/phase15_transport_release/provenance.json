@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "git_commit": "b56a72902f64c685447bf13c633ba3fa5b67fb91",
+  "git_dirty": true,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "python": "3.14.3",
+  "source_digest": "bb39af567f31a23dc486be4b83eb4e53e4f3bd21865a8f26c5011d6df61e6065",
+  "scope": "Native/PTY status RTT only; no physical hardware/radio/motors",
+  "artifacts": {
+    "summary.json": "4d7c970e1385cb471cfb1a2e2dfb7423c81eaa4814cf5f99953c4d7248c17348",
+    "source_manifest.json": "bb39af567f31a23dc486be4b83eb4e53e4f3bd21865a8f26c5011d6df61e6065",
+    "source_snapshot.zip": "96600d064cccc8926518349367cc88373d652fe304d4c6208735f89342167c0e",
+    "pty_serial.csv": "bfbf538516ad52bdeeb41c816008d7eaf404c4626f12743f127a765b58f0c75f",
+    "native.csv": "95a653230e5f32b934902035cc0b3ebc6847ce583ee7047a7dcb8223baa7fe81"
+  }
+}

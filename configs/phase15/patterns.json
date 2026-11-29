@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "protocol": 4,
+  "perceptually_validated": false,
+  "patterns": [
+    {
+      "id": 1,
+      "name": "left",
+      "default_mask": 1,
+      "maximum_duration_ms": 150,
+      "cooldown_ms": 200,
+      "meaning": "hazard_candidate",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    },
+    {
+      "id": 2,
+      "name": "right",
+      "default_mask": 8,
+      "maximum_duration_ms": 150,
+      "cooldown_ms": 200,
+      "meaning": "hazard_candidate",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    },
+    {
+      "id": 3,
+      "name": "front_center",
+      "default_mask": 6,
+      "maximum_duration_ms": 150,
+      "cooldown_ms": 200,
+      "meaning": "hazard_candidate",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    },
+    {
+      "id": 4,
+      "name": "priority_attention",
+      "default_mask": 15,
+      "maximum_duration_ms": 240,
+      "cooldown_ms": 200,
+      "meaning": "hazard_candidate",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    },
+    {
+      "id": 5,
+      "name": "guidance_unavailable",
+      "default_mask": 15,
+      "maximum_duration_ms": 200,
+      "cooldown_ms": 200,
+      "meaning": "status",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    },
+    {
+      "id": 6,
+      "name": "system_ready",
+      "default_mask": 6,
+      "maximum_duration_ms": 120,
+      "cooldown_ms": 200,
+      "meaning": "status",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    },
+    {
+      "id": 7,
+      "name": "requested_status",
+      "default_mask": 15,
+      "maximum_duration_ms": 40,
+      "cooldown_ms": 200,
+      "meaning": "status",
+      "amplitude_units": "RTP register counts,1..102; not calibrated strength"
+    }
+  ],
+  "limits": {
+    "continuous_ms": 150,
+    "aggregate_on_ms": 400,
+    "duty_window_ms": 1000,
+    "source_lease_ms": 250,
+    "active_tick_gap_ms": 20,
+    "receive_fragment_ms": 50
+  },
+  "physical_profile": null
+}

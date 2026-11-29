@@ -193,3 +193,11 @@ unknown. Public zero/tiny plane residuals are numerical correctness only. Within
 is not sensor accuracy or temporal repeatability. Conditional bounds require independently
 justified components. Session bootstrap needs real independence, not renamed recordings.
 Surface estimator is not enabled in the production runtime; no moving-cane guidance.
+
+Phase15 source/compile/native/PTY work does not establish a physical wearable. XIAO/
+four-driver inventory, independent cutoff/back-power design, battery/power-path and
+actual assembly remain unconfirmed. Real radio security/delivery, flash persistence,
+I²C stall cutoff latency, vibration onset/current/thermal/comfort/accessibility remain
+unmeasured. RTP counts and candidate pattern names are not calibrated strength or
+perceptually validated directions. Only bench permission exists; real hazard routing
+and moving-cane guidance remain disabled.

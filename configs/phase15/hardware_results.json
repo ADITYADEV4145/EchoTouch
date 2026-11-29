@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "status": "NOT_TESTED",
+  "physical_trials": 0,
+  "ack_latency_ms": null,
+  "vibration_latency_ms": null,
+  "packet_loss": null,
+  "reconnection_ms": null,
+  "motor_voltage_V": null,
+  "motor_current_A": null,
+  "power_W": null,
+  "shutdown_ms": null,
+  "battery_runtime_h": null,
+  "emergency_powercut_persistence": null,
+  "electrical_review": "BLOCKED_CUTOFF_AND_INVENTORY",
+  "hardware_revision": null
+}

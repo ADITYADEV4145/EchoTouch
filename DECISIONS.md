@@ -199,3 +199,12 @@ conditional bounds rather than translating heuristic confidence/RMS/MAD into pro
 No live qualification flag or automatic clock/calibration installation. A shifted mount
 requires explicit reset/review. Cane frame requires a surveyed fixture, never assumed
 gravity or ego-motion. Actual missing depth blocks physical acceptance, not offline tools.
+
+## Phase15 — separate wearable protocol, preserve physical gates
+
+Use v4 for changed independent-channel/cancel/status/persistence semantics rather than
+silently modifying v3. Reuse default-safe Host/Framer/link interfaces. All real output
+requires a reviewed independent fail-off circuit/profile; do not assume PID2305 INT is
+EN. Emergency has no remote clear; consume a one-boot local bench token before output
+permission. Compile/source checks and software callbacks cannot qualify power-loss or
+cutoff hardware. ACK acknowledges receipt only; physical measurements remain null.

@@ -21,8 +21,16 @@ from echotouch.wearable.protocol import Framer, Op
 from echotouch.wearable.transport import Client, NativeLink, SerialLink
 
 
-async def measure(kind, output):
-    core = NativeController(output / "core.so")
+async def measure(
+    kind,
+    output,
+    *,
+    core_factory=NativeController,
+    serial_factory=SerialLink,
+    host_factory=Host,
+    framer_factory=Framer,
+):
+    core = core_factory(output / "core.so")
     master = slave = None
     device_task = None
     rows = []
@@ -31,11 +39,11 @@ async def measure(kind, output):
     else:
         master, slave = pty.openpty()
         os.set_blocking(master, False)
-        link = SerialLink(os.ttyname(slave))
+        link = serial_factory(os.ttyname(slave))
         origin = time.monotonic()
 
         async def device():
-            framer = Framer()
+            framer = framer_factory()
             tick = 1000
             while True:
                 now = 1000 + int((time.monotonic() - origin) * 1000)
@@ -55,7 +63,7 @@ async def measure(kind, output):
                 await asyncio.sleep(0.001)
 
         device_task = asyncio.create_task(device())
-    client = Client(link, Host(expected_device=123))
+    client = Client(link, host_factory(expected_device=123))
     try:
         await client.open()
         # No enable/start needed for latency measurements.
