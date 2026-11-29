@@ -1,0 +1,12 @@
+{
+  "formal_certification": false,
+  "native_cases": 6,
+  "participant_trials": 0,
+  "physical_trials": 0,
+  "release_runs": 4,
+  "schema": 1,
+  "scope": "software safety behavior, not hardware acceptance",
+  "source_sha256": "3162bc9401e523c4ea6d0e02bf2a9c3a63dd5ce6c1916996dd1e5d257dddd641",
+  "status": "PASS",
+  "supervisor_cases": 503
+}

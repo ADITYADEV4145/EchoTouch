@@ -623,3 +623,21 @@ recorded/native/historical regressions pass. No hardware, recruitment, office co
 or human data. Scoped software demonstration GO; all five physical/institutional/
 participant gates NO-GO. No formal certification, clearance or efficacy claim. Details:
 docs/phase19/IMPLEMENTATION_REPORT.md and results/phase19_assurance/GO_NO_GO.md.
+
+## Phase20 — master integration audit and software hygiene
+
+Audited23 handoff/acceptance documents and history;29-subsystem A–G traceability,
+remaining-work register, physical checklist, research plan, test summary, next read-only
+lab commands and explicit readiness decision. None of seven physical/research tracks
+is complete. Current read-only ADB lists0 targets; Mac USB inventory empty. Historical
+privileged Astra depth open FAIL retained; no new physical/participant trial.
+Modernized SHA-pinned CI/explicit deployment Python/least privilege/triggers/timeouts;
+added bounded host sanitizer+negative control, service contract/Linux structural check,
+300s actual-wall lifecycle resource screen and structured fault receipts. Existing
+algorithms/results untouched. Full689 pass/4 hardware skips; Ruff/format/lock/dependencies,
+1170 historical comparisons/936 rows,2400-run frozen replay,40-frame/17-fault native
+integration,30 recorded pairs and503/6/4 release checks pass. Five pinned target compile
+cases pass;51 unactivated software sessions in300s,7MiB RSS growth/0 FD growth. macOS
+ASan binaries incl negative control time out even unrestricted: INCOMPLETE, not PASS.
+Linux CI/service syntax outcome recorded separately. Physical/participant NO-GO remains.
+See docs/phase20/IMPLEMENTATION_REPORT.md.

@@ -1,0 +1,65 @@
+{
+  "scope": "Bounded host ASan/UBSan checks; vendor SDK and physical HAL are excluded.",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "checks": [
+    {
+      "check": "v3",
+      "status": "INCOMPLETE",
+      "exit_code": null,
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined",
+        "deployment/phase12/native_sanitizer.cpp",
+        "-o",
+        "results/local/phase20-asan/v3"
+      ],
+      "negative_control": false
+    },
+    {
+      "check": "v4",
+      "status": "INCOMPLETE",
+      "exit_code": null,
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined",
+        "deployment/phase20_sanitizer.cpp",
+        "-o",
+        "results/local/phase20-asan/v4"
+      ],
+      "negative_control": false
+    },
+    {
+      "check": "negative",
+      "status": "INCOMPLETE",
+      "exit_code": null,
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined",
+        "results/local/phase20-asan/negative.cpp",
+        "-o",
+        "results/local/phase20-asan/negative"
+      ],
+      "negative_control": true
+    }
+  ],
+  "status": "INCOMPLETE",
+  "excluded": [
+    "vendor SDK binaries",
+    "camera acquisition",
+    "MCU target HAL",
+    "physical actuation",
+    "all-path memory safety proof"
+  ]
+}

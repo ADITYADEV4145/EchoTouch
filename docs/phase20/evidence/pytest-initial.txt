@@ -1,0 +1,17 @@
+........................s................................s.............. [ 10%]
+........................................................................ [ 20%]
+........................................................................ [ 31%]
+........................................................................ [ 41%]
+........................................................................ [ 52%]
+................................................................ss...... [ 62%]
+....................s................................................... [ 73%]
+........................................................................ [ 83%]
+........................................................................ [ 94%]
+.........................................                                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_phase10_hardware.py:21: requires explicit runtime/camera opt-in and exact Astra on Linux
+SKIPPED [1] tests/test_phase10_runtime.py:291: loopback bind denied by sandbox; run explicit local-network check
+SKIPPED [1] tests/test_phase6_hardware.py:21: requires explicit ECHOTOUCH_TEST_CAMERA=1 and exact Astra UVC on Linux
+SKIPPED [1] tests/test_phase6_hardware.py:35: requires explicit ECHOTOUCH_TEST_CAMERA=1 and exact Astra UVC on Linux
+SKIPPED [1] tests/test_phase7_hardware.py:26: requires explicit camera/model hardware opt-in on Linux
+684 passed, 5 skipped in 98.19s (0:01:38)

@@ -1,0 +1,18 @@
+{
+  "scope": "Actual wall-clock lifecycle endurance of the existing synthetic Coordinator.\n\nNot a paced continuous sensor run, MCU run, power test, or physical endurance test.\n",
+  "elapsed_s": 300.00024179101456,
+  "sessions": 51,
+  "physical_output": false,
+  "assessment": {
+    "status": "PASS",
+    "post_warmup_rss_growth_bytes": 7340032,
+    "post_warmup_fd_growth": 0,
+    "thresholds": {
+      "rss_growth_bytes": 33554432,
+      "rss_max_bytes": 536870912,
+      "fd_growth": 8,
+      "min_elapsed_s": 300
+    },
+    "interpretation": "bounded lifecycle regression screen, not proof of no leaks"
+  }
+}

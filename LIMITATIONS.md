@@ -234,3 +234,11 @@ BLE, power/thermal/mount/cable/endurance or human comprehension. Native outputs 
 callbacks; supervisor matrix assumes revoked operator, Coordinator verified separately.
 All participant materials are drafts with institution/PI/data/compensation/exposure TBD.
 No new hardware or human trial, office contact, certification or approval was performed.
+
+Phase20 fresh audit: no connected ADB target or exposed Mac USB inventory; current
+installed deployment/firmware cannot be verified. macOS ASan positive/negative-control
+executables time out; Linux verification is separately reported.300s repeated synthetic/
+native lifecycles bound only own-process resource regression, not continuous sensor,
+worker/system memory, physical power/thermal/endurance or leak freedom. Service contract/
+syntax checks do not establish target executable/device/library/output permissions.
+Full remaining-work register and physical/research NO-GO: docs/phase20/MASTER_STATUS.md.

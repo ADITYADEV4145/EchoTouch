@@ -240,3 +240,12 @@ Separate software implementation/tests from physical evidence and formal review.
 TBD institution/office/PI stays explicit; no self-exemption or participant execution.
 Use29 capability rows,18 unquantified physical risk modes,17 unperformed bench cards
 and five distinct NO-GO gates. Hashes are provenance/integrity, not approval.
+
+## Phase20: audit hygiene does not promote physical acceptance
+
+Use the existing runtime/controller/research paths, adding bounded sanitizer/service/
+lifecycle audit tools only. Immutable official Node24 CI actions retain uv0.10.2 and
+uv.lock. Linux unit syntax uses a declared executable fixture, never claims deployment.
+Five-minute unactivated synthetic lifecycle screening has explicit resource thresholds
+and cannot stand in for continuous sensor/whole-assembly endurance. Historical failed
+depth and adverse gated-scheduler findings remain release blockers for the relevant claims.

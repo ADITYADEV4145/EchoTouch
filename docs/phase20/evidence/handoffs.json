@@ -1,0 +1,117 @@
+[
+  {
+    "path": "docs/PHASE0_ACCEPTANCE.md",
+    "bytes": 1881,
+    "sha256": "479239a478a5ad69acae00f78ed51fd895b972a3947c7f987000ed8a9fbc08c7"
+  },
+  {
+    "path": "docs/RESEARCH_ENGINE_ACCEPTANCE.md",
+    "bytes": 2661,
+    "sha256": "d5ef1187f6fddec0e91bf6a7898b56a4227923df3bc1506fc2a5c92df6b75b1c"
+  },
+  {
+    "path": "docs/phase10/IMPLEMENTATION_REPORT.md",
+    "bytes": 9117,
+    "sha256": "50ef3dabbd0a8dba9be28ee88825511b6add8c993d26cda26b807e4b64323f24"
+  },
+  {
+    "path": "docs/phase11/IMPLEMENTATION_REPORT.md",
+    "bytes": 5580,
+    "sha256": "6081aecd63606541ee1678817284a2cae802db3a9730f4cf80e19de7230c31df"
+  },
+  {
+    "path": "docs/phase12/IMPLEMENTATION_REPORT.md",
+    "bytes": 9405,
+    "sha256": "8c64220215be60c3d9eba947727758a21eb1c6fb9679be340381b0db33c80b01"
+  },
+  {
+    "path": "docs/phase13/IMPLEMENTATION_REPORT.md",
+    "bytes": 4205,
+    "sha256": "9a9d7cae6be3e99e4b38c4131dfb9788760877264fd565d50d4b1007e597cc07"
+  },
+  {
+    "path": "docs/phase14/IMPLEMENTATION_REPORT.md",
+    "bytes": 5287,
+    "sha256": "1c3eea4e225372a0038d0eec037b6c6c4fd0444f04b64beebef4239636ca1b4a"
+  },
+  {
+    "path": "docs/phase15/IMPLEMENTATION_REPORT.md",
+    "bytes": 6008,
+    "sha256": "7d6ff759d2ccf71cde5aa32677d6c46c755babc7a8f97b5c6534b28776873ad4"
+  },
+  {
+    "path": "docs/phase16/HARDWARE_ACCEPTANCE.md",
+    "bytes": 3368,
+    "sha256": "f1a14dfb6f087a0b26a16c64af2c4d9a6a40e2ac7818061cc89957cb75bcba52"
+  },
+  {
+    "path": "docs/phase16/IMPLEMENTATION_REPORT.md",
+    "bytes": 6415,
+    "sha256": "9821bc541dafec7a6b60fcb2581ef62cdb425e08c33a39f8915489efb40d78f1"
+  },
+  {
+    "path": "docs/phase17/IMPLEMENTATION_REPORT.md",
+    "bytes": 6440,
+    "sha256": "12f29fe6ba76ee76a44668ffa523819f6c548fc286139a43bf8cdf73fb53eed3"
+  },
+  {
+    "path": "docs/phase18/IMPLEMENTATION_REPORT.md",
+    "bytes": 6938,
+    "sha256": "e980e9a72019ad90282cd5c47a988e6a6b9714237ea00fbab36f28b9022d2e5d"
+  },
+  {
+    "path": "docs/phase19/IMPLEMENTATION_REPORT.md",
+    "bytes": 6414,
+    "sha256": "e4432d87d19521a47f7e14353af42b459c376584ad2dcb2c5fe7fe919fa03405"
+  },
+  {
+    "path": "docs/phase2/PHASE2A_REPORT.md",
+    "bytes": 6424,
+    "sha256": "2a2d2cc1000f24aeff2721b29adae7e37fad75db7ad91e95b05bf263b8cf9a7a"
+  },
+  {
+    "path": "docs/phase3/IMPLEMENTATION_REPORT.md",
+    "bytes": 10486,
+    "sha256": "a6464fd21c25770d08900583f2b06dce8ddcde99cfd10572a5647d9a9aacc7e4"
+  },
+  {
+    "path": "docs/phase4/ACCEPTANCE.md",
+    "bytes": 2300,
+    "sha256": "f9c42bb9bae00b8fc2957a0ebef550d81ffd0d276c3e33eaad9a7576f6dfca1f"
+  },
+  {
+    "path": "docs/phase4/IMPLEMENTATION_REPORT.md",
+    "bytes": 15657,
+    "sha256": "38a009a9dcc28fa4ef4abb6ed9464ab3c582f730e8de480a64b7ca36d1c8b6d2"
+  },
+  {
+    "path": "docs/phase5/ACCEPTANCE.md",
+    "bytes": 2726,
+    "sha256": "d4b073fabc8a34f98deb16fd6d4e2a0548139870087b27eb4ba9a44506b32a06"
+  },
+  {
+    "path": "docs/phase5/SOFTWARE_HANDOFF.md",
+    "bytes": 5823,
+    "sha256": "0f37c721564df4f02e404a1620235d211de37ebcf3ae410dffde604c32f244ed"
+  },
+  {
+    "path": "docs/phase6/IMPLEMENTATION_REPORT.md",
+    "bytes": 14070,
+    "sha256": "78e9680ebce57e5374318acc667b20f5dc6fdf3ba859a8e2eb2c786afbd8e11e"
+  },
+  {
+    "path": "docs/phase7/IMPLEMENTATION_REPORT.md",
+    "bytes": 17767,
+    "sha256": "5f834237f0ac031c814e681e7708d851dfa51fd932b2436d7684235416912f96"
+  },
+  {
+    "path": "docs/phase8/IMPLEMENTATION_REPORT.md",
+    "bytes": 8662,
+    "sha256": "f1f3fddca2faebbbd69ff9c92ef0d547a19e46215982ebab112b47393b1ef314"
+  },
+  {
+    "path": "docs/phase9/IMPLEMENTATION_REPORT.md",
+    "bytes": 8837,
+    "sha256": "9af7207e18135e857609952da6963f110d43beea38587ed4fd97aac165d0a16d"
+  }
+]

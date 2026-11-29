@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a camera near the white-cane handle, a separately carried VENTUNO Q enclosure and a wireless four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 19 prepares an evidence-bound research release, fault checks and accessible study drafts. **685 software tests pass; four hardware tests remain skipped.** Scoped software demonstrations are supported; all five physical, institutional and participant gates are **NO-GO**. Institution and investigator remain TBD. [Release audit and next steps](docs/phase19/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 20 audits all seven hardware/research integration tracks. **689 software tests pass; four hardware tests remain skipped.** A five-minute software lifecycle screen and five firmware compile checks pass. Genuine depth capture, physical calibration, wristband actuation and integrated hardware qualification remain open. [Master status, evidence and remaining work](docs/phase20/MASTER_STATUS.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 

@@ -1,0 +1,25 @@
+b8540e8 Prepare scoped research release and explicit physical no-go review
+5de8f6a Publish frozen-protocol experiments with adverse gating and calibration findings
+f94512b Add independent annotation and frozen-input research evaluation tools
+9a5fad8 Freeze Phase 18 evaluation protocol before new heldout experiments
+eb703f3 Add physical reliability protocols and supervised diagnostic health
+cec7b09 Integrate supervised runtime and publish scoped Phase 16 software evidence
+bade438 Implement independent wristband channels and guarded bench firmware
+b56a729 Add traceable RGB-D metrology and cane calibration workflows
+93b9314 Investigate Astra ARM64 open failure with bounded diagnostic evidence
+9a05f13 Record verified Python matrix results and retain inherited CI failure
+e840c24 Fix CI history checkout and enforce actual Python matrix versions
+b2739d2 Complete Phase 12 verification and patch Pillow security advisories
+d7ef0b4 Implement Phase 11 modular depth calibration and offline fusion
+d1b3189 Unify diagnostic runtime with safety supervision and traced native delivery
+48c2895 Correct Phase 9 timing transcription against measured results
+6b4077e Implement gated wearable protocol and compile-tested XIAO firmware
+40a5777 Add bounded hazard evidence and evaluate virtual alert trade-offs
+2a8505f Implement and validate Phase 7 RGB perception and inference isolation
+7c6a9fe Implement and validate Phase 6 live Astra RGB pipeline on edge board
+4a7ebd2 Add editable Infer-X update with cane-mounted compute concept
+bc6e599 Refresh research README with evidence milestones and minimal visual identity
+9fa04fc Verify Phase 5 inventory evidence and prepare staged lab bring-up
+d9b1906 Complete Astra Pro and UNO Q software integration with reproducible evidence
+97ef7f9 Add calibrated RGB-D box geometry and conservative tracking increment
+1690db3 Fix audited motion depth health and ACK correctness gaps
