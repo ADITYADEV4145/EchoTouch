@@ -1,0 +1,4089 @@
+{
+  "real_records": 0,
+  "records": [
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-stationary-186000",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c4ca0423afcb5e75685be792ee4acd278b8dc35bbd61275f0dbebe0cd4b84540",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-approaching-186000",
+      "label_sha256": "8a66c47dda335b88ba91d5e547b1dea34da2544ea2abe6155f6c44297ae35d0f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ef67a5de5b47af1f35757eee03fd0fa7b537c4f03629e1c6e34b757d731e3fea",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-crossing-186000",
+      "label_sha256": "7b5909232e8134fa785f67ba0e859a7929d5207fa25ecc04559df498352a7fcd",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b4b1317b94b5e0f54c7424e9d448e05fadd83c57db5dbecff2b58e18f740acba",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-crowded-186000",
+      "label_sha256": "8a66c47dda335b88ba91d5e547b1dea34da2544ea2abe6155f6c44297ae35d0f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5733e4e7b544511db4fe36ef11de611b7a886341860c447cfcb2db24c9059269",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-sparse-186000",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "070d63e7d8b1bbe3617730234c4d4d342f9ca196231f12971dfc0bb395628b9a",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-poor_depth-186000",
+      "label_sha256": "8a66c47dda335b88ba91d5e547b1dea34da2544ea2abe6155f6c44297ae35d0f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0251f5fd9a85585f3ba684b50cb5281d0629499259076f08ae389667d0cf5d16",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-partial_occlusion-186000",
+      "label_sha256": "8a66c47dda335b88ba91d5e547b1dea34da2544ea2abe6155f6c44297ae35d0f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5b3f5e3d5f995fc8cdffb1cce3bbc8b1f509ef6d2c66945c7bad4a9217c6eac3",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-intermittent-186000",
+      "label_sha256": "8a66c47dda335b88ba91d5e547b1dea34da2544ea2abe6155f6c44297ae35d0f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "58655e5205b480230da52673a87b3b22f6daa0fc903d4ae00b91621c3992b0c6",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-camera_motion-186000",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "be0adfa1e7516f38bc47ea62b953b7cea7a4b56079d38f190f861ba0507df902",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186000"
+      ],
+      "hardware_id": null,
+      "id": "development-sensor_failure-186000",
+      "label_sha256": "8a66c47dda335b88ba91d5e547b1dea34da2544ea2abe6155f6c44297ae35d0f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0e31657d3a30eafafe95c05192d7e358bf868576eac614f2e6249638278a09c8",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-stationary-186001",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9999f137ba6d592b7ee90d2dafcfaedaa6999c2f14e14a4ebad6d4b8376f7450",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-approaching-186001",
+      "label_sha256": "9a56589387425eb4d12ff4232362fa12f43b5edf3a450ac5d09bf35036fffbf5",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "638148bb2e00c024b178c5373834b62fd5a230e8f1441fc45893481e5f60c8cd",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-crossing-186001",
+      "label_sha256": "0d4e093bf4d45cc6d62da16492a1934686b00959c4e13e39759388c2d61d9594",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "afe9ea3fe0dd8363ffc4a281267680384e964de6376fc1d58be2cb212ecf542f",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-crowded-186001",
+      "label_sha256": "9a56589387425eb4d12ff4232362fa12f43b5edf3a450ac5d09bf35036fffbf5",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "62598c43ad173119adbe164587010a93a44fa5488bb45d3b1f10ce8789c8e690",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-sparse-186001",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f7c3036e1ecdca4ea4e2abfb356d96271ca6a21b7e7b8e8d8a852cc50e91f6bf",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-poor_depth-186001",
+      "label_sha256": "9a56589387425eb4d12ff4232362fa12f43b5edf3a450ac5d09bf35036fffbf5",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "16b0bbe09c58fc33b534cb6eebcbceb456015b84a4726f645b64f17d4daba1ef",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-partial_occlusion-186001",
+      "label_sha256": "9a56589387425eb4d12ff4232362fa12f43b5edf3a450ac5d09bf35036fffbf5",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c4e67222eb1b67a4172469390a08a8b64f8afc6faed7a526cf7a505df82a0bff",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-intermittent-186001",
+      "label_sha256": "9a56589387425eb4d12ff4232362fa12f43b5edf3a450ac5d09bf35036fffbf5",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "76bd47b376f78ca073616494bead6837a54a23bad93ac2d3acb65f547cccb6f9",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-camera_motion-186001",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "3721c37800653d8473a7a1bc72ec14df231e76150db261474922741b9ec22303",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:186001"
+      ],
+      "hardware_id": null,
+      "id": "development-sensor_failure-186001",
+      "label_sha256": "9a56589387425eb4d12ff4232362fa12f43b5edf3a450ac5d09bf35036fffbf5",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "79f0b8b4fa6c9d359954e3c7faf8f5972fbca7eb61050d6bdce79c6bd7203ee8",
+      "split": "development",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-stationary-187000",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c54af4e211982bf4f84911432c61c88da451bab3b0e3788e3d41ec4022bbf06a",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-approaching-187000",
+      "label_sha256": "70ca52acfd6f9cff28912eee9a0e937ee762cbac3c5969656522001457d1f12f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "be28560be2a0b3902f21c10ae9e14da27b91415c0aa599396a4140105dc289e3",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-crossing-187000",
+      "label_sha256": "5a4b2e8b31f118fead352771541c1b658bc7771e7c50fefd23d10b7ab2b2a82e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c07510f5aa33fba0a0d568a3fb5ac7e3d12b92bb0d7dba578a7e786d63176ec2",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-crowded-187000",
+      "label_sha256": "70ca52acfd6f9cff28912eee9a0e937ee762cbac3c5969656522001457d1f12f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e3434388f145902652fdac97aa5269544818beaed18b0f7defdafcad472b8fdb",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-sparse-187000",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5904c13621b9a7bdd2ac7d3a6616231fe534f133bafe78e0271cadb8d17c45d7",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-poor_depth-187000",
+      "label_sha256": "70ca52acfd6f9cff28912eee9a0e937ee762cbac3c5969656522001457d1f12f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a192edaf2367e1daa3f663875141b104a237177b31c73e159e5a6c7e011f53e3",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-partial_occlusion-187000",
+      "label_sha256": "70ca52acfd6f9cff28912eee9a0e937ee762cbac3c5969656522001457d1f12f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "308ccae4703c9b0cd4438670a281ada44bb7849df77d41494f47f3cb53897b98",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-intermittent-187000",
+      "label_sha256": "70ca52acfd6f9cff28912eee9a0e937ee762cbac3c5969656522001457d1f12f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "766fa30e3ee7cbd6349677b22660d5b5b55d7e6e8cff5c15131300ce9015ba7c",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-camera_motion-187000",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "fc32083cc43b7843ab124f0f5736ea2c5544a96fc0f5a13731367f782eda37fb",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187000"
+      ],
+      "hardware_id": null,
+      "id": "validation-sensor_failure-187000",
+      "label_sha256": "70ca52acfd6f9cff28912eee9a0e937ee762cbac3c5969656522001457d1f12f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "3d0d71edeb42291579abe5ad85894c43d1c383fcd97c754f93d844d2c95998a4",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-stationary-187001",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e7d783c7780e4c12caef2d11ae362726df4aa61f60803f35c0acd3333ffcc6c1",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-approaching-187001",
+      "label_sha256": "393ef7a0d84c6311b2d7a99a5a985f57abdde0d2ad58cf5b1963c2baedb44260",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8a8558dadc35d9af033b3ff2409ccd8a6c0bcf141507cccbbc35242f0e47b9e7",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-crossing-187001",
+      "label_sha256": "5b80bcc1f27cecd262ba7d0679efe28f978d6a0c0b6c66656fd59ded46d266c1",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b8326ebfb255dde3a1f12061ba9aac5a48186bf1540d5b8d21da4691160eb409",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-crowded-187001",
+      "label_sha256": "393ef7a0d84c6311b2d7a99a5a985f57abdde0d2ad58cf5b1963c2baedb44260",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "82942a3bf9f11f9883d4ec9b74a687872d2f1c557e353824e90d2038f2b8e5fe",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-sparse-187001",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "92fb1cca6387d9d9e5c9b91aa5914e4811efe79f9e118769d1c1b7f95a6781d8",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-poor_depth-187001",
+      "label_sha256": "393ef7a0d84c6311b2d7a99a5a985f57abdde0d2ad58cf5b1963c2baedb44260",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c0a08023900e6748ae73646205bfaa3ae97ddeb6f8f760d24bf545c0e4ea1e39",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-partial_occlusion-187001",
+      "label_sha256": "393ef7a0d84c6311b2d7a99a5a985f57abdde0d2ad58cf5b1963c2baedb44260",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e2efd2f31a3bd408f60ed022cd03ba6b4c93feae43e95082860710f12e350dc4",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-intermittent-187001",
+      "label_sha256": "393ef7a0d84c6311b2d7a99a5a985f57abdde0d2ad58cf5b1963c2baedb44260",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f543875ecad1247af095a54a45315a4edd6baa186ec23c91fb2adf10288a4717",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-camera_motion-187001",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "1464e8fbdfb8951b9e9bb1f761f346731c2cdaea677709c6023eafff348d0c0d",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:187001"
+      ],
+      "hardware_id": null,
+      "id": "validation-sensor_failure-187001",
+      "label_sha256": "393ef7a0d84c6311b2d7a99a5a985f57abdde0d2ad58cf5b1963c2baedb44260",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "66eaea19481ede015c7116531a6824c6ab20781957b7dd736302a7804d32015d",
+      "split": "validation",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188000",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "444866dade7b4740ae0dbd9d9fb2f641c7c2c44cae97405739b2c5df6eafc66f",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188000",
+      "label_sha256": "ea8471cd7be5992e2a280d2f5e84b6461872bd84b36b93934a45cb15d8bb4be3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e1ffe1c246e2b1ebe4018fb62a9af54b5ee82c659701c057620044d0afe9492a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188000",
+      "label_sha256": "20fdccb2d5fb6065543d7e2ada40e5adee0f86e0897c76463961819c2303bb84",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5dfea46778ac6f93f2a20cda8c3f88b5950d3a71b9b3d3820ac08791df18f308",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188000",
+      "label_sha256": "ea8471cd7be5992e2a280d2f5e84b6461872bd84b36b93934a45cb15d8bb4be3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "97784a6df78b75902e9fb4855659bf0dc8f8550095e16d1e2fb0d9e95683784e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188000",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c4ab9c9dd39f037fc6ffefe5fb74c239c7dc94e7fba18a342a46d9e8d13e1816",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188000",
+      "label_sha256": "ea8471cd7be5992e2a280d2f5e84b6461872bd84b36b93934a45cb15d8bb4be3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "00089e3f56bd65aee5f8c37764bc22cbe147c0a4a6f1ff52adb2a90d6d7766bf",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188000",
+      "label_sha256": "ea8471cd7be5992e2a280d2f5e84b6461872bd84b36b93934a45cb15d8bb4be3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b79154531664b27153441e0e536d4a8841d6e15c2e82948a5bc3b1e52c5aacff",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188000",
+      "label_sha256": "ea8471cd7be5992e2a280d2f5e84b6461872bd84b36b93934a45cb15d8bb4be3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5a6929bb1c7673c3b6c6467ff8b93a2e17b3b6a0706d359920f10caeebed7d27",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188000",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5454ea808ea63d28e3e71710a0a6e090ab85f424a4eb079ba79838be2b4a9e4b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188000"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188000",
+      "label_sha256": "ea8471cd7be5992e2a280d2f5e84b6461872bd84b36b93934a45cb15d8bb4be3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9b3c5390d613823d2db20b3bf7446cca8e833cde51c1fcbaa79a392efc8fa731",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188001",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a6fbf3e36f497ccb67eff2d96081455bb9c19cf06ea2e3f6f1a9200fe99e1db4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188001",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b32a7e2452e8f0a0555692987ec679f0de3b096152f7d665b86c15a6364955b9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188001",
+      "label_sha256": "01383a6ae580c3a21577d9fcda3f24b7ac0ad54d4ee92b731e656c29ef466f74",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e683b04ae6a5eb3349d64eb465c49971707e631f28b05ffc296cef09fc1e7e28",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188001",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ad346323b2d302e27e11c8aa1e1ce40a94de55132889c8124d465502b8414a92",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188001",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "3b338ca9ed93cb9f3c73616fa353282586fa1f060a27495a93a29c40bf7823cc",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188001",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7660e8543afeae87bdc45a6ead5aea06c816059cb395ce0837b45a372c3d99df",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188001",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4445c3bad62c721eab65fbb0032b9be912277b866ff575e63c8c4ac7bc79d7ad",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188001",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c84be53940de358045f143abcf83bded00da389b22569fde5bc0c81fd709c2e8",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188001",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "83fa90b5edb614a7a7ff03a56b775c83dafc403d980df960ea16ae7f55130705",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188001"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188001",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "88bff44f306392e78fc28801649966e3cad1d6cf3bcf8642bee6300aa7acb36c",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188002",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "fb490a6439f3c5b8193024df402d03762cea9bf6721a3f8cc79606f72da25147",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188002",
+      "label_sha256": "7ce88223cc55e6911c6643ef4607d6998abcf1cc06e9a6202d6c6d052cc80fd7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "40ce61cdcef25f3702c5680a4b904e9165c876b96cf0976521506796e6e1c49b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188002",
+      "label_sha256": "ea868504475f5ab3d122d33b1b82819fa3cb7b56b4498ee5b5bfa9f5ea16229e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9b505deaa534cf12b24c6d6e5adb53d19160802626bfb20ab6bdb113607d72e1",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188002",
+      "label_sha256": "7ce88223cc55e6911c6643ef4607d6998abcf1cc06e9a6202d6c6d052cc80fd7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8248904f4c4b3927a8736bfa544122d1f80bf4e23b9611809e805d046614c5fc",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188002",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "cc881233a8fe26e969c955f42c7a7f43beeb13e9d250b6f47be01003078c58e0",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188002",
+      "label_sha256": "7ce88223cc55e6911c6643ef4607d6998abcf1cc06e9a6202d6c6d052cc80fd7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7f1a5ca60777b94d4c2929d8931c6906908e5800519b3ec0d58fe6b0286b227f",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188002",
+      "label_sha256": "7ce88223cc55e6911c6643ef4607d6998abcf1cc06e9a6202d6c6d052cc80fd7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "87f971694038430dee85d25a372f37fbfbbcb1cf1195722edd95782b73b584ba",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188002",
+      "label_sha256": "7ce88223cc55e6911c6643ef4607d6998abcf1cc06e9a6202d6c6d052cc80fd7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "51219f2020d25c7cc267170dacb0aedb00e0627a9aafd06309fb51a7509f0337",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188002",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0a0c9598a128e1e57fc0f3afc0ab5315ebecd5818b539eb802d606473181c6f0",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188002"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188002",
+      "label_sha256": "7ce88223cc55e6911c6643ef4607d6998abcf1cc06e9a6202d6c6d052cc80fd7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4e53eed33de65c303a00a6cfe443d3a2c27593a90f39d713b386f43c77540349",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188003",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7c2073f2315cef27260af51351a799a1251c6a42c04293c603af8197b39653f7",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188003",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0ef32f85f3975e7c3c50a1dbc6aae4c953dde4c85404f786eaeb199d5aa724a7",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188003",
+      "label_sha256": "d7e775e9caab0cb4995f77c28c0e2a942801e97fff2dafdffd8d0ea5541dcccf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "83ed83db6b4f57974f85073539f444369fcc9b70905994c9b64a76a3619c9152",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188003",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f52c5ddce86a18f6f4a2fcac5b0b96da46421e1afcc2196249263274f971f0df",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188003",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "85381966e53337b91a295845b147768f3d259c2636466b90f0f9c280b6a8d8f3",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188003",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c48724d6c0cf58be3c5b3b01c3e545b854ef1c001d7bba882880bad854279753",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188003",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e987f2df7fdc1dee55ab9f3988bf54a19b93b5230661fe6d5a20fa7e3c753d69",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188003",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c44d6208830bbf511f122312b8175ef7d8a4fb2d631853d5b7968f295faa617d",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188003",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "bfadc5f544fe62af3a952f23e12fb3bcb6f9a3fbec37ed29561e41a317d14b89",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188003"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188003",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "2ee8b84ee48ad786fe83d546df0659d18a502f28838e052ee44ea6e5f5bcc5ee",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188004",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a220485892f8c9b5215495c1588722e500581f055a8c609f68b4c1a4e55f7987",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188004",
+      "label_sha256": "525cf7ed80597f181562f1d9165388f0b0563b61d4b44b4c70dfa29359abae9a",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f213f0dfa8040ed77c8ff958ecc902d901c8b5201a2b6071ec9f9b761c39da90",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188004",
+      "label_sha256": "094e11e7464d3f8d8286951355c9e82701a99a9a4fabb6734217884c729a116c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "bf6d7403aca80353192782cac8c02b2c1ff637197c653ed30e406656ed017c72",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188004",
+      "label_sha256": "525cf7ed80597f181562f1d9165388f0b0563b61d4b44b4c70dfa29359abae9a",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4f98a488673c72b329b4a21d03ad1c4450b5483acbf41374e942e7cbb7d9d58c",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188004",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6c5d9d7f4aca3b562d632878a9283038ad21913d0f3cfff7b6830ba3c9b34e90",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188004",
+      "label_sha256": "525cf7ed80597f181562f1d9165388f0b0563b61d4b44b4c70dfa29359abae9a",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e92ddda80b6171c7e67f8bafd9982b3092d913faf7b547b8dbec78bd3d5d47e6",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188004",
+      "label_sha256": "525cf7ed80597f181562f1d9165388f0b0563b61d4b44b4c70dfa29359abae9a",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "30cfb94b6ccf60f81816eb7c3f5ed3f8e0ce4ae48f344617ec310f3dd5461915",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188004",
+      "label_sha256": "525cf7ed80597f181562f1d9165388f0b0563b61d4b44b4c70dfa29359abae9a",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ac3d44597b15f07f44a17747f405a885700a946b40ea355e9298f0150eefa214",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188004",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "87c996c1fbc89283ca5c6e8e803bccffc6fed12668b82fb896b136ba0008a725",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188004"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188004",
+      "label_sha256": "525cf7ed80597f181562f1d9165388f0b0563b61d4b44b4c70dfa29359abae9a",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a043e5a49b06bd4de677a2d60e31d604216868558dc3ef566f0dd72aebe9952b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188005",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "574a50b84d6454a8cb2bbf1c916b0bf52f4a84da8790817a40ca5e54b8f595ce",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188005",
+      "label_sha256": "1f5319ffca4491bda8b17b61cdaa3ec3f69189f865f0c23fd5275a44d54f10fb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4bdf286d501137139bf540387feda8f9e33f28655421ab87b254c1f6ac31f290",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188005",
+      "label_sha256": "dd0c53520ad30b6839d881dc4c96b9380ccb71ee2129314e4caa47f1371ef6cb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b8f1764878664b6cd26adc29dda5c74b9f912d68b0f9d244e8d46e20b9532aad",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188005",
+      "label_sha256": "1f5319ffca4491bda8b17b61cdaa3ec3f69189f865f0c23fd5275a44d54f10fb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9ce8388a21fffa5b1a2e20cc16d21b5d29f6b0586345b0c3bdb7f33b74f24e3d",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188005",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "827c530d456555dcd74b497bfaf6eaff5e6cce0041d263fc7f6737b9b0f5f0a5",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188005",
+      "label_sha256": "1f5319ffca4491bda8b17b61cdaa3ec3f69189f865f0c23fd5275a44d54f10fb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0c36e65baede572933705bc51cf9762029b3eb0824d4b9390a539f235ef3d573",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188005",
+      "label_sha256": "1f5319ffca4491bda8b17b61cdaa3ec3f69189f865f0c23fd5275a44d54f10fb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "692c80c6f420f642ee5c9cd9a4694ba051165561a616b9bec051c5a7f8689a75",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188005",
+      "label_sha256": "1f5319ffca4491bda8b17b61cdaa3ec3f69189f865f0c23fd5275a44d54f10fb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f29b8228b7c04e1573a37e634f768ff88978134509ba6677db117a1682ea0bd7",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188005",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "298d5f014ab5546c7814fe29de0574eecf1b03b82b5e8346c005716d024a1adf",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188005"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188005",
+      "label_sha256": "1f5319ffca4491bda8b17b61cdaa3ec3f69189f865f0c23fd5275a44d54f10fb",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "733edef7e4e1997092b1f5009fd7f3663949cef643b433bdf68279b125e09297",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188006",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d5106feb827436f3af366bf417ccd799afd773f3bcf1c4f5b7988bf4bdff3ce3",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188006",
+      "label_sha256": "4101a5fe519abf2d44144e1fd698a85ece09a5d2111b58b752fc8dcff0aab4ed",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a932c3479233f2fbcb77c519508f3dbd5a26ae9b002a464be8943d055f63c140",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188006",
+      "label_sha256": "fee22d4fd56866d7165fc015d5894aaabe816984f4246604f345bef359892143",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d777a8953c271cf35612245f39d83822ea6e8fe881ee03720e0403f69c567fcd",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188006",
+      "label_sha256": "4101a5fe519abf2d44144e1fd698a85ece09a5d2111b58b752fc8dcff0aab4ed",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4ad3858a1944810ac4bfd99ba5f7be1247fbe4906646437613f2eaae17a1ec3e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188006",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e31c4f5ecf10adeb2083156f75d6d5211975ae43b36495ac2d0776de13a7aceb",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188006",
+      "label_sha256": "4101a5fe519abf2d44144e1fd698a85ece09a5d2111b58b752fc8dcff0aab4ed",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e94848093b2393c9b159ba4d34e79158009e4f57e53670c7019fe93f040ef4ce",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188006",
+      "label_sha256": "4101a5fe519abf2d44144e1fd698a85ece09a5d2111b58b752fc8dcff0aab4ed",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "fecd4d8a7c0aa2a2daf31697040eb6160c3830db0694cc222fe7a5bb8c2e4158",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188006",
+      "label_sha256": "4101a5fe519abf2d44144e1fd698a85ece09a5d2111b58b752fc8dcff0aab4ed",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ee4ac38b1150b48ca479e8b79b88d7047b60481c5ddffa731b259150c7366404",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188006",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "caa9edd7ffb48a49752cfa419ea6eb8fffba7378ccab85d66cc82c7b8965599c",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188006"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188006",
+      "label_sha256": "4101a5fe519abf2d44144e1fd698a85ece09a5d2111b58b752fc8dcff0aab4ed",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "2cb8eab3211de732fdf879830f944682419c24b1df9c2a090bcb79cfc5df3236",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188007",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "476dd0e5e79a260028db2e68df1b94457b598b3ff8bb411518f4fdca78ca849a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188007",
+      "label_sha256": "554371180b4522cf308f08d7961e848b3c74a3b044109b8c5edba09fba7decdf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a4fb0b6e4c78a16695d5a5405d1cb25af0587e0001b42e8ea94eff420029cb50",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188007",
+      "label_sha256": "5456b3096f3a344de67b6eb7028de4db6df9c0bf8e16d0cf8854e019ab2150fa",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4f2e2fbc7e360c39b5d4171b232d3caf5d0f994fe1bc240627376aef6a7102f4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188007",
+      "label_sha256": "554371180b4522cf308f08d7961e848b3c74a3b044109b8c5edba09fba7decdf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5c8b5207cbe70e77dc986d0d26ab4e8ce1230cb65ab13b9d18d33d73d0a4d0e7",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188007",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9e419a5b3043668565c5b9a57789b126487c47358703e2f144034b621e6a6f95",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188007",
+      "label_sha256": "554371180b4522cf308f08d7961e848b3c74a3b044109b8c5edba09fba7decdf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b8e844972be18fa95a99008c7bda56d22e220b9f1a73059a7ce37a4d4461175a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188007",
+      "label_sha256": "554371180b4522cf308f08d7961e848b3c74a3b044109b8c5edba09fba7decdf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "84b837bc1370458863dcb55081208bc4a6992c74dd1a14eb782be64fc7875112",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188007",
+      "label_sha256": "554371180b4522cf308f08d7961e848b3c74a3b044109b8c5edba09fba7decdf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f5b2dcf8e64d56c69bd7024332e70dad3344cb44687f7689b1f8b2d94f29a518",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188007",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6400d53a021195615b223a640fb14a2838842f0af52c0163311b7c492d1f2b53",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188007"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188007",
+      "label_sha256": "554371180b4522cf308f08d7961e848b3c74a3b044109b8c5edba09fba7decdf",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f79346b0e5b08eb619dd955b31c2486ad51204eb70e25b782b21d424ad06b44e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188008",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "43fbf5f66de7e07396fbd5c81055454859b74e9a667e4de6200660de48a61c92",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188008",
+      "label_sha256": "84f7bc409a921e75c914ccb8e2842da3cebabef736e56e30893989ace80df97f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "3b835d48405f7dd4ee681b2213fc7cb2bf4cd7b4187b7158640c241036232e7a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188008",
+      "label_sha256": "d085e0a20724676100c8b51534477beb39e88a4ed9035bc536b55a6f176111f3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d4cc573e73b2288594bb5445f2ba65bb25b33b982039af5c767708a73d8ef305",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188008",
+      "label_sha256": "84f7bc409a921e75c914ccb8e2842da3cebabef736e56e30893989ace80df97f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "cbb1000be4f06575d25aa7ae9b82a6aa5e16214ff81efcb848567ff083c7a7ee",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188008",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "01dfbc4808c8c7d5dad104c8b7f40928b3e25bb483e0c2052bbf3cdf27f3d6f2",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188008",
+      "label_sha256": "84f7bc409a921e75c914ccb8e2842da3cebabef736e56e30893989ace80df97f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d350a623ead6ef7f1e82b2567f3f4963b0085bcb4dcaaf2647ea9f6d06913db9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188008",
+      "label_sha256": "84f7bc409a921e75c914ccb8e2842da3cebabef736e56e30893989ace80df97f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "44472a5e2962d6dc39cacca3f238ed0e4d5a021bf54f87f0fa2df79c0949d8c3",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188008",
+      "label_sha256": "84f7bc409a921e75c914ccb8e2842da3cebabef736e56e30893989ace80df97f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "718c971f444484e6289d0efaf0d8aad7d57c4a8d6cab3dabf0b6b285eb300584",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188008",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ba19fd8880156eb6a0d0cbef5872f5bf1be3132d52447a32252763a471e54b1a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188008"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188008",
+      "label_sha256": "84f7bc409a921e75c914ccb8e2842da3cebabef736e56e30893989ace80df97f",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d652f7086acd08ea267f52eedca49b4636cf73fef3114d3f636fc4aecc47e5cd",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188009",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6feca81ae73466ad6598fbdbcc941271f7045b811b12572f14b1439095fb9c4c",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188009",
+      "label_sha256": "2eedb62ce86e3935ccc9bab9c8f4662145377b10146ed42c0eac39c395d3d265",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c703954ef4ea21e8b8c7ed92f7d97ba8f35484f2398fdf618f0b6ec30e42c04d",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188009",
+      "label_sha256": "094e11e7464d3f8d8286951355c9e82701a99a9a4fabb6734217884c729a116c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "11fe21a9b8b65f9d0187b64241e2ee432bd704ca5affe3e5aa8318430ab5971d",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188009",
+      "label_sha256": "2eedb62ce86e3935ccc9bab9c8f4662145377b10146ed42c0eac39c395d3d265",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a69afdd05f73381c78c63fc6d5b4a182250d7cb5a15a5ecb3e76af2e5dbfa922",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188009",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8903ee1d7312e4931af4b952fedd1befbdef727560f3c0870d0e7de8ff5633f4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188009",
+      "label_sha256": "2eedb62ce86e3935ccc9bab9c8f4662145377b10146ed42c0eac39c395d3d265",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "949b2402ed72e4994f24f54f6ad03a3c59a9ffdc945b956147558cb5a826d4ef",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188009",
+      "label_sha256": "2eedb62ce86e3935ccc9bab9c8f4662145377b10146ed42c0eac39c395d3d265",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0bf43b32fdcc412cbb700f65430ae2b1ca03eb09441832a823539b79850cf47e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188009",
+      "label_sha256": "2eedb62ce86e3935ccc9bab9c8f4662145377b10146ed42c0eac39c395d3d265",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d481663ee02bbf64584de2f0ef5215ccd2b6f529d3e4e591f2868b313042893e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188009",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4bececbce0b25486aebaf691fd2827e6864c0f2c10c9e58b0dcdd9423da34fde",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188009"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188009",
+      "label_sha256": "2eedb62ce86e3935ccc9bab9c8f4662145377b10146ed42c0eac39c395d3d265",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0a7cbd6c5cbf7642d896f1c776f6822f1ce58b463f1a5fef8fcec1762a2ec14b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188010",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e73062a14be804c7efee84a5da6ace24d51b244774e2bd6ba8526aa38dd441b4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188010",
+      "label_sha256": "e32f03ed15c32c3ccd24853b058fb78684466e61d936f13c77d601774e36f364",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "0acab21a59310dd06cff7ac5e905562ad061845471e0cd2b54429ecb5b468a29",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188010",
+      "label_sha256": "5b80bcc1f27cecd262ba7d0679efe28f978d6a0c0b6c66656fd59ded46d266c1",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ee73f77dda76f536c3db43cf31b3fa060e327f15a09f7ceec7f322c4e08ad31b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188010",
+      "label_sha256": "e32f03ed15c32c3ccd24853b058fb78684466e61d936f13c77d601774e36f364",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4bed122591281efaaad2573dcc22a1a925d8d75c2ce7ba585643efab7dc9e160",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188010",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9dc4355d61c4e3366d2a2f08be1b17c8bcab001e91d04af3415bb2891b64f5b9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188010",
+      "label_sha256": "e32f03ed15c32c3ccd24853b058fb78684466e61d936f13c77d601774e36f364",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "506ef07b17586353e722f7cbc97421da017c6efa7624d108e93174e1ed7f13aa",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188010",
+      "label_sha256": "e32f03ed15c32c3ccd24853b058fb78684466e61d936f13c77d601774e36f364",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e4dd45a51def7a29e043ffe7ba8c0035604468f4d938cc94755ed595e34b74fc",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188010",
+      "label_sha256": "e32f03ed15c32c3ccd24853b058fb78684466e61d936f13c77d601774e36f364",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6baac463f5209784390a33723f34330d749888e751665822c192c7b9c753daaa",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188010",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "2b1d0fa18616fc25c3b0c0060528776d9f929b1f4a2d4b87801afc005b01dc2c",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188010"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188010",
+      "label_sha256": "e32f03ed15c32c3ccd24853b058fb78684466e61d936f13c77d601774e36f364",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "afb0b1d0fa11eb25c85d95052e472a07bfc31c728f7f4fbff7f53dcc675ae6fe",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188011",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "eef55c6f93eb8ff4dfe6992f4b14d99943195bf0f13d304682f5bc710ca70276",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188011",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e302606fed774b2630eaeb5b51f196771c694d0522f2dfc6d19d431cd72e4b19",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188011",
+      "label_sha256": "7c949d7d310e26f58f291f90d1c16eafcef29889bb1d6aec4f7468b16c21ed8d",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5bf5b10b53991295437934087d03ffa38aa4c3a81a29676077b038e89d4eff3a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188011",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ab31c8c27229f99167ff908dcdbbbff02513743a373d8267272a62ca59e38821",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188011",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f3af063c030dcc94945d259b7a34f59a0a8e61fca381a9243cd8932691cb195e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188011",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4d32f41f3d479921f5f81b0167242872f37b89d1dedc70e21bd2e2c625986659",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188011",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8fd7c9a6a8d0e2ae414c737077584ec37f0ad0831a85ee237b74c00d06aecc83",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188011",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c474962b2c7fda101295a687022fdda69e0a792aae114e7e3aef0cdfa2ca19bb",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188011",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7783598b874331327b9216de43f80a1eb2932e49a97cb27797ea69f46ce26d23",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188011"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188011",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "341c0317e5a0f539abd112c66896db21d1248bb5925de261f0394f49002015a7",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188012",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "33c5a3373ed52c837acdb1e1d7d58812232407d384814f0840090dddab374b22",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188012",
+      "label_sha256": "812f5f56079c313b24ccdb9cd36084a04752f2b98bdce737401ce0f94b258d6e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a8d36ae0b7b2b3db543d95fe207a6b08b9e4cff794a0e58085bf4a4eea9ecd04",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188012",
+      "label_sha256": "0d4e093bf4d45cc6d62da16492a1934686b00959c4e13e39759388c2d61d9594",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f87d0639ebf6db9cbfd94027b62f4470e5a2fd6363a8428f90ddff3bc41e37b9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188012",
+      "label_sha256": "812f5f56079c313b24ccdb9cd36084a04752f2b98bdce737401ce0f94b258d6e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "1854d89d7c54a79c633c7b3f42b95e465a4252609cc1645a8be61442bdea867e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188012",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ec2d530fc050573db09c68a95a0320a80f6a6cb5d063e0d866c7e0e4e368269b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188012",
+      "label_sha256": "812f5f56079c313b24ccdb9cd36084a04752f2b98bdce737401ce0f94b258d6e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d88796cb5b32f8516e55a8020dcc4074c428002f306accb43fe128fcead4e330",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188012",
+      "label_sha256": "812f5f56079c313b24ccdb9cd36084a04752f2b98bdce737401ce0f94b258d6e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "82d60bb2881cd0f42f6ba080efee79131e83e87e21c2bbcb910970316fc98748",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188012",
+      "label_sha256": "812f5f56079c313b24ccdb9cd36084a04752f2b98bdce737401ce0f94b258d6e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7dbd27b9015fb0a41e83683cb80ff16dbec73963339f2886fd73a5c96826adc1",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188012",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4234346e053c6d4f662dbab2829cc6c84fef213689029f1a1bf1e5f91b1fab4a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188012"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188012",
+      "label_sha256": "812f5f56079c313b24ccdb9cd36084a04752f2b98bdce737401ce0f94b258d6e",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6a9c815eaa64fc6bab5edcade6a8a290c6469d60d535d98796b48fbe9e373d93",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188013",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "44ac03c9e6f755c9af054f4867af7b1f7c438442a429df0e53cc6a129dec8566",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188013",
+      "label_sha256": "8c1fb81a84260662dc0905bd8ccb40d1d02a58cc6e300a49dfe51d875d29398c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "098186697ffa92976c10b6d215c4eb6d9e0b24e284dabe2ef9243bda0f7868d6",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188013",
+      "label_sha256": "f31f740e91ea839c84313f230a1d4d09c036c4a9e6d8c65cd865dff4eaf927d4",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "ab5bd0d16ff116b61a42350c94ed51cb2b8e52a98d87fa2792ddfb2faaf11f20",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188013",
+      "label_sha256": "8c1fb81a84260662dc0905bd8ccb40d1d02a58cc6e300a49dfe51d875d29398c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4fc9b437926696173422ad0d2ce5aa438dc2dc260f216935f678f18371ce6a88",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188013",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "e2cbc8e1972bfd0ab1f0c474e37428606a5912f5ee2b8b0b1851067e2d1bfac9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188013",
+      "label_sha256": "8c1fb81a84260662dc0905bd8ccb40d1d02a58cc6e300a49dfe51d875d29398c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "16dbd87a52c720bf9b4e0529497fabcada24291ac5921297829d3988d9ed79d2",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188013",
+      "label_sha256": "8c1fb81a84260662dc0905bd8ccb40d1d02a58cc6e300a49dfe51d875d29398c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c6f59a27e935851c4644bd202a70a60ebb1c1c96603999cb710c9d6d532b8632",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188013",
+      "label_sha256": "8c1fb81a84260662dc0905bd8ccb40d1d02a58cc6e300a49dfe51d875d29398c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "deb10b41845edc93d5ce5992741c0c4fcc31fc14f6a2f2dfc059035f36597484",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188013",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "917d7b60707e9d09d1dfb6d5167d38cf04fce5c6b66be9fd2350eaa39a7477e9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188013"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188013",
+      "label_sha256": "8c1fb81a84260662dc0905bd8ccb40d1d02a58cc6e300a49dfe51d875d29398c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "2f35b3d2dee9930d716e26d63bceabdd822a0b703711d46881d4784da2b0c2c4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188014",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "bc6f2480c63de456b8b122d12a3baf0ed6bd93e339f5b69c3fd0e47ceb8391b9",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188014",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "fc6f9e10e85b4bf2c7b1c58eb53b1936661e94a4bac2f51b29617d5e07939441",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188014",
+      "label_sha256": "094e11e7464d3f8d8286951355c9e82701a99a9a4fabb6734217884c729a116c",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8647b9d86f70c54caee475205cfe92b2ae11ba04add74fe29fa230fa59fe8dee",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188014",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "cc4f76b46bc910b163fbbf1b8ad6f905ea60a0b6f58b4fc3cdc2a1322abfc9b8",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188014",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "bdfc899be03fecb8bdffb007fb508737cf61d1d7d674e32b88fc6554cd01130d",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188014",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "381ecd6f65b0cd2e493365bcd8aa80dc14810eef0f1c0aaa775dec5c84e6871a",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188014",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "119a8d432728007aa81fc47e7ae9d832f256c01752e692ee1a2086fb1158091d",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188014",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "24504eeb18b433c79d6d8160acc64658d1e9d314d5950b308e187794526b5908",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188014",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "817653a22685806359c82d5189a9e85bc5e30c4498dfb3de7183c458f0120202",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188014"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188014",
+      "label_sha256": "a01a7805edb0a0270dcacc31ad27c7a70c0ec9e58243201fec8f63aa719f7e34",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "931f96a1a58f496bb5e28a2c4be55a9ba692f5a0dd15b00e1ba4526fa1cd0f94",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188015",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7bd2b0efe21ea5c6afe451c390946e271099288e84f71a9ebb18667c4c695a43",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188015",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6ca6ea6db6fe069116bca91f6895c59ff35ccb64b50ea5a9b57290f2466758ef",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188015",
+      "label_sha256": "955a1cd3ee73f3449a631ab14a05d79520d3e02e3581cbe1e31c6be89a3ba892",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "901ac13acbef61c1be7652212cdf8ea356bc18173f973c743350a933b3aa95a0",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188015",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "84c875a90776c01927afdfa4c7e93e403eb5fd9a4e44d739afc1ead768da2960",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188015",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6de0a76277b291d8cd328a59bbf256745643766df56ba3fd197431b35783eb87",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188015",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f7f302e8a43b1df5561e68402716ff26773bd3548428e72021c7fae426089446",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188015",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "32419308e0001c12d729074126b7b55274d8e0a1850cfa48d2d7efc23ef79da5",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188015",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "860e7e24932e4efad1b6b3f4646691e711b73a84504a0c3cdd3ed8b5d8dd5878",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188015",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6fabed33944db1246f385117e0721e8d01ddb153b3f0758c869b111cb1872c92",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188015"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188015",
+      "label_sha256": "a53ef898df599aad3864c4d3b30b14592d456c1fe4f940e778584c0ce7ff8003",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "71b43eb868d47987d3f3ee5c593182d40955b5254b0da860af3254d474da4896",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188016",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "3bbedd78bf0fcc7c10587c00ea087210c0aa57db3fbd5f5f7080a6d9d912c1a2",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188016",
+      "label_sha256": "962a79688a3c4cac3a31a6e1328afe5e29f0f8b1bc41e460cbf05eb3c002abee",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "063304c0c2b66a99f4083fbc6be032d163295d145578c5a3ebaa236d737bd442",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188016",
+      "label_sha256": "b74618c87411e380d043051addb14f7de18eb60227faba87dcc62ec1a22208d9",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "1bd816061bbef9e1562c9a02cb7ed0e03015443f34649a4bf28165a2da304fea",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188016",
+      "label_sha256": "962a79688a3c4cac3a31a6e1328afe5e29f0f8b1bc41e460cbf05eb3c002abee",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c8a44e3dc6b657d1dee269fe9f76e251223a10297bfc44eadbc1d58cde085a58",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188016",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "cc2e97cc25bdf19610fee9738df23fab13c07ff73bd1bcc8b7de2f2e3d837d55",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188016",
+      "label_sha256": "962a79688a3c4cac3a31a6e1328afe5e29f0f8b1bc41e460cbf05eb3c002abee",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "a412c485fcf6709ef700be80cd7fde1ff4c693c7455063eeb58dfcb44dc730f4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188016",
+      "label_sha256": "962a79688a3c4cac3a31a6e1328afe5e29f0f8b1bc41e460cbf05eb3c002abee",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f7b309288feebc682a620efb7a62a8328e33ce5b67eda8af8b3bd5a24d0bb061",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188016",
+      "label_sha256": "962a79688a3c4cac3a31a6e1328afe5e29f0f8b1bc41e460cbf05eb3c002abee",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "31d3dcc6f913ab21627aa19fb5840d069c93a0ed0065645f2707692366bd0354",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188016",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d0d200b04ef91b24543a1d9a71348b8750572c56085a516857106282ab50e311",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188016"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188016",
+      "label_sha256": "962a79688a3c4cac3a31a6e1328afe5e29f0f8b1bc41e460cbf05eb3c002abee",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d72079ddd32c1f393066b9425f5f326908ecf29cdb0981932c544680d0793381",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188017",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "3b4540f503532a81607382e10c994ff3dbd317030e86e81befdfeb513a4f4be4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188017",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "331ca79a938943dd20ffa7f5814d19bcd2080eaa4aac5dacc6a4c88487dc5474",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188017",
+      "label_sha256": "20fdccb2d5fb6065543d7e2ada40e5adee0f86e0897c76463961819c2303bb84",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "1a935c6ac7d7f01290d3458829209a694ff28780f180e3e73c06e5425e375974",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188017",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "b5f90132a92e63f61bbfc56ec210fc2728ca7e6f6b76d9f57b8b98a90466cf36",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188017",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "81cbcf9120ccd992cca22ceb024d139837fe5540cedac7b5a099f378dcf68553",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188017",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "4b9096b9ea7d238f36afe1f0aa8f701afa5138678886ce920edd61925bd193d2",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188017",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6f1220e02d14e41ac3cf711e5d45bf0e79e706136e80e3f098ecd8c372bf58a6",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188017",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d3d517f4d2b5bd7a76e6b846cf7c6d0c88d03c47b8818b5a0fcdb25de780047b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188017",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "bc03ca3d396e29765b56e26ed676f2e3feae7f0ad9693b4a400038bd5aa2d23b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188017"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188017",
+      "label_sha256": "c5acb4582d0ea532142156235e498c73428fa160c4ec7ccb91f6bc64c83dfe26",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "6e0b5e2f7571d5d65fb531767266c4ad62bac3440297ef30e707ea700cc6b14b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188018",
+      "label_sha256": "983d714982a3ce32885de91162a747f1be6589ba0160f0c0fce5ad0aea41d845",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "61f93ec726de5af1647ec0afbf4b8dc63c0acc715cb91a2d2ebc9886d66eef55",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188018",
+      "label_sha256": "74c3a2e8bcc2021b8df983c5f6644f040fe8db5c0555504bdaae9bca9a9af241",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "05d546a217c6c21be23ec29dbccb598dcf6b4ccd80deb10a712b143ccb4978af",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188018",
+      "label_sha256": "dd1eb771838d70f435fe2c39167be0e8dc5345401eea8d7a713c876f451fecfa",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d90d9d5f24e6483ef53cbb19986a6b404a432ce54d9475d4a91b667f145736d1",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188018",
+      "label_sha256": "74c3a2e8bcc2021b8df983c5f6644f040fe8db5c0555504bdaae9bca9a9af241",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "685a56105dc9f32a73d25e2283075c8a70fd9146a0f66b3c5b949c3d15f5b408",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188018",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "9ef493a3591b96032947bfc3fab420ff8b39b8ff8ba85840c116ced875d70152",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188018",
+      "label_sha256": "74c3a2e8bcc2021b8df983c5f6644f040fe8db5c0555504bdaae9bca9a9af241",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8074a7dcd3e9c13271a02b75404989410399e86070b4d043a2d840a4582c8b1f",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188018",
+      "label_sha256": "74c3a2e8bcc2021b8df983c5f6644f040fe8db5c0555504bdaae9bca9a9af241",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "eb799c7b6013f121a3fdad746ee02ca64faa2ee5988e8a0d9e9daf47aeb47095",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188018",
+      "label_sha256": "74c3a2e8bcc2021b8df983c5f6644f040fe8db5c0555504bdaae9bca9a9af241",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "335d7f0c6a148c9c9b489d5a0f2954d88b84ce33b2819db64098fca29ef34fd1",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188018",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "395a08d9ca8c48f6483524254224e7c61b018b5516e968299ece4e23d3f67061",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188018"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188018",
+      "label_sha256": "74c3a2e8bcc2021b8df983c5f6644f040fe8db5c0555504bdaae9bca9a9af241",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "c54106211d37e19a5e871e3a482c7ee1eb100176a8e4d8c689755d6f142b7345",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-stationary-188019",
+      "label_sha256": "7f7b164fb2843396d0d7fc07aef92d90ef467a24c5b35a3928e6e27e8a73bc16",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "45cb1e69350e2af98c977ed15fb76e9ed94e4ebf8c8218ee7e17d27fc6ac04e4",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-approaching-188019",
+      "label_sha256": "575184a3082e46664cc9eebd8caaa6bb06d1278f4a2e4e1d46ab692f65f419b7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "132a8538c896058290c464c6f31355ed5c0a8ead980680f8c2b34596988ffae8",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crossing-188019",
+      "label_sha256": "5fed2f85a61234200bed84e946463cdb7fef45d33dc6abdfef67fa401aadf3b3",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "d52add56336bca608c44c68dfedd460a31dfb034a98da8d89369deafb92eb9fd",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-crowded-188019",
+      "label_sha256": "575184a3082e46664cc9eebd8caaa6bb06d1278f4a2e4e1d46ab692f65f419b7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "2368ee98ff44ff4daa2226650153f87f958ae3f7b48be156208136ec716cf1f6",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sparse-188019",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5654bd80967ea9180f6ab946be9d584b51d8f6b634a1be9511c8ca32f0e99b2e",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-poor_depth-188019",
+      "label_sha256": "575184a3082e46664cc9eebd8caaa6bb06d1278f4a2e4e1d46ab692f65f419b7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "7071c50db200637793853504ab45a2ab1e889f95b9d5c1b97d25b3ebd01804a2",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-partial_occlusion-188019",
+      "label_sha256": "575184a3082e46664cc9eebd8caaa6bb06d1278f4a2e4e1d46ab692f65f419b7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "98c6dbec25595d571f1837de33e8bc531b617002f3b60d1c5f383c4fcf6b71c6",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-intermittent-188019",
+      "label_sha256": "575184a3082e46664cc9eebd8caaa6bb06d1278f4a2e4e1d46ab692f65f419b7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "f4e24906b208bae1712bbd66fc12f0787318067eb1469e554ab19d32da2af85b",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-camera_motion-188019",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "5cef5e8eea0178e4838306e2b18532c5c7e6cc75353f8a207ed99c827671c662",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    },
+    {
+      "calibration_id": "analytic_generator_only",
+      "firmware_id": null,
+      "groups": [
+        "synthetic-seed:188019"
+      ],
+      "hardware_id": null,
+      "id": "heldout-sensor_failure-188019",
+      "label_sha256": "575184a3082e46664cc9eebd8caaa6bb06d1278f4a2e4e1d46ab692f65f419b7",
+      "license": "Project license not selected",
+      "preprocessing": "frozen JSON primitives; oracle IDs; no policy sees labels",
+      "source": "src/echotouch/research/scenarios.py",
+      "source_sha256": "8321e90567d5049c47ee4885ada2437180bc02d618c59cfbde321f0debe172ba",
+      "split": "heldout",
+      "stratum": "synthetic",
+      "truth_authority": "synthetic_latent_trajectory"
+    }
+  ],
+  "schema": 1,
+  "scope": "240 sequences, not2400 independent subjects",
+  "source_archive_sha256": "193e21bb483274601c0dd420f371880b452b033745c27e606ada03ac0436493e",
+  "source_group_leakage_check": "PASS"
+}

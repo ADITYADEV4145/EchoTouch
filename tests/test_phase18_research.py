@@ -1,5 +1,7 @@
 """Research evaluation invariants; all annotations here are analytic test fixtures."""
 
+import json
+
 import pytest
 
 from echotouch.research.events import Cue
@@ -227,6 +229,7 @@ def test_detailed_runner_preserves_logical_default_and_has_failure_evidence(tmp_
     result = summarize(b, tmp_path / "analysis")
     assert result["heldout_seed_blocks"] == 2 and result["failure_cases_all_splits"] > 0
     assert (tmp_path / "analysis/failure_cases.jsonl.gz").exists()
+    assert json.loads((tmp_path / "analysis/case_study.json").read_text())["outcome"] == "missed"
     from phase18.figures import figures
     from phase18.report import report
 
@@ -234,6 +237,10 @@ def test_detailed_runner_preserves_logical_default_and_has_failure_evidence(tmp_
     report(b, tmp_path / "analysis", tmp_path / "report")
     assert (tmp_path / "figures/comparison.pdf").exists()
     assert (tmp_path / "report/results_table.tex").exists()
+    from phase18.secondary import secondary
+
+    secondary(b, tmp_path / "secondary")
+    assert (tmp_path / "secondary/sensor_recovery.csv").exists()
 
 
 def test_absent_recorded_data_gets_no_synthetic_accuracy(tmp_path, monkeypatch):
@@ -271,3 +278,14 @@ def test_partial_annotation_cannot_be_reviewed_as_complete():
     p["annotations"]["coverage"] = "partial"
     with pytest.raises(ValueError):
         validate_pack(p, for_evaluation=True)
+
+
+def test_legacy_health_edges_are_not_persistent_state_counts():
+    from phase18.secondary import unavailable_states
+
+    events = ["sensor_unknown", None, None, "sensor_recovered", None]
+    rows = [
+        {"detail": {"legacy": {"health": e}}, "unavailable": e == "sensor_unknown"} for e in events
+    ]
+    assert unavailable_states(rows, legacy=True) == [True, True, True, False, False]
+    assert unavailable_states(rows) == [True, False, False, False, False]

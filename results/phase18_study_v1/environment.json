@@ -1,0 +1,123 @@
+{
+  "calibration": "analytic generator only",
+  "config": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 189449,
+    "development_seeds": [
+      186000,
+      186001
+    ],
+    "heldout_seeds": [
+      188000,
+      188001,
+      188002,
+      188003,
+      188004,
+      188005,
+      188006,
+      188007,
+      188008,
+      188009,
+      188010,
+      188011,
+      188012,
+      188013,
+      188014,
+      188015,
+      188016,
+      188017,
+      188018,
+      188019
+    ],
+    "methods": [
+      "threshold",
+      "fixed",
+      "temporal",
+      "phase5_C_matched_budget",
+      "risk_fixed",
+      "risk_no_uncertainty",
+      "risk_gated",
+      "risk_same_score_no_gate",
+      "no_motion_gate",
+      "no_dedup"
+    ],
+    "notification_budget": 4,
+    "reference": "configs/phase8/policy.json",
+    "schema": 1,
+    "selection": "Frozen prospective software replication; reused known templates; exploratory, not independent real-world confirmation; no heldout selection or tuning",
+    "validation_seeds": [
+      187000,
+      187001
+    ]
+  },
+  "controller_firmware": null,
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": {
+    "families": [
+      "stationary",
+      "approaching",
+      "crossing",
+      "crowded",
+      "sparse",
+      "poor_depth",
+      "partial_occlusion",
+      "intermittent",
+      "camera_motion",
+      "sensor_failure"
+    ],
+    "id": "planar-tracks-v1",
+    "new_sessions": false,
+    "origin": "synthetic"
+  },
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python3",
+  "execution_provider": "not_applicable_no_model",
+  "git_commit": "f94512b9b78f31954aebfa7f5748fea11d54f734",
+  "git_dirty": false,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "machine": "arm64",
+  "model": null,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": {
+    "development": [
+      186000,
+      186001
+    ],
+    "heldout": [
+      188000,
+      188001,
+      188002,
+      188003,
+      188004,
+      188005,
+      188006,
+      188007,
+      188008,
+      188009,
+      188010,
+      188011,
+      188012,
+      188013,
+      188014,
+      188015,
+      188016,
+      188017,
+      188018,
+      188019
+    ],
+    "validation": [
+      187000,
+      187001
+    ]
+  },
+  "source_sha256": "03a40b73c4ed8a871164b0f7cab6e233ca9286541bb76111cf13a9e76973a39c"
+}

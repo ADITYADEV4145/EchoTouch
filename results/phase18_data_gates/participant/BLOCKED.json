@@ -1,0 +1,7 @@
+{
+  "model_predictions_used_as_truth": false,
+  "real_hazard_metrics": null,
+  "reason": "No eligible independently reviewed recording/association/measurement dataset",
+  "status": "BLOCKED",
+  "stratum": "participant"
+}

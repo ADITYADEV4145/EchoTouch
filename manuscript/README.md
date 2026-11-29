@@ -72,3 +72,13 @@ measured endpoints. Complete independent source extraction, closest-policy repli
 real annotation handling, hardware safeguards and appropriately approved participant
 work before making those claims. Confirm rights, authorship, venue rules, anonymization,
 accessible figures/tagging/reading order and human verification before any submission.
+
+## Phase18 frozen-protocol supplement
+
+The current main.tex includes the prospective known-template replication and generated
+Phase18 tables. Protocol/infrastructure commits precede the new experiment; all adverse
+tradeoffs and missing real labels remain visible. Read docs/phase18/IMPLEMENTATION_REPORT.md
+and INTERPRETATION_NOTES.md before citing results. Compiled draft:
+results/phase18_manuscript/research-draft.pdf. Standard xurl is required for bibliography
+wrapping; the actual23-page build was rendered and inspected at the new pages. This is
+not a submission-ready empirical validation of real-world/user benefit.

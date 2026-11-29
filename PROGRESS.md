@@ -595,3 +595,18 @@ heldout outcome has been generated or inspected at this infrastructure checkpoin
 Source/policy/label privilege and real-data gaps remain explicit. Full632 tests pass
 with4 hardware skips;16 new research cases, Ruff/format/dependency checks pass.
 Tests/source freeze precede execution; final measurements will be reported separately.
+
+## Phase18C — measured known-template replication
+
+Executed2400 configurations/240 sequences using frozen9a5fad8 design and f94512b
+infrastructure;200 heldout sequences/20 seed blocks/160 hazards per method. Exact
+serialized replay passes all logical/input/label/event checks. Fixed risk97 combined
+miss/late versus fixed priority137; same-score gate reduces false95→63 but raises
+complete misses8→24 and combined109→113. No favorable conclusion forced. Pooled
+calibration ECE0.00376 hides≈0.719 in poor-depth/motion.1359 all-split missed/late
+cases retained with inferred, unreviewed causes.17 new tests; full633 pass/4 hardware
+skips, Ruff/format/dependencies; recorded/native/historical regressions pass. Post-result
+illustration/secondary exports disclosed; primary numeric tables unchanged. Protocol,
+annotation tools, manifests, raw synthetic traces, conditional statistics, figures,
+reports and manuscript updated; real hazard/physical/user outcomes BLOCKED. See
+docs/phase18/IMPLEMENTATION_REPORT.md and evidence/checks.json.

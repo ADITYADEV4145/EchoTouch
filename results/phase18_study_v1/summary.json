@@ -1,0 +1,238 @@
+{
+  "contrasts": {
+    "fixed": {
+      "gated_minus_comparator_failures": -24,
+      "seed_block_bootstrap_95_total_interval": [
+        -33.0,
+        -15.0
+      ]
+    },
+    "no_dedup": {
+      "gated_minus_comparator_failures": 3,
+      "seed_block_bootstrap_95_total_interval": [
+        0.0,
+        6.0
+      ]
+    },
+    "no_motion_gate": {
+      "gated_minus_comparator_failures": 0,
+      "seed_block_bootstrap_95_total_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "phase5_C_matched_budget": {
+      "gated_minus_comparator_failures": 7,
+      "seed_block_bootstrap_95_total_interval": [
+        0.0,
+        13.0
+      ]
+    },
+    "risk_fixed": {
+      "gated_minus_comparator_failures": 16,
+      "seed_block_bootstrap_95_total_interval": [
+        5.0,
+        28.0
+      ]
+    },
+    "risk_no_uncertainty": {
+      "gated_minus_comparator_failures": 20,
+      "seed_block_bootstrap_95_total_interval": [
+        13.0,
+        28.0
+      ]
+    },
+    "risk_same_score_no_gate": {
+      "gated_minus_comparator_failures": 4,
+      "seed_block_bootstrap_95_total_interval": [
+        1.0,
+        8.0
+      ]
+    },
+    "temporal": {
+      "gated_minus_comparator_failures": -23,
+      "seed_block_bootstrap_95_total_interval": [
+        -31.0,
+        -14.0
+      ]
+    },
+    "threshold": {
+      "gated_minus_comparator_failures": -23,
+      "seed_block_bootstrap_95_total_interval": [
+        -32.0,
+        -14.0
+      ]
+    }
+  },
+  "heldout": {
+    "fixed": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 27.862499999999997,
+      "cues": 743,
+      "deadline_misses": 137,
+      "false_cues": 490,
+      "hazards": 160,
+      "late": 114,
+      "missed": 23,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4219,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "no_dedup": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 19.724999999999998,
+      "cues": 526,
+      "deadline_misses": 110,
+      "false_cues": 63,
+      "hazards": 160,
+      "late": 90,
+      "missed": 20,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 235,
+      "suppressed_truth_negative_ticks": 4521,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "no_motion_gate": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 13.875,
+      "cues": 370,
+      "deadline_misses": 113,
+      "false_cues": 63,
+      "hazards": 160,
+      "late": 89,
+      "missed": 24,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4517,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "phase5_C_matched_budget": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 26.025,
+      "cues": 694,
+      "deadline_misses": 106,
+      "false_cues": 359,
+      "hazards": 160,
+      "late": 94,
+      "missed": 12,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 49,
+      "suppressed_truth_negative_ticks": 4333,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 20,
+      "unavailable_ticks": 220
+    },
+    "risk_fixed": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 16.05,
+      "cues": 428,
+      "deadline_misses": 97,
+      "false_cues": 89,
+      "hazards": 160,
+      "late": 91,
+      "missed": 6,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4518,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "risk_gated": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 13.875,
+      "cues": 370,
+      "deadline_misses": 113,
+      "false_cues": 63,
+      "hazards": 160,
+      "late": 89,
+      "missed": 24,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4517,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "risk_no_uncertainty": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 16.125,
+      "cues": 430,
+      "deadline_misses": 93,
+      "false_cues": 98,
+      "hazards": 160,
+      "late": 84,
+      "missed": 9,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4515,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "risk_same_score_no_gate": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 15.825,
+      "cues": 422,
+      "deadline_misses": 109,
+      "false_cues": 95,
+      "hazards": 160,
+      "late": 101,
+      "missed": 8,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4516,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "temporal": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 20.325,
+      "cues": 542,
+      "deadline_misses": 136,
+      "false_cues": 262,
+      "hazards": 160,
+      "late": 121,
+      "missed": 15,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4374,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    },
+    "threshold": {
+      "accepted_during_unavailability": 0,
+      "alerts_per_min": 28.2,
+      "cues": 752,
+      "deadline_misses": 136,
+      "false_cues": 520,
+      "hazards": 160,
+      "late": 107,
+      "missed": 29,
+      "observation_minutes": 26.666666666666668,
+      "redundant_cues": 0,
+      "suppressed_truth_negative_ticks": 4207,
+      "truth_negative_ticks": 4521,
+      "unavailability_detected_ticks": 220,
+      "unavailable_ticks": 220
+    }
+  },
+  "legacy_limit": "Legacy C, matched budget; gates differ; not isolated scoring",
+  "logical_sha256": "eeb5fdbd91e2365d19b012db89e74671e06c9c179617405f39dafdc9fdd7b017",
+  "physical_output": false,
+  "policy_sha256": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b",
+  "runs": 2400,
+  "schema": 1,
+  "sequences": 240,
+  "source_sha256": "03a40b73c4ed8a871164b0f7cab6e233ca9286541bb76111cf13a9e76973a39c",
+  "statistical_unit": "20 blocks; reused templates; exploratory, not recordings"
+}

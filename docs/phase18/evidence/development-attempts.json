@@ -1,0 +1,27 @@
+{
+  "draft_lint": "Format/import/line/zip issues corrected before checks",
+  "failures": [
+    {
+      "detail": "Illustration refinement referenced json after prior lint removed unused import; 1 failed/15 passed; corrected17-case suite and full633 pass retained",
+      "log_sha256": "719bbe3448d98dd1f87798d6ae9938d6a29f774a8a532d6bbac7f67c01c2ac97",
+      "type": "test_fixture"
+    },
+    {
+      "detail": "First output directory was resolved under wrong working directory; corrected absolute path",
+      "log_sha256": "beadce32e37cc5db6e60ab13da7c8f920d3b8e59e5ac9de498a5bd1bc06744ae",
+      "type": "manuscript_output_path"
+    },
+    {
+      "detail": "Restricted font retrieval failed DNS on cmbx7.tfm; authorized standard TeX dependency fetch succeeded",
+      "log_sha256": "b1367b646c1d3698ad36425bca8ddfa12a2f337538234ec3fbda07808cc986bb",
+      "type": "manuscript_dependency"
+    },
+    {
+      "detail": "All-method equality check exposed legacy health edge/state mismatch (raw20/220); original raw values retained, state reconstruction separately exported as secondary_v2",
+      "type": "diagnostic_assumption"
+    }
+  ],
+  "outcomes_removed_to_improve_results": false,
+  "primary_heldout_policy_or_label_changes": false,
+  "schema": 1
+}

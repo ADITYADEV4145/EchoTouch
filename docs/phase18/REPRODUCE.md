@@ -13,6 +13,7 @@ uv run --frozen --all-extras python -m phase18.run --replay results/local/phase1
 uv run --frozen --all-extras python -m phase12.compare results/local/phase18-study results/local/phase18-replay --output results/local/phase18-comparison.json
 uv run --frozen --all-extras python -m phase18.summarize --study results/local/phase18-study --output results/local/phase18-analysis
 MPLCONFIGDIR=results/local/matplotlib uv run --frozen --all-extras python -m phase18.figures --study results/local/phase18-study --analysis results/local/phase18-analysis --output results/local/phase18-figures
+uv run --frozen --all-extras python -m phase18.secondary --study results/local/phase18-study --output results/local/phase18-secondary
 uv run --frozen --all-extras python -m phase18.report --study results/local/phase18-study --analysis results/local/phase18-analysis --output results/local/phase18-report
 ```
 
@@ -70,3 +71,12 @@ Manuscript extension retains original results and research-assistance disclosure
 Generated table/text files are copied to manuscript/latex/generated/phase18_* for build;
 figures reference results/phase18_figures. Compile the existing main.tex with Tectonic
 and inspect the new pages. No venue submission, author change or benefit claim follows.
+
+Final published analysis/figures/report use v2; v1 retains the initial illustrative
+late case. Numerical tables/contrasts are identical. Publication source snapshot adds
+secondary.py and presentation refinements after primary inspection; original measured
+source remains in phase18_study_v1. See INTERPRETATION_NOTES.md for timing and scope.
+
+Secondary_v2 distinguishes legacy health edge notifications from persistent state;
+raw original counts remain. The v2 reconstruction does not alter primary outcomes.
+See the interpretation note and retained availability CSV columns before comparisons.

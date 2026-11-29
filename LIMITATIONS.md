@@ -218,3 +218,11 @@ case temperature, cable fixture, BLE wearing trial or endurance acceptance was m
 Read-only sensor tooling and synthetic arithmetic are software evidence. RSS covers
 only coordinator; cooling state/frequency do not prove throttling. Linux/sampler timing
 is not hard real-time and cannot replace independent motor-energy cutoff.
+
+## Phase18 empirical limits
+
+The gate raises complete misses8→24 while reducing false cues95→63 on160 synthetic
+hazards. New seeds reuse known templates/oracle identities and future-trajectory labels.
+Global calibration hides severe poor-depth/motion miscalibration. Camera-motion scenes
+have no hazards; eight-second resets do not establish sustained4/min cue rates. Causes
+are inferred; no independent real annotation, physical latency or user benefit exists.

@@ -1,0 +1,11 @@
+accepted_during_unavailability,guidance_unavailability_validated,method,raw_event_or_state_detected_ticks,scope,sensor_unavailability_recall,state_semantics,unavailability_detected_ticks,unavailable_ticks
+0,False,fixed,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,no_dedup,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,no_motion_gate,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,phase5_C_matched_budget,20,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,risk_fixed,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,risk_gated,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,risk_no_uncertainty,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,risk_same_score_no_gate,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,temporal,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220
+0,False,threshold,220,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,legacy edge events reconstructed; other methods direct state,220,220

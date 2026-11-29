@@ -256,3 +256,10 @@ summary; critical/unknown-required/stale sensors revoke permission. Sensor label
 thresholds are explicit and unqualified by default. The diagnostic endurance wrapper
 selects the same runtime with no transport; no new perception or safety authority.
 Camera stays near cane handle; compute is carried separately. See docs/phase17.
+
+## Phase18 research evaluation boundary
+
+Existing Phase12 runner accepts optional detailed evidence traces without changing
+default logical behavior. Phase18 adds independent label/review contracts and offline
+metrics/statistics/figures; no production perception/scheduler/transport changed. Labels
+remain outside algorithms. Real strata fail closed without eligible independent labels.

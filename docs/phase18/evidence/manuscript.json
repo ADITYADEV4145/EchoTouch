@@ -1,0 +1,16 @@
+{
+  "checked_pages": [
+    11,
+    21,
+    22,
+    23
+  ],
+  "compile_log_sha256": "996adab3980713d346a4e4822279897ff405bd991b007ae636c495212f0966a1",
+  "existing_bibliography_fix": "xurl wraps original URLs without changing citations",
+  "pages": 23,
+  "pdf": "results/phase18_manuscript/research-draft.pdf",
+  "publication_readiness": "Research draft; no acceptance/submission or real efficacy established",
+  "sha256": "8b1ed0a4c8dca53d7b07ff42b35d65cec6cdf7aa5a9a079bf292adedb51459de",
+  "source": "manuscript/latex/main.tex",
+  "tagged_accessibility": "NOT CERTIFIED"
+}

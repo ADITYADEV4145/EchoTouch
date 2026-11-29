@@ -1,0 +1,11 @@
+method,pairs,pairwise_concordance,scope
+threshold,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"
+fixed,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"
+temporal,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"
+phase5_C_matched_budget,0,,"within-frame latent actor activity, oracle associations; not independent pairs"
+risk_fixed,3658,0.9939857845817387,"within-frame latent actor activity, oracle associations; not independent pairs"
+risk_no_uncertainty,3658,0.996172772006561,"within-frame latent actor activity, oracle associations; not independent pairs"
+risk_gated,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"
+risk_same_score_no_gate,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"
+no_motion_gate,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"
+no_dedup,3658,0.9969928922908693,"within-frame latent actor activity, oracle associations; not independent pairs"

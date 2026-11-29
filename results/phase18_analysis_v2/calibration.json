@@ -1,0 +1,462 @@
+{
+  "counts": [
+    0,
+    2,
+    34,
+    657,
+    743
+  ],
+  "fitted_split": "development",
+  "hazard_probability_calibrated": false,
+  "heldout": {
+    "all": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 178,
+          "observed": 0.0,
+          "predicted": 0.027777777777777773
+        },
+        {
+          "bin": 1,
+          "n": 133,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 13549,
+          "observed": 0.8906930400767584,
+          "predicted": 0.8917175523960454
+        }
+      ],
+      "brier": 0.095795988995515,
+      "coverage": 1.0,
+      "ece": 0.0037572555453437417,
+      "n": 13860,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 13860
+    },
+    "approaching": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 22,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 16,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 605,
+          "observed": 0.9504132231404959,
+          "predicted": 0.8917395687995844
+        }
+      ],
+      "brier": 0.049184807276278136,
+      "coverage": 1.0,
+      "ece": 0.062377405890144004,
+      "n": 643,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 643
+    },
+    "camera_motion": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 18,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 15,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 833,
+          "observed": 0.15006002400960383,
+          "predicted": 0.8917367225938353
+        }
+      ],
+      "brier": 0.6529045754731163,
+      "coverage": 1.0,
+      "ece": 0.7183218128414144,
+      "n": 866,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 866
+    },
+    "crossing": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 15,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 16,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 1636,
+          "observed": 0.9779951100244498,
+          "predicted": 0.891703005162908
+        }
+      ],
+      "brier": 0.029041740185290647,
+      "coverage": 1.0,
+      "ece": 0.08733686275953755,
+      "n": 1667,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 1667
+    },
+    "crowded": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 18,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 15,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 7015,
+          "observed": 0.9942979330007128,
+          "predicted": 0.891709412437059
+        }
+      ],
+      "brier": 0.01625402641593818,
+      "coverage": 1.0,
+      "ece": 0.1027111906574959,
+      "n": 7048,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 7048
+    },
+    "intermittent": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 18,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 6,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 385,
+          "observed": 0.9376623376623376,
+          "predicted": 0.8916797437065078
+        }
+      ],
+      "brier": 0.05797349508659702,
+      "coverage": 1.0,
+      "ece": 0.04817432438384959,
+      "n": 409,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 409
+    },
+    "partial_occlusion": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 14,
+          "observed": 0.0,
+          "predicted": 0.027777777777777773
+        },
+        {
+          "bin": 1,
+          "n": 11,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 426,
+          "observed": 0.9272300469483568,
+          "predicted": 0.8917403146870551
+        }
+      ],
+      "brier": 0.06650472430857078,
+      "coverage": 1.0,
+      "ece": 0.04048229452816721,
+      "n": 451,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 451
+    },
+    "poor_depth": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 22,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 16,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 605,
+          "observed": 0.13553719008264462,
+          "predicted": 0.8917395687995844
+        }
+      ],
+      "brier": 0.6498736288675738,
+      "coverage": 1.0,
+      "ece": 0.7186835929002483,
+      "n": 643,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 643
+    },
+    "sensor_failure": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 15,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 8,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 378,
+          "observed": 0.9391534391534392,
+          "predicted": 0.89174722044537
+        }
+      ],
+      "brier": 0.05729051599604418,
+      "coverage": 1.0,
+      "ece": 0.05071375894842097,
+      "n": 401,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 401
+    },
+    "sparse": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 18,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 15,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 833,
+          "observed": 0.9603841536614646,
+          "predicted": 0.8917367225938353
+        }
+      ],
+      "brier": 0.04224782017391074,
+      "coverage": 1.0,
+      "ece": 0.07093915713549098,
+      "n": 866,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 866
+    },
+    "stationary": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 18,
+          "observed": 0.0,
+          "predicted": 0.027777777777777776
+        },
+        {
+          "bin": 1,
+          "n": 15,
+          "observed": 0.0,
+          "predicted": 0.25
+        },
+        {
+          "bin": 2,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 3,
+          "n": 0,
+          "observed": null,
+          "predicted": null
+        },
+        {
+          "bin": 4,
+          "n": 833,
+          "observed": 0.9603841536614646,
+          "predicted": 0.8917367225938353
+        }
+      ],
+      "brier": 0.04224782017391074,
+      "coverage": 1.0,
+      "ece": 0.07093915713549098,
+      "n": 866,
+      "target": "synthetic metric observation within0.25m; spurious=false",
+      "total": 866
+    }
+  },
+  "successes": [
+    0,
+    0,
+    0,
+    587,
+    663
+  ],
+  "target": "synthetic position error<=0.25m; spurious=false",
+  "unseen_bin_policy": "abstain; no raw-confidence probability fallback"
+}

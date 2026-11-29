@@ -188,3 +188,12 @@ expected blocked/incomplete cases. Actual host recorded30-frame diagnostic endur
 rehearsal rejects a requested60s span; a shutdown-race failure was retained/fixed.
 Public scoped evidence:results/phase17_software; physical trials0. No host/recorded
 measurement is relabeled as fresh VENTUNO, BLE or mechanical validation.
+
+## Phase18 frozen-protocol replication
+
+Design9a5fad8 and tested infrastructure f94512b precede2400 runs/240 sequences.
+Heldout200 sequences in20 seed blocks,160 hazard episodes/method. Full serialized
+replay matches inputs/labels/episodes/logical outputs. Negative tradeoffs, block effects,
+calibration shift, sensitivity and1359 inferred failure cases are preserved. Primary
+source/archive:results/phase18_study_v1; final analysis/report/figures v2. No real/
+physical/user success is inferred; see docs/phase18/IMPLEMENTATION_REPORT.md.

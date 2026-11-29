@@ -107,21 +107,20 @@ def figures(study, analysis, output):
     ax.set_title("Cause candidates require review; zero does not validate an unobserved stage")
     finish(fig, "error_candidates")
     fig, ax = plt.subplots(figsize=(6, 4), layout="constrained")
+    coincident = {}
     for m in ("risk_gated", "risk_same_score_no_gate", "no_dedup", "no_motion_gate"):
         if m not in by_method:
             continue
         r = by_method[m]
-        ax.scatter(float(r["false_cues_per_min"]), int(r["missed"]) + int(r["late"]), color=".2")
-        ax.annotate(
-            labels[m],
-            (float(r["false_cues_per_min"]), int(r["missed"]) + int(r["late"])),
-            xytext=(4, 4),
-            textcoords="offset points",
-        )
+        point = (float(r["false_cues_per_min"]), int(r["missed"]) + int(r["late"]))
+        coincident.setdefault(point, []).append(labels[m])
+    for point, keys in coincident.items():
+        ax.scatter(*point, color=".2")
+        ax.annotate("/".join(keys), point, xytext=(4, 4), textcoords="offset points")
     ax.set(
         xlabel="False virtual cues/min",
         ylabel="Missed or late episodes",
-        title="Matched ablations; coincident points may overlap",
+        title="Matched ablations; shared points have combined labels",
     )
     finish(fig, "ablations")
     calibration = read_json(analysis / "calibration.json")
@@ -202,6 +201,10 @@ def figures(study, analysis, output):
             label="Actor observation present",
         )
         ax.axvline(case["deadline_s"], color=".4", linestyle="--", label="Deadline")
+        if case["first_alert_s"] is not None:
+            ax.axvline(case["first_alert_s"], color=".6", linestyle=":", label="First matched cue")
+        else:
+            ax.text(0.98, 0.45, "No matched cue in episode", transform=ax.transAxes, ha="right")
         ax.set(
             ylim=(-0.1, 1.2),
             xlabel="Scenario time (s)",

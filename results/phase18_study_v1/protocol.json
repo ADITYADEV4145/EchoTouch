@@ -1,0 +1,7 @@
+{
+  "config_sha256": "bc6d99ecc59022237464ddb37a57b0c7087c122311d5c513a5a4fc1a558fa3f6",
+  "design_commit": "9a5fad8",
+  "protocol_path": "docs/phase18/PROTOCOL.md",
+  "protocol_sha256": "d223856cf4a1e949721c3656c29944262d6f2e249ca08b3228fcc29640aa800c",
+  "scope": "prospective synthetic replication; reused known templates; exploratory"
+}

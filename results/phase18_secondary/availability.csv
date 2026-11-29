@@ -1,0 +1,11 @@
+accepted_during_unavailability,guidance_unavailability_validated,method,scope,sensor_unavailability_recall,unavailability_detected_ticks,unavailable_ticks
+0,False,fixed,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,no_dedup,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,no_motion_gate,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,phase5_C_matched_budget,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",0.09090909090909091,20,220
+0,False,risk_fixed,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,risk_gated,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,risk_no_uncertainty,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,risk_same_score_no_gate,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,temporal,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220
+0,False,threshold,"dependent logical sensor-health ticks, not physical disconnect or guidance validation",1.0,220,220

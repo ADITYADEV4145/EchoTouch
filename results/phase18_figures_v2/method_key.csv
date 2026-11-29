@@ -1,0 +1,11 @@
+key,method
+A,threshold
+B,fixed
+C,temporal
+D,phase5_C_matched_budget
+E,risk_fixed
+F,risk_no_uncertainty
+G,risk_gated
+H,risk_same_score_no_gate
+I,no_motion_gate
+J,no_dedup

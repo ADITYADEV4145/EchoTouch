@@ -1,0 +1,30 @@
+{
+  "added_analysis_files": [
+    "phase18/secondary.py"
+  ],
+  "changed_analysis_or_test_files": [
+    "phase18/figures.py",
+    "phase18/summarize.py",
+    "tests/test_phase18_research.py"
+  ],
+  "design_commit": "9a5fad8",
+  "measured_primary_commit": "f94512b",
+  "numerical_tables_unchanged_after_case_refinement": [
+    "baseline_table.csv",
+    "block_metrics.csv",
+    "strata.csv",
+    "latency.csv",
+    "risk_ranking.csv",
+    "coverage_risk.csv",
+    "deadline_sensitivity.csv",
+    "error_counts.csv",
+    "calibration.json",
+    "summary.json"
+  ],
+  "presentation_refinement": "Coincident ablation points share G/I label; numbers unchanged",
+  "primary_source_manifest_sha256": "03a40b73c4ed8a871164b0f7cab6e233ca9286541bb76111cf13a9e76973a39c",
+  "production_runner_policy_config_unchanged": true,
+  "publication_source_manifest_sha256": "5255049b1839583fc9d7827ec69862afad0b93d3f4b2517d43f93a88608dbcf7",
+  "schema": 1,
+  "scope": "Late analysis/presentation and legacy availability semantic correction disclosed; primary experiment immutable"
+}

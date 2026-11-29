@@ -1,0 +1,1214 @@
+{
+  "cause_candidates": [
+    "SCHEDULING_FAILURE"
+  ],
+  "cause_status": "INFERRED_REQUIRES_INDEPENDENT_REVIEW",
+  "deadline_s": 1.2000000000000002,
+  "evidence": [
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 2,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.5826940732973798,
+        "closing_m_s": 0.7264031105813679,
+        "lower_distance_m": 2.6002720009985296,
+        "reliability": 0.9026761326151719,
+        "score": 0.2696585704004374,
+        "terms": [
+          [
+            "distance",
+            0.3499319997503676
+          ],
+          [
+            "motion",
+            0.17280710702819224
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            0.4
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 3.308771571887231,
+        "urgency": 0,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 0.4,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 3,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.5393772860286895,
+        "closing_m_s": 0.7812491776223742,
+        "lower_distance_m": 2.519496679544825,
+        "reliability": 0.9530275718467734,
+        "score": 0.33924634114511026,
+        "terms": [
+          [
+            "distance",
+            0.37012583011379374
+          ],
+          [
+            "motion",
+            0.2895684556816751
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            0.6
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 2.8417261772732996,
+        "urgency": 0,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 0.6,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 4,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.3993654449512384,
+        "closing_m_s": 0.779734073818975,
+        "lower_distance_m": 2.351725275813909,
+        "reliability": 0.8024534956995802,
+        "score": 0.3732176873505284,
+        "terms": [
+          [
+            "distance",
+            0.4120686810465227
+          ],
+          [
+            "motion",
+            0.38625983631318517
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            0.8
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 2.4549606547472593,
+        "urgency": 0,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 0.8,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 5,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.252774483870885,
+        "closing_m_s": 0.787372452174545,
+        "lower_distance_m": 2.1220414641075056,
+        "reliability": 0.8323006573120406,
+        "score": 0.4475193469472497,
+        "terms": [
+          [
+            "distance",
+            0.4694896339731236
+          ],
+          [
+            "motion",
+            0.4848792500665846
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 2.0604829997336616,
+        "urgency": 0,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 1.0,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 6,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.35714761123522903,
+        "closing_m_s": 0.7589359144056335,
+        "lower_distance_m": 2.0053671050944355,
+        "reliability": 0.7163862671402853,
+        "score": 0.43292706143878346,
+        "terms": [
+          [
+            "distance",
+            0.4986582237263911
+          ],
+          [
+            "motion",
+            0.4930492588498304
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 2.0278029646006783,
+        "urgency": 0,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 1.2,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [
+        {
+          "duration_s": 0.15,
+          "score": 0.5185911698173952,
+          "sector": 0,
+          "timestamp_s": 1.4,
+          "track_ids": [
+            "main"
+          ],
+          "urgency": 1
+        }
+      ],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 7,
+      "intents": [
+        {
+          "cancellation": "cancel_on_sensor_controller_fault_resolution_or_shutdown",
+          "created_s": 1.4,
+          "deadline_s": 1.7999999999999998,
+          "direction": "left",
+          "expires_s": 1.7999999999999998,
+          "hazard_ids": [
+            "hazard:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"main\"]"
+          ],
+          "information": "spatial_awareness",
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"7\",0]",
+          "max_duration_s": 0.15,
+          "pattern": "left_obstacle",
+          "physical_output": false,
+          "priority": "awareness",
+          "required_capabilities": [
+            "virtual_patterns_v1",
+            "bounded_duration",
+            "cancellation"
+          ],
+          "urgency": 1
+        }
+      ],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.30502693605969533,
+        "closing_m_s": 0.7907532576426665,
+        "lower_distance_m": 1.8330289474580392,
+        "reliability": 0.8770830472612476,
+        "score": 0.5185911698173952,
+        "terms": [
+          [
+            "distance",
+            0.5417427631354902
+          ],
+          [
+            "motion",
+            0.575045173884906
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 1.6998193044603762,
+        "urgency": 1,
+        "usable": true
+      },
+      "scheduler_state": "alert_eligible",
+      "sensor_available": true,
+      "timestamp_s": 1.4,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": [
+        {
+          "cue": {
+            "duration_s": 0.15,
+            "score": 0.5185911698173952,
+            "sector": 0,
+            "timestamp_s": 1.4,
+            "track_ids": [
+              "main"
+            ],
+            "urgency": 1
+          },
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"7\",0]",
+          "pattern": "left_obstacle",
+          "physical_output": false,
+          "state": "virtual_accepted"
+        },
+        {
+          "cancellations": [],
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"7\",0]",
+          "physical_output": false,
+          "state": "acknowledged"
+        }
+      ]
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 8,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.4553860237956617,
+        "closing_m_s": 0.7162038654046351,
+        "lower_distance_m": 1.7735092949562221,
+        "reliability": 0.7000878407961185,
+        "score": 0.46135974603943325,
+        "terms": [
+          [
+            "distance",
+            0.5566226762609445
+          ],
+          [
+            "motion",
+            0.5279083517842649
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 1.8883665928629403,
+        "urgency": 1,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 1.6,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 9,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.4403752724561688,
+        "closing_m_s": 0.8009187222426465,
+        "lower_distance_m": 1.5325457952070092,
+        "reliability": 0.8387825989616007,
+        "score": 0.5663808470726741,
+        "terms": [
+          [
+            "distance",
+            0.6168635511982477
+          ],
+          [
+            "motion",
+            0.6598581369654132
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 1.3605674521383473,
+        "urgency": 1,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 1.8,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 10,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.4117180162106857,
+        "closing_m_s": 0.8276857138207735,
+        "lower_distance_m": 1.3943560913420427,
+        "reliability": 0.9113024294113973,
+        "score": 0.6234139621499412,
+        "terms": [
+          [
+            "distance",
+            0.6514109771644894
+          ],
+          [
+            "motion",
+            0.7191706156495163
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 1.1233175374019346,
+        "urgency": 1,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 2.0,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 11,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.34862115706269625,
+        "closing_m_s": 0.7591915026152848,
+        "lower_distance_m": 1.2773506647593986,
+        "reliability": 0.7145333893562928,
+        "score": 0.5771734437776651,
+        "terms": [
+          [
+            "distance",
+            0.6806623338101503
+          ],
+          [
+            "motion",
+            0.7413534147436003
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 1.0345863410255989,
+        "urgency": 1,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 2.2,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 12,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.3782084411421149,
+        "closing_m_s": 0.7361362977056407,
+        "lower_distance_m": 1.1246695860798877,
+        "reliability": 0.6938895974867045,
+        "score": 0.5977069540550656,
+        "terms": [
+          [
+            "distance",
+            0.7188326034800281
+          ],
+          [
+            "motion",
+            0.7849902645953054
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.8600389416187785,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 2.4,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [
+        {
+          "duration_s": 0.15,
+          "score": 0.6973405976654407,
+          "sector": 0,
+          "timestamp_s": 2.6,
+          "track_ids": [
+            "main"
+          ],
+          "urgency": 2
+        }
+      ],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 13,
+      "intents": [
+        {
+          "cancellation": "cancel_on_sensor_controller_fault_resolution_or_shutdown",
+          "created_s": 2.6,
+          "deadline_s": 3.0,
+          "direction": "left",
+          "expires_s": 3.0,
+          "hazard_ids": [
+            "hazard:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"main\"]"
+          ],
+          "information": "spatial_awareness",
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"13\",0]",
+          "max_duration_s": 0.15,
+          "pattern": "left_obstacle",
+          "physical_output": false,
+          "priority": "urgent",
+          "required_capabilities": [
+            "virtual_patterns_v1",
+            "bounded_duration",
+            "cancellation"
+          ],
+          "urgency": 2
+        }
+      ],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.45106821621381527,
+        "closing_m_s": 0.7255038687309796,
+        "lower_distance_m": 0.9711570315646607,
+        "reliability": 0.886614468129986,
+        "score": 0.6973405976654407,
+        "terms": [
+          [
+            "distance",
+            0.7572107421088348
+          ],
+          [
+            "motion",
+            0.8314455271410908
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.6742178914356367,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "alert_eligible",
+      "sensor_available": true,
+      "timestamp_s": 2.6,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": [
+        {
+          "cue": {
+            "duration_s": 0.15,
+            "score": 0.6973405976654407,
+            "sector": 0,
+            "timestamp_s": 2.6,
+            "track_ids": [
+              "main"
+            ],
+            "urgency": 2
+          },
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"13\",0]",
+          "pattern": "left_obstacle",
+          "physical_output": false,
+          "state": "virtual_accepted"
+        },
+        {
+          "cancellations": [],
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"13\",0]",
+          "physical_output": false,
+          "state": "acknowledged"
+        }
+      ]
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 14,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.4654460386726459,
+        "closing_m_s": 0.6957701714744773,
+        "lower_distance_m": 0.8485612484440881,
+        "reliability": 0.8534977749081376,
+        "score": 0.7110291630127985,
+        "terms": [
+          [
+            "distance",
+            0.787859687888978
+          ],
+          [
+            "motion",
+            0.8719792115394055
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.512083153842378,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 2.8,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 15,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.41341335752011715,
+        "closing_m_s": 0.6485998455243247,
+        "lower_distance_m": 0.6950951689281866,
+        "reliability": 0.76209619352134,
+        "score": 0.7097578809446431,
+        "terms": [
+          [
+            "distance",
+            0.8262262077679534
+          ],
+          [
+            "motion",
+            0.9322336789827672
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.27106528406893116,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 3.0,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 16,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.46512388241473873,
+        "closing_m_s": 0.6081579830793165,
+        "lower_distance_m": 0.6155995354007349,
+        "reliability": 0.8247337169761624,
+        "score": 0.7527640356998736,
+        "terms": [
+          [
+            "distance",
+            0.8461001161498163
+          ],
+          [
+            "motion",
+            0.9623492014402718
+          ],
+          [
+            "direction",
+            0.0
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.1506031942389129,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 3.2,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 17,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.46617267431274595,
+        "closing_m_s": 0.447433457021415,
+        "lower_distance_m": 0.49225492725439696,
+        "reliability": 0.8392203351875475,
+        "score": 0.8086559548039383,
+        "terms": [
+          [
+            "distance",
+            0.8769362681864008
+          ],
+          [
+            "motion",
+            1.0
+          ],
+          [
+            "direction",
+            0.3403143685481025
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.0,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 3.4,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 18,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.43102815723526183,
+        "closing_m_s": 0.3489605211795528,
+        "lower_distance_m": 0.42150666390465064,
+        "reliability": 0.7770391894950852,
+        "score": 0.802161931821084,
+        "terms": [
+          [
+            "distance",
+            0.8946233340238373
+          ],
+          [
+            "motion",
+            1.0
+          ],
+          [
+            "direction",
+            0.5340843699333384
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.0,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 3.6,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 19,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.4007237029067269,
+        "closing_m_s": 0.0,
+        "lower_distance_m": 0.33072370290672687,
+        "reliability": 0.9549897564854917,
+        "score": 0.926218431437099,
+        "terms": [
+          [
+            "distance",
+            0.9173190742733183
+          ],
+          [
+            "motion",
+            1.0
+          ],
+          [
+            "direction",
+            0.9656177330737558
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.0,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 3.8,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [
+        {
+          "duration_s": 0.15,
+          "score": 0.7612965833346583,
+          "sector": 2,
+          "timestamp_s": 4.0,
+          "track_ids": [
+            "main"
+          ],
+          "urgency": 2
+        }
+      ],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [],
+      "frame": 20,
+      "intents": [
+        {
+          "cancellation": "cancel_on_sensor_controller_fault_resolution_or_shutdown",
+          "created_s": 4.0,
+          "deadline_s": 4.4,
+          "direction": "center",
+          "expires_s": 4.4,
+          "hazard_ids": [
+            "hazard:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"main\"]"
+          ],
+          "information": "spatial_awareness",
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"20\",2]",
+          "max_duration_s": 0.15,
+          "pattern": "ahead_obstruction",
+          "physical_output": false,
+          "priority": "urgent",
+          "required_capabilities": [
+            "virtual_patterns_v1",
+            "bounded_duration",
+            "cancellation"
+          ],
+          "urgency": 2
+        }
+      ],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.4608902714431928,
+        "closing_m_s": 0.0,
+        "lower_distance_m": 0.39089027144319277,
+        "reliability": 0.6623631543918115,
+        "score": 0.7612965833346583,
+        "terms": [
+          [
+            "distance",
+            0.9022774321392018
+          ],
+          [
+            "motion",
+            1.0
+          ],
+          [
+            "direction",
+            0.654950770703961
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.0,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "alert_eligible",
+      "sensor_available": true,
+      "timestamp_s": 4.0,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": [
+        {
+          "cue": {
+            "duration_s": 0.15,
+            "score": 0.7612965833346583,
+            "sector": 2,
+            "timestamp_s": 4.0,
+            "track_ids": [
+              "main"
+            ],
+            "urgency": 2
+          },
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"20\",2]",
+          "pattern": "ahead_obstruction",
+          "physical_output": false,
+          "state": "virtual_accepted"
+        },
+        {
+          "cancellations": [],
+          "intent_id": "intent:[\"synthetic\",\"simulated-noisy-metric-input-not-ground-truth-or-camera-calibration\",1,\"20\",2]",
+          "physical_output": false,
+          "state": "acknowledged"
+        }
+      ]
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 21,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.5321663610747582,
+        "closing_m_s": 0.0,
+        "lower_distance_m": 0.4621663610747582,
+        "reliability": 0.845252020399102,
+        "score": 0.8140506721791253,
+        "terms": [
+          [
+            "distance",
+            0.8844584097313104
+          ],
+          [
+            "motion",
+            1.0
+          ],
+          [
+            "direction",
+            0.33516183762872753
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": 0.0,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 4.2,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    },
+    {
+      "accepted": [],
+      "actor_observed": true,
+      "decisions": [],
+      "depth_std_m": 0.035,
+      "eligibility_reasons": [
+        "delivered_repeat_suppressed"
+      ],
+      "frame": 22,
+      "intents": [],
+      "physical_actuation": null,
+      "risk": {
+        "closest_approach_m": 0.6954268294307583,
+        "closing_m_s": 0.0,
+        "lower_distance_m": 0.6254268294307583,
+        "reliability": 0.908364416710347,
+        "score": 0.47852076923971537,
+        "terms": [
+          [
+            "distance",
+            0.8436432926423104
+          ],
+          [
+            "motion",
+            0.0
+          ],
+          [
+            "direction",
+            0.17948541044758415
+          ],
+          [
+            "persistence",
+            1.0
+          ],
+          [
+            "class",
+            0.75
+          ]
+        ],
+        "ttc_s": null,
+        "urgency": 2,
+        "usable": true
+      },
+      "scheduler_state": "not_eligible",
+      "sensor_available": true,
+      "timestamp_s": 4.4,
+      "tracking": "oracle_identity; not real tracker validation",
+      "virtual_delivery": []
+    }
+  ],
+  "family": "crossing",
+  "first_alert_s": 1.4,
+  "frame_range": [
+    2,
+    22
+  ],
+  "hazard_id": "main@0.4",
+  "hazard_type": "latent_future_envelope_or_near_corridor",
+  "method": "risk_gated",
+  "onset_s": 0.4,
+  "outcome": "late",
+  "resolution_s": 4.6,
+  "seed": 188000,
+  "sequence": "heldout-crossing-188000",
+  "split": "heldout",
+  "unobserved_stages": [
+    "real_perception",
+    "real_tracking",
+    "wireless_transport",
+    "physical_actuation"
+  ]
+}

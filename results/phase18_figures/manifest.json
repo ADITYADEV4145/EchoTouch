@@ -1,0 +1,17 @@
+{
+  "method_keys": {
+    "fixed": "B",
+    "no_dedup": "J",
+    "no_motion_gate": "I",
+    "phase5_C_matched_budget": "D",
+    "risk_fixed": "E",
+    "risk_gated": "G",
+    "risk_no_uncertainty": "F",
+    "risk_same_score_no_gate": "H",
+    "temporal": "C",
+    "threshold": "A"
+  },
+  "physical_data_plotted": false,
+  "risk_score_probability_claim": false,
+  "scope": "all figures derived from actual synthetic study outputs"
+}

@@ -226,3 +226,10 @@ materials, fasteners, force limits and battery part remain unresolved until meas
 Do not map the manufacturer ambient range to die/contact limits. Optional exact-label
 Linux warnings cannot certify physical safety. Manual60/180/300s diagnostic proposals
 are not final intended-use endurance; blank thresholds remain BLOCKED.
+
+## Phase18 prospective template replication
+
+Freeze protocol/config and tested source before new heldout execution. Preserve all
+negative results and split source/group blocks. Never apply Brier/ECE to heuristic
+risk; only development-fitted named correctness estimates qualify. Whole-seed paired
+intervals remain conditional exploratory evidence, not safety significance.

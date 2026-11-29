@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a camera near the white-cane handle, a separately carried VENTUNO Q enclosure and a wireless four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 17 adds bounded host health monitoring, diagnostic endurance tools and measured-build protocols for a cane camera with separately carried compute. **616 software tests pass; four hardware tests remain skipped.** Physical dimensions, power, cooling, cable and BLE acceptance still require lab measurements. [Phase 17 report](docs/phase17/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 18 freezes the evaluation protocol before 2,400 synthetic configuration runs. **633 tests pass; four hardware tests remain skipped.** The same-score uncertainty gate reduces false cues **95 → 63**, but increases complete misses **8 → 24** across 160 held-out hazards. Real hazard accuracy and user benefit remain unproven. [Measured report](docs/phase18/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -97,6 +97,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **20 · Independent wearable channels** | v4 firmware, per-channel timelines/expiry, persistent emergency gate, five target build checks and native/PTY diagnostics; physical output remains unqualified | [Phase 15 report](docs/phase15/IMPLEMENTATION_REPORT.md) |
 | **21 · Integrated runtime software** | Seven modes in the existing coordinator, v4 delivery queue, supervisor and causal timing; 40-frame native/replay match, 17 scripted fault/config controls and 30 recorded CPU frames; no new physical trials | [Phase 16 report](docs/phase16/IMPLEMENTATION_REPORT.md) · [Evidence](docs/phase16/evidence/checks.json) |
 | **22 · Physical reliability preparation** | Optional Linux health feeds the existing supervisor; diagnostic endurance and mass/power/ACK tools; measured mount, power, cooling, cable and maintenance protocols; physical acceptance remains blocked | [Phase 17 report](docs/phase17/IMPLEMENTATION_REPORT.md) · [Build and risks](docs/phase17/BUILD_MAINTENANCE_AND_RISKS.md) |
+| **23 · Prospective research replication** | Frozen protocol, independent-label/review tools, ten matched methods, 20 held-out seed blocks, exact serialized replay, calibration shift diagnostics and 1,359 inferred failure cases; adverse outcomes retained | [Protocol](docs/phase18/PROTOCOL.md) · [Results](results/phase18_report_v2/REPORT.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -402,3 +403,22 @@ independent calibration, and reviewed off-body wristband tests. Moving-cane guid
 physical endurance/power/thermal measurements and participant evaluation remain ahead.
 [Launch and reproduction](docs/phase16/REPRODUCE_AND_DEPLOY.md) ·
 [Hardware acceptance gates](docs/phase16/HARDWARE_ACCEPTANCE.md)
+
+### Phase 18: fewer false cues can mean more complete misses
+
+| Policy | Complete misses | Late episodes | False cues |
+|---|---:|---:|---:|
+| Same score, without the extra uncertainty gate | 8 | 101 | 95 |
+| With the uncertainty gate | 24 | 89 | 63 |
+
+These are **160 synthetic hazard episodes per method**, from 200 held-out sequences
+in 20 seed blocks using known templates. They are not real recordings or participants.
+The independent annotation workflow is ready; qualifying real hazard labels are absent.
+
+![Synthetic comparison: keys follow the linked report table order](results/phase18_figures_v2/comparison.png)
+
+Global calibration also hides poor-depth and camera-motion failure. The next research
+step needs independent labels and continuous, meaningful moving-camera hazard data.
+[Results and conditional intervals](results/phase18_report_v2/REPORT.md) ·
+[Failure evidence and limits](docs/phase18/INTERPRETATION_NOTES.md) ·
+[Reproduce](docs/phase18/REPRODUCE.md)

@@ -117,7 +117,11 @@ def summarize(study, output):
                     db.write(json.dumps(record, sort_keys=True, allow_nan=False) + "\n")
                     if seq.split == "heldout":
                         failure_counts.update((method, c) for c in record["cause_candidates"])
-                        if method == "risk_gated" and case_example is None:
+                        if (
+                            method == "risk_gated"
+                            and record["outcome"] == "missed"
+                            and case_example is None
+                        ):
                             case_example = record
             if seq.split != "heldout":
                 continue

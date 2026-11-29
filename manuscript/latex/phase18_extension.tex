@@ -6,8 +6,7 @@ confirmation. The historical adverse comparison of 23 versus 20 missed-or-late h
 is retained in its original scope; subsequent results do not replace it.
 
 \subsection{Protocol and ground truth}
-Ten existing policies share identical serialized observations and the same four-cues-
-per-minute virtual budget: distance, fixed priority, temporal threshold, legacy Phase5C,
+Ten existing policies share identical serialized observations and the same rolling-window allowance (four cues in60s, reset per scene): distance, fixed priority, temporal threshold, legacy Phase5C,
 fixed/context risk, uncertainty gating, same-score no-extra-gate, and motion/deduplication
 ablations. Legacy gates differ, preventing a pure scoring-only interpretation.
 Two development and two validation seed blocks precede 20 held-out seed blocks, each
@@ -22,8 +21,8 @@ are descriptive guards, not justified clinical noninferiority margins. No p-valu
 superiority decision or policy selection on held-out results is made.
 
 Synthetic labels remain independent noiseless trajectory/envelope definitions, with
-oracle identities/sectors and a nominal0.8s deadline. Sensitivity recomputes outcomes
-at0.4/0.8/1.2s offsets without changing accepted cues. The camera-motion family contains
+oracle identities/sectors and a nominal 0.8s deadline. Sensitivity recomputes outcomes
+at 0.4/0.8/1.2s offsets without changing accepted cues. The camera-motion family contains
 no hazard episodes, so its hazard rates are undefined; it cannot establish motion
 robustness. Low light, real identity switches, cane-mounted hazards and radio/body
 occlusion remain separate missing-data strata.
@@ -40,12 +39,12 @@ Intervals resample whole held-out seed blocks, carrying all methods and template
 with 2000 draws and a fixed random seed. They are conditional on the simulator, not
 recording- or participant-population intervals. Risk scores are heuristic. Probability
 calibration instead evaluates development-fitted frequencies of a separate synthetic
-measurement-correctness event (position error at most0.25m; spurious detections false).
+measurement-correctness event (position error at most 0.25m; spurious detections false).
 Unseen bins abstain. Reliability/Brier/ECE and selective coverage/error are not hazard
 probability or real-depth calibration claims.
 
 Each missed/late event links frame ranges, availability, simulated actor observation,
-risk/eligibility, decisions/intents and virtual delivery evidence. Multi-label root-cause
+risk and eligibility, decisions/intents and virtual delivery evidence. Multi-label root-cause
 candidates are inferred and require independent review. Real perception, physical
 transport and actuation are unobserved, not validated by zero attributed failures.
 
@@ -54,9 +53,25 @@ transport and actuation are unobserved, not validated by zero attributed failure
 \begin{center}\small\input{generated/phase18_results_table.tex}\end{center}
 \input{generated/phase18_results_text.tex}
 }{\notperformed{New held-out results have not yet been generated.}}
-\IfFileExists{../../results/phase18_figures/comparison.pdf}{
+The uncertainty gate reduced false cues from 95 to 63 but increased complete misses
+from 8 to 24 (missed-or-late 109 to 113), failing the declared no-increased-miss guard.
+Fixed risk had 97 combined failures versus 137 for fixed priority, conditional on the
+simulator's trajectory/oracle assumptions. The primary denominator was 160 hazard
+episodes per method across 200 held-out sequences. No general superiority follows.
+Aggregate measurement-correctness ECE was 0.00376 but approximately 0.719 in poor-depth
+and camera-motion strata, showing that pooled calibration can hide conditional failure.
+
+The four-cue rolling-window allowance restarts in every eight-second scene; normalized
+cues/min is therefore not a sustained four-per-minute rate guarantee. The no-motion
+ablation matched gating, but its camera-motion family has no hazards. Presentation-only
+case refinement and secondary availability exports were completed after primary
+inspection, with original outputs and separate analysis sources preserved. Legacy
+health transition events were separately reconstructed as state for diagnostic
+availability; the original event counter and all primary outcomes were retained.
+
+\IfFileExists{../../results/phase18_figures_v2/comparison.pdf}{
 \begin{figure}[htbp]\centering
-\includegraphics[width=\linewidth]{../../results/phase18_figures/comparison.pdf}
+\includegraphics[width=\linewidth]{../../results/phase18_figures_v2/comparison.pdf}
 \caption{Measured synthetic held-out episodes and accepted virtual cue burden.
 Keys A--J follow table order; denominators accompany the source figure. No physical/user outcome.}
 \end{figure}}{}

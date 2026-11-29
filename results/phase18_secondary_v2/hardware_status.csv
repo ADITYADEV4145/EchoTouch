@@ -1,0 +1,8 @@
+metric,scope,status,value
+camera_to_decision_ms,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,
+decision_to_controller_ms,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,
+physical_actuation_ms,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,
+end_to_end_ms,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,
+physical_packet_delivery,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,
+physical_watchdog_expiry,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,
+physical_reconnect_s,Phase18 scheduler study has no physical transport/actuation/capture evidence,NOT MEASURED,

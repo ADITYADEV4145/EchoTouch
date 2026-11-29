@@ -1,0 +1,94 @@
+{
+  "cause_review_status": "INFERRED_REQUIRES_INDEPENDENT_REVIEW",
+  "dependency_check": {
+    "packages": 26,
+    "status": "PASS"
+  },
+  "failure_cases_all_splits": 1359,
+  "final_presentation_check": {
+    "log_sha256": "75a3fc73fc9b42779ebf0394592d0f22bf0dec2629b584a766064cbcc05ac08a",
+    "research_tests_passed": 17,
+    "scope": "After labels-only coincident-point refinement",
+    "seconds": 8.0
+  },
+  "historical": {
+    "event_rows": 936,
+    "match": true,
+    "runs": 1170
+  },
+  "manuscript": {
+    "overfull_or_undefined_messages": 0,
+    "pages": 23,
+    "pdf_accessibility_certified": false,
+    "pdf_sha256": "8b1ed0a4c8dca53d7b07ff42b35d65cec6cdf7aa5a9a079bf292adedb51459de",
+    "status": "COMPILED",
+    "visual_review": "New appendix pages21-23 and bibliography page11 inspected; figures inspected separately"
+  },
+  "materialized_dataset": "Source/hash/group validation PASS; protocol/config bytes equal9a5fad8",
+  "phase": 18,
+  "physical_latency": null,
+  "primary": {
+    "hazard_episodes_per_method": 160,
+    "heldout_seed_blocks": 20,
+    "heldout_sequences": 200,
+    "logical_sha256": "eeb5fdbd91e2365d19b012db89e74671e06c9c179617405f39dafdc9fdd7b017",
+    "methods": 10,
+    "physical_trials": 0,
+    "policy_sha256": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b",
+    "runs": 2400,
+    "sequences": 240,
+    "source_manifest_sha256": "03a40b73c4ed8a871164b0f7cab6e233ca9286541bb76111cf13a9e76973a39c"
+  },
+  "private_log_sha256": {
+    "echotouch-phase18-analysis.txt": "1df0d089462e85bcacc3529f40b8104dd45b8c88878a5de7d8025b3c6642e9c8",
+    "echotouch-phase18-analysis2.txt": "1df0d089462e85bcacc3529f40b8104dd45b8c88878a5de7d8025b3c6642e9c8",
+    "echotouch-phase18-final-tools.txt": "e70b7be46f2a9b232acede12f251f15ecb4547001c953a2e9f0cf99a1a47ec13",
+    "echotouch-phase18-historical.txt": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f",
+    "echotouch-phase18-infrastructure-full.txt": "f05940346826c8a71fd72db2517e42b7560e578630d6d4b6bd71466b6c6b86ef",
+    "echotouch-phase18-manuscript-release.txt": "996adab3980713d346a4e4822279897ff405bd991b007ae636c495212f0966a1",
+    "echotouch-phase18-manuscript.txt": "beadce32e37cc5db6e60ab13da7c8f920d3b8e59e5ac9de498a5bd1bc06744ae",
+    "echotouch-phase18-manuscript2.txt": "b1367b646c1d3698ad36425bca8ddfa12a2f337538234ec3fbda07808cc986bb",
+    "echotouch-phase18-manuscript3.txt": "89e1044a4ee28d9cce96d4a5419e3e356fb1f286cddac2e15855251ea715cbad",
+    "echotouch-phase18-post-analysis-tests.txt": "719bbe3448d98dd1f87798d6ae9938d6a29f774a8a532d6bbac7f67c01c2ac97",
+    "echotouch-phase18-post-analysis-tests2.txt": "94593afa6a5157398cbc9541e3213aea6770b46b2bd6ec8216466d3a737a1963",
+    "echotouch-phase18-protocol-tests.txt": "6c7812d7118ff9f3e341f006a4d1264241769f0651dda2512445266fbf6df629",
+    "echotouch-phase18-release-full.txt": "22ac5ba20cf0ce1ebe5f5cf3ea9644e67d6de13a673eb5fda875d21efbc46b6a",
+    "echotouch-phase18-replay.txt": "6086244d8db83b189ed9155b2b0c229047d9fce136f02f51b19e427f3f468c24",
+    "echotouch-phase18-runtime.txt": "18fa856f940ba3c58ceb1df1d9c770a545dee8e55b77ba2380edfb947041d2b6",
+    "echotouch-phase18-secondary.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "echotouch-phase18-secondary2.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "echotouch-phase18-study.txt": "6086244d8db83b189ed9155b2b0c229047d9fce136f02f51b19e427f3f468c24"
+  },
+  "protocol_commit": "9a5fad8",
+  "pytest": {
+    "hardware_tests_enabled": false,
+    "loopback_exercised": true,
+    "new_research_cases": 17,
+    "passed": 633,
+    "seconds": 61.57,
+    "skipped": 4
+  },
+  "real_strata": {
+    "participant": "BLOCKED",
+    "real_cane": "BLOCKED",
+    "real_moving": "BLOCKED",
+    "real_static": "BLOCKED"
+  },
+  "ruff_check": "PASS",
+  "ruff_format": "PASS",
+  "runtime_regression": {
+    "detections": 198,
+    "fault_configuration_cases": 17,
+    "faults_pass": true,
+    "frames": 40,
+    "native_pattern_acks": 3,
+    "qualified_metric_commands": 0,
+    "recorded_pairs": 30,
+    "scope": "software/native and separately unannotated recording, not hazard accuracy",
+    "track_observations": 351
+  },
+  "schema": 1,
+  "serialized_replay": "PASS; logical/input/label/episode/heldout metrics identical, CPU costs excluded",
+  "source_scopes": "source-scopes.json; measured primary archive and later analysis-only archive both preserved",
+  "tested_infrastructure_commit": "f94512b"
+}
