@@ -83,7 +83,7 @@ def load_replay(path):
     return result
 
 
-def run(c, output, replay=None):
+def run(c, output, replay=None, *, detailed=False):
     check_config(c)
     policy = Policy.load(c["reference"])
     if c["notification_budget"] != policy.notification_budget:
@@ -232,7 +232,23 @@ def run(c, output, replay=None):
                             logical.update((payload + "\n").encode())
                             trace_file.write(
                                 json.dumps(
-                                    {**record, "host_processing_ns": elapsed}, sort_keys=True
+                                    {
+                                        **record,
+                                        "host_processing_ns": elapsed,
+                                        **(
+                                            {
+                                                "detail": trace
+                                                if not legacy
+                                                else {
+                                                    "legacy": asdict(step),
+                                                    "transport": transport,
+                                                }
+                                            }
+                                            if detailed
+                                            else {}
+                                        ),
+                                    },
+                                    sort_keys=True,
                                 )
                                 + "\n"
                             )

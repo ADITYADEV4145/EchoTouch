@@ -1,0 +1,71 @@
+\section{Prospective synthetic replication and independent-label workflow}
+The Phase18 protocol and split configuration were committed before new held-out
+execution (design commit \texttt{9a5fad8}). This is a prospective replication within
+known synthetic templates, not external preregistration or independent real-world
+confirmation. The historical adverse comparison of 23 versus 20 missed-or-late hazards
+is retained in its original scope; subsequent results do not replace it.
+
+\subsection{Protocol and ground truth}
+Ten existing policies share identical serialized observations and the same four-cues-
+per-minute virtual budget: distance, fixed priority, temporal threshold, legacy Phase5C,
+fixed/context risk, uncertainty gating, same-score no-extra-gate, and motion/deduplication
+ablations. Legacy gates differ, preventing a pure scoring-only interpretation.
+Two development and two validation seed blocks precede 20 held-out seed blocks, each
+containing ten existing templates. Seed novelty is not environmental independence.
+
+The primary outcome is missed-or-late episodes divided by all eligible latent hazard
+episodes, including hazards during sensor loss. Misses and late/timely outcomes are
+reported separately. H1 compares fixed risk with fixed priority. H2 compares gated
+and same-score no-extra-gate false cues/min with a zero-increase complete-miss guard.
+H3 compares gated and fixed-priority burden with a zero-increase failure guard. These
+are descriptive guards, not justified clinical noninferiority margins. No p-values,
+superiority decision or policy selection on held-out results is made.
+
+Synthetic labels remain independent noiseless trajectory/envelope definitions, with
+oracle identities/sectors and a nominal0.8s deadline. Sensitivity recomputes outcomes
+at0.4/0.8/1.2s offsets without changing accepted cues. The camera-motion family contains
+no hazard episodes, so its hazard rates are undefined; it cannot establish motion
+robustness. Low light, real identity switches, cane-mounted hazards and radio/body
+occlusion remain separate missing-data strata.
+
+The annotation extension distinguishes visible objects, obstacles, hazards, measurement
+availability and human versus instrument authority. Whole-package hashes, two independent
+reviews, complete coverage, ambiguity adjudication and session/source group separation
+are required. Paired-unit agreement and onset differences do not certify truth.
+No model predictions become ground truth automatically, and no qualifying independent
+real hazard benchmark was available for this phase.
+
+\subsection{Analysis and failure evidence}
+Intervals resample whole held-out seed blocks, carrying all methods and templates,
+with 2000 draws and a fixed random seed. They are conditional on the simulator, not
+recording- or participant-population intervals. Risk scores are heuristic. Probability
+calibration instead evaluates development-fitted frequencies of a separate synthetic
+measurement-correctness event (position error at most0.25m; spurious detections false).
+Unseen bins abstain. Reliability/Brier/ECE and selective coverage/error are not hazard
+probability or real-depth calibration claims.
+
+Each missed/late event links frame ranges, availability, simulated actor observation,
+risk/eligibility, decisions/intents and virtual delivery evidence. Multi-label root-cause
+candidates are inferred and require independent review. Real perception, physical
+transport and actuation are unobserved, not validated by zero attributed failures.
+
+\subsection{Measured results}
+\IfFileExists{generated/phase18_results_table.tex}{
+\begin{center}\small\input{generated/phase18_results_table.tex}\end{center}
+\input{generated/phase18_results_text.tex}
+}{\notperformed{New held-out results have not yet been generated.}}
+\IfFileExists{../../results/phase18_figures/comparison.pdf}{
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{../../results/phase18_figures/comparison.pdf}
+\caption{Measured synthetic held-out episodes and accepted virtual cue burden.
+Keys A--J follow table order; denominators accompany the source figure. No physical/user outcome.}
+\end{figure}}{}
+
+\subsection{Limits and next evidence}
+No result here establishes real hazard accuracy, improved mobility safety, user
+recognition, accessibility benefit, clinical effectiveness or reduced tactile fatigue.
+Independent annotated recordings with meaningful moving-camera hazards, measured depth,
+physical delivery and appropriately reviewed participant evaluation remain prerequisites.
+Source/config/lock hashes, raw synthetic sequences/traces, event metrics, failure cases
+and reproduction commands accompany the protocol and analysis. Earlier negative results
+and research-assistance disclosures remain intact.

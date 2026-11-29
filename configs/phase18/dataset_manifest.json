@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "strata": [
+    {"id": "synthetic", "source": "src/echotouch/research/scenarios.py", "license": "Project license not selected; internally generated fixtures", "status": "ELIGIBLE_EXPLORATORY", "split_unit": "seed block across ten known templates", "annotation_authority": "synthetic_latent_trajectory", "preprocessing": "serialize primitives once; replay identical observations; no policy sees labels", "config": "configs/phase18/experiment.json"},
+    {"id": "real_static", "records": [], "status": "BLOCKED", "reason": "No reviewed independent hazard benchmark"},
+    {"id": "real_moving", "records": [], "status": "BLOCKED", "reason": "Private recorded diagnostic data lacks reviewed hazard labels; camera pose is not hazard truth"},
+    {"id": "real_cane", "records": [], "status": "BLOCKED", "reason": "No reviewed cane-mounted hazard/metrology data"},
+    {"id": "participant", "records": [], "status": "BLOCKED", "reason": "No ethically approved consented independently labeled participant data"}
+  ],
+  "record_contract": {
+    "required": ["id","source_sha256","split","groups","source","license","stratum","preprocessing","annotation_path","review_paths","calibration_id","hardware_id","firmware_id"],
+    "groups": "Namespaced recording/session/scene/participant acquisition IDs; all related clips remain in one split",
+    "unknown_metadata": "null, never substituted or guessed",
+    "model_outputs": "inference evidence only; never independent hazard truth"
+  }
+}

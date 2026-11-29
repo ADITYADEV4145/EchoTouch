@@ -582,3 +582,16 @@ policy tuning. Primary failure rates, separate miss/late guards, block-level pai
 intervals and nominal/deadline sensitivity are specified. Same-template exploratory
 replication only; no real labels/physical/user effectiveness assumed. Dataset/coverage
 gaps and prior23-versus20 finding retained. See docs/phase18/PROTOCOL.md.
+
+## Phase18B — evaluation infrastructure, before new heldout execution
+
+Extended existing Phase12 annotations with independent object/obstacle/hazard/instrument
+facts, full-pack review hashes, agreement/adjudication and group leakage checks. Added
+opt-in detailed trace to existing matched runner, explicit episode denominators, paired
+seed-block effects, named-target calibration/abstention, deadline sensitivity, inferred
+case database, measured figures/report generation and manuscript methods supplement.
+Default runner logical output is tested identical with frozen inputs. No new primary
+heldout outcome has been generated or inspected at this infrastructure checkpoint.
+Source/policy/label privilege and real-data gaps remain explicit. Full632 tests pass
+with4 hardware skips;16 new research cases, Ruff/format/dependency checks pass.
+Tests/source freeze precede execution; final measurements will be reported separately.
