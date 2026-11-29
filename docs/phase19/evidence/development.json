@@ -1,0 +1,18 @@
+{
+  "draft_lint": "Import/format/long-line/closure binding issues corrected before final tests",
+  "early_software_runs": {
+    "expanded_cases_passed": 50,
+    "final_cases_passed": 52,
+    "initial_unit_cases_passed": 44
+  },
+  "hardware_or_human_failure_outcomes_removed": false,
+  "initial_smoke_source_differs_from_final": "Native source-expiry label clarified to command_expiry_and_lease with explicit lease-state assertion",
+  "intentional_negative_tests": [
+    "missing physical bench record measurements refused",
+    "edited PASS matrix cannot authorize physical/participant modes",
+    "duplicate/tampered ZIP rejected",
+    "unknown/mismatched release mode rejected"
+  ],
+  "physical_experiments_attempted": false,
+  "schema": 1
+}

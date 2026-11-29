@@ -226,3 +226,11 @@ hazards. New seeds reuse known templates/oracle identities and future-trajectory
 Global calibration hides severe poor-depth/motion miscalibration. Camera-motion scenes
 have no hazards; eight-second resets do not establish sustained4/min cue rates. Causes
 are inferred; no independent real annotation, physical latency or user benefit exists.
+
+## Phase19 research release limits
+
+685 software passes do not qualify live depth, physical motor/cutoff/watchdog/reboot,
+BLE, power/thermal/mount/cable/endurance or human comprehension. Native outputs are
+callbacks; supervisor matrix assumes revoked operator, Coordinator verified separately.
+All participant materials are drafts with institution/PI/data/compensation/exposure TBD.
+No new hardware or human trial, office contact, certification or approval was performed.

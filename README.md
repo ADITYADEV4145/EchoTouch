@@ -28,7 +28,7 @@ A camera can produce many detections. A wearable cannot communicate all of them 
 
 The long-term aim is a camera near the white-cane handle, a separately carried VENTUNO Q enclosure and a wireless four-motor haptic wristband. The current work combines reproducible scheduling experiments, recorded RGB-D perception, a laboratory dashboard and early device communication tests.
 
-> **Current milestone:** Phase 18 freezes the evaluation protocol before 2,400 synthetic configuration runs. **633 tests pass; four hardware tests remain skipped.** The same-score uncertainty gate reduces false cues **95 → 63**, but increases complete misses **8 → 24** across 160 held-out hazards. Real hazard accuracy and user benefit remain unproven. [Measured report](docs/phase18/IMPLEMENTATION_REPORT.md).
+> **Current milestone:** Phase 19 prepares an evidence-bound research release, fault checks and accessible study drafts. **685 software tests pass; four hardware tests remain skipped.** Scoped software demonstrations are supported; all five physical, institutional and participant gates are **NO-GO**. Institution and investigator remain TBD. [Release audit and next steps](docs/phase19/IMPLEMENTATION_REPORT.md).
 >
 > This is an experimental research prototype, not a validated navigation aid. No participant study or real-world mobility benefit has been demonstrated.
 
@@ -98,6 +98,7 @@ RGB and depth remain separate until calibration and temporal correspondence are 
 | **21 · Integrated runtime software** | Seven modes in the existing coordinator, v4 delivery queue, supervisor and causal timing; 40-frame native/replay match, 17 scripted fault/config controls and 30 recorded CPU frames; no new physical trials | [Phase 16 report](docs/phase16/IMPLEMENTATION_REPORT.md) · [Evidence](docs/phase16/evidence/checks.json) |
 | **22 · Physical reliability preparation** | Optional Linux health feeds the existing supervisor; diagnostic endurance and mass/power/ACK tools; measured mount, power, cooling, cable and maintenance protocols; physical acceptance remains blocked | [Phase 17 report](docs/phase17/IMPLEMENTATION_REPORT.md) · [Build and risks](docs/phase17/BUILD_MAINTENANCE_AND_RISKS.md) |
 | **23 · Prospective research replication** | Frozen protocol, independent-label/review tools, ten matched methods, 20 held-out seed blocks, exact serialized replay, calibration shift diagnostics and 1,359 inferred failure cases; adverse outcomes retained | [Protocol](docs/phase18/PROTOCOL.md) · [Results](results/phase18_report_v2/REPORT.md) |
+| **24 · Research release assurance** | 29 capability rows, 18-mode FMEA, 503 supervisor controls, native-only release modes, accessible review drafts and reproducible bundle; no physical or participant clearance | [Final audit](docs/phase19/FINAL_AUDIT.md) · [GO/NO-GO](results/phase19_assurance/GO_NO_GO.md) |
 
 Phase reports preserve their original dates and historical status wording. The software and evidence through this preparation milestone are committed in this repository; older “local/uncommitted” notes describe their phase-start state.
 
@@ -422,3 +423,21 @@ step needs independent labels and continuous, meaningful moving-camera hazard da
 [Results and conditional intervals](results/phase18_report_v2/REPORT.md) ·
 [Failure evidence and limits](docs/phase18/INTERPRETATION_NOTES.md) ·
 [Reproduce](docs/phase18/REPRODUCE.md)
+
+### Research demonstration readiness
+
+| Activity | Current decision |
+|---|---|
+| Offline/native software demonstration | GO within its documented software scope |
+| Fresh live RGB diagnostics | Supported code; target NOT TESTED in this release |
+| Qualified physical subsystems and integrated bench | NO-GO: depth failure and missing physical evidence |
+| Physical safety and fault acceptance | NO-GO: independent output/cutoff evidence missing |
+| Institutional clearance and participant evaluation | NO-GO: institution, office and PI TBD; materials are drafts |
+
+[Install and reproduce](docs/phase19/RELEASE_GUIDE.md) ·
+[Bench validation](docs/phase19/BENCH_PROTOCOL.md) ·
+[Accessible study drafts](docs/phase19/study/PROTOCOL_DRAFT.md)
+
+No participant is recruited by this repository, and no prototype cue is validated as
+a safe route. Software ACKs and simulated vibration remain separate from physical
+output and user understanding. The negative Phase 18 findings above remain unchanged.

@@ -1,0 +1,337 @@
+{
+  "schema": "echotouch.runtime.summary.v1",
+  "mode": "simulation",
+  "run_id": "3f4156c606f448cb9544b71fb8b11a72",
+  "mode_history": [
+    {
+      "from": null,
+      "to": "simulation",
+      "reason": "operator_selected_config",
+      "host_s": 537216.731111833
+    }
+  ],
+  "config": {
+    "schema": 2,
+    "integration": {
+      "transport_capacity": 1,
+      "transport_timeout_s": 0.1,
+      "supervisor_period_s": 0.02,
+      "profile": null,
+      "health_profile": null,
+      "geometry": null,
+      "evidence_paths": [],
+      "physical_bench_output": false
+    },
+    "mode": "simulation",
+    "input": {
+      "kind": "synthetic",
+      "scenario": "approaching",
+      "seed": 10100,
+      "path": null,
+      "camera_config": null,
+      "model_config": null,
+      "detection_replay": null
+    },
+    "transport": {
+      "kind": "native",
+      "port": null,
+      "address": null,
+      "device": null
+    },
+    "logging": {
+      "capacity": 64,
+      "max_event_bytes": 262144,
+      "max_bytes": 33554432,
+      "close_timeout_s": 2
+    },
+    "policy": "configs/phase8/policy.json",
+    "scheduler_method": "risk_gated",
+    "duration_s": 10,
+    "max_frames": 40,
+    "max_age_s": 0.25,
+    "frozen_window_s": 1,
+    "dashboard": false,
+    "dashboard_port": 8765,
+    "faults": []
+  },
+  "config_sha256": "5aa00cd9104de0e3a1cb81131a3e3713039c5de58f858b3c82a24556c71c0e83",
+  "references": {
+    "configs/phase8/policy.json": "271c02761a95c4c300dfe6ad863ff87f27951e08504168b9d91b3cdadf306d1b"
+  },
+  "effective_risk_policy": {
+    "schema": 1,
+    "revision": "phase8-fixed-before-evaluation-v1",
+    "max_candidates": 128,
+    "history_length": 32,
+    "retention_s": 0.6,
+    "evidence_half_life_s": 0.3,
+    "persistence_s": 0.4,
+    "minimum_observations": 3,
+    "min_confidence": 0.6,
+    "max_depth_std_m": 0.35,
+    "max_age_s": 0.25,
+    "dedup_s": 1.2,
+    "intent_ttl_s": 0.4,
+    "duty_window_s": 2.0,
+    "duty_limit_s": 0.5,
+    "notification_budget": 4,
+    "weights": {
+      "distance": 0.45,
+      "motion": 0.35,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    },
+    "crowded_weights": {
+      "distance": 0.35,
+      "motion": 0.45,
+      "direction": 0.08,
+      "persistence": 0.07,
+      "class": 0.05
+    }
+  },
+  "source_sha256": "42ec02273c3a5c86f11cfb1ab0dd2b8f17ca042f98fdea129354a2a21c94660e",
+  "physical_output": false,
+  "physical_guidance_qualified": false,
+  "operator_activation_requested": false,
+  "timing_scope": "host CPU durations; synthetic/recorded clocks labeled; no physical actuation latency",
+  "startup_report": {
+    "schema": 2,
+    "mode": "simulation",
+    "required_hardware": "synthetic generator",
+    "permitted_output": "virtual native controller only",
+    "gates": [
+      {
+        "gate": "config",
+        "status": "PASS",
+        "evidence": "5aa00cd9104de0e3a1cb81131a3e3713039c5de58f858b3c82a24556c71c0e83"
+      },
+      {
+        "gate": "dependency:numpy",
+        "status": "PASS",
+        "evidence": "numpy"
+      },
+      {
+        "gate": "model_checksum",
+        "status": "NOT APPLICABLE",
+        "evidence": "No model requested"
+      },
+      {
+        "gate": "camera_identity",
+        "status": "PASS",
+        "evidence": "explicit offline source"
+      },
+      {
+        "gate": "profile_companions",
+        "status": "BLOCKED",
+        "evidence": "No metrology profile"
+      },
+      {
+        "gate": "power_thermal_warnings",
+        "status": "NOT SUPPORTED",
+        "evidence": "No reviewed power/thermal warning mapping installed"
+      },
+      {
+        "gate": "live_depth",
+        "status": "BLOCKED",
+        "evidence": "Astra0403 open failure; no live depth authority"
+      },
+      {
+        "gate": "physical_calibration",
+        "status": "BLOCKED",
+        "evidence": "Phase14 physical measurements absent; JSON cannot qualify"
+      },
+      {
+        "gate": "physical_watchdog",
+        "status": "NOT TESTED",
+        "evidence": "Compile/self-report is not independent cutoff proof"
+      },
+      {
+        "gate": "physical_guidance",
+        "status": "BLOCKED",
+        "evidence": "No implemented qualified guidance path"
+      },
+      {
+        "gate": "controller_v4",
+        "status": "PASS",
+        "evidence": "Native dry-run or physical self-reported handshake, not actuation evidence"
+      },
+      {
+        "gate": "emergency_clear",
+        "status": "PASS",
+        "evidence": "actual status required"
+      },
+      {
+        "gate": "controller_fault_clear",
+        "status": "PASS",
+        "evidence": "actual status required"
+      }
+    ],
+    "physical_output": false,
+    "guidance_available": false,
+    "profile_id": null,
+    "mode_transition_policy": "immutable within a session; restart/re-handshake required",
+    "controller_snapshot": {
+      "op": 7,
+      "device": 123,
+      "boot": 1,
+      "session": 1,
+      "sequence": 1,
+      "device_ms": 1000,
+      "duration_ms": 2,
+      "pattern": 0,
+      "mask": 0,
+      "intensity": 0,
+      "priority": 0,
+      "flags": 33,
+      "value": 0
+    }
+  },
+  "controller": {
+    "device": 123,
+    "boot": 1,
+    "session": 1,
+    "firmware": 1500,
+    "dry_run": true
+  },
+  "duration_s": 0.018041207920759916,
+  "supervisor_ticks": 0,
+  "transport_queue": {
+    "capacity": 1,
+    "high_water": 0,
+    "pending": 0
+  },
+  "delivery_latency": {
+    "camera_to_processing": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "inference": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "host_receive_to_inference_complete": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "tracking": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "decision": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "scheduler_delay": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "transport_queue": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "ack": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "host_receive_to_ack": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "physical_actuation": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    }
+  },
+  "abstract_decision_sha256": "1b0fd49d5ccc7e6c9c2837f6bebbdc4014835a302e717558aa2d8b3f37c8c031",
+  "frames": 40,
+  "counts": {
+    "frames": 40,
+    "rejected_frames": 0,
+    "model_frames": 0
+  },
+  "errors": [],
+  "safety_history": [
+    {
+      "from": "STARTING",
+      "to": "DIAGNOSTIC",
+      "monotonic_s": 0,
+      "reasons": [
+        "startup_complete_no_guidance_permission"
+      ]
+    },
+    {
+      "from": "DIAGNOSTIC",
+      "to": "READY_FOR_VALIDATION",
+      "monotonic_s": 0.0,
+      "reasons": [
+        "physical_guidance_still_unqualified"
+      ]
+    },
+    {
+      "from": "READY_FOR_VALIDATION",
+      "to": "SHUTDOWN",
+      "monotonic_s": 8.8,
+      "reasons": [
+        "run_complete"
+      ]
+    }
+  ],
+  "final_state": "SHUTDOWN",
+  "inputs_sha256": "d99e4d91787f4b1f4ff9d0943138ce206437a153f620f34c0f8e2497acee60bc",
+  "logical_decision_sha256": "9ccfde8ce8016b3e34eac37480ca55ff886e67e981ae00aeeb7a6a5dd2c171c3",
+  "log": {
+    "capacity": 64,
+    "pending_upper_bound": 0,
+    "written": 40,
+    "bytes": 400934,
+    "writer_failed": false,
+    "counts": {
+      "submitted": 40
+    },
+    "complete": true
+  },
+  "camera": null,
+  "latency_ms": {
+    "observation_to_decision": {
+      "n": 40,
+      "p50": 0.1025415,
+      "p95": 0.21479969999999987,
+      "p99": 0.32832014
+    },
+    "frame_to_completed_software_step": {
+      "n": 40,
+      "p50": 0.32447899999999996,
+      "p95": 0.5257225999999999,
+      "p99": 0.8427674999999997
+    }
+  },
+  "sensor_recovery_s": [],
+  "command_to_physical_motor_ms": null,
+  "camera_to_actuation_ms": null,
+  "processed_observation_fps": 2217.146444721821,
+  "model_processing_fps": 0.0,
+  "peak_rss_raw": 52428800,
+  "rss_units": "bytes macOS / KiB Linux; peak, not current memory stability",
+  "success": true
+}

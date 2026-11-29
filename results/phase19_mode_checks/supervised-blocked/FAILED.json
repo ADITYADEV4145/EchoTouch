@@ -1,0 +1,7 @@
+{
+  "status": "BLOCKED",
+  "error": "PermissionError",
+  "reason": "Supervised research unavailable: physical/institutional gates open; no JSON override",
+  "physical_output": false,
+  "participant_evaluation_authorized": false
+}

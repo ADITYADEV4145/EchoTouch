@@ -233,3 +233,10 @@ Freeze protocol/config and tested source before new heldout execution. Preserve 
 negative results and split source/group blocks. Never apply Brier/ECE to heuristic
 risk; only development-fitted named correctness estimates qualify. Whole-seed paired
 intervals remain conditional exploratory evidence, not safety significance.
+
+## Phase19 scope of assurance
+
+Separate software implementation/tests from physical evidence and formal review.
+TBD institution/office/PI stays explicit; no self-exemption or participant execution.
+Use29 capability rows,18 unquantified physical risk modes,17 unperformed bench cards
+and five distinct NO-GO gates. Hashes are provenance/integrity, not approval.

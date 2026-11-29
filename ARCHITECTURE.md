@@ -263,3 +263,11 @@ Existing Phase12 runner accepts optional detailed evidence traces without changi
 default logical behavior. Phase18 adds independent label/review contracts and offline
 metrics/statistics/figures; no production perception/scheduler/transport changed. Labels
 remain outside algorithms. Real strata fail closed without eligible independent labels.
+
+## Phase19 research release boundary
+
+Five release names delegate to the existing Coordinator. Inspect/diagnostic default,
+native-only explicit enable and pulse, physical-link/mismatch refusal, no executable
+supervised/public guidance. Evidence auditing, record completeness and release bundle
+integrity grant no hardware/institutional authority. Existing lower-level bench remains
+separately guarded/unqualified. All physical/participant gates remain NO-GO.

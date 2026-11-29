@@ -1,0 +1,38 @@
+[
+  {
+    "physical_output_measured": false,
+    "scope": "compiled production decision core, nonphysical callbacks only",
+    "status": "PASS",
+    "test": "boot_off"
+  },
+  {
+    "physical_output_measured": false,
+    "scope": "compiled production decision core, nonphysical callbacks only",
+    "status": "PASS",
+    "test": "command_expiry_and_lease"
+  },
+  {
+    "physical_output_measured": false,
+    "scope": "compiled production decision core, nonphysical callbacks only",
+    "status": "PASS",
+    "test": "priority_stop"
+  },
+  {
+    "physical_output_measured": false,
+    "scope": "compiled production decision core, nonphysical callbacks only",
+    "status": "PASS",
+    "test": "loop_watchdog"
+  },
+  {
+    "physical_output_measured": false,
+    "scope": "compiled production decision core, nonphysical callbacks only",
+    "status": "PASS",
+    "test": "disconnect"
+  },
+  {
+    "physical_output_measured": false,
+    "scope": "compiled production decision core, nonphysical callbacks only",
+    "status": "PASS",
+    "test": "emergency_reboot"
+  }
+]

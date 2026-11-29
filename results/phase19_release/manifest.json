@@ -1,0 +1,112 @@
+{
+  "excluded": [
+    "private recordings/identifiable footage",
+    "model weights",
+    "SDK binaries",
+    "compiled firmware/native binaries",
+    "credentials/passkeys",
+    "actual participant/consent/contact data"
+  ],
+  "external_synthetic_artifacts": [
+    {
+      "bytes": 1023748,
+      "included": false,
+      "origin": "synthetic",
+      "path": "results/phase18_study_v1/sequences.jsonl.gz",
+      "repository_commit": "5de8f6a",
+      "sha256": "193e21bb483274601c0dd420f371880b452b033745c27e606ada03ac0436493e"
+    },
+    {
+      "bytes": 34194575,
+      "included": false,
+      "origin": "synthetic",
+      "path": "results/phase18_study_v1/trace.jsonl.gz",
+      "repository_commit": "5de8f6a",
+      "sha256": "91401bd28c2d3ee6841c1fc5d9de332855448fecbd1210b1133cfba9d72fa363"
+    },
+    {
+      "bytes": 65995,
+      "included": false,
+      "origin": "synthetic",
+      "path": "results/phase18_study_v1/inputs.json",
+      "repository_commit": "5de8f6a",
+      "sha256": "104187f29434eff5ee3fff2e36d700a4e5b3298465a554b283679a275354ebed"
+    },
+    {
+      "bytes": 632758,
+      "included": false,
+      "origin": "synthetic",
+      "path": "results/phase18_study_v1/metrics.csv",
+      "repository_commit": "5de8f6a",
+      "sha256": "5e2e1240fd41a8acb8133bf700ca1f6e32e99237c95b97b529b96de0124709e6"
+    },
+    {
+      "bytes": 153598,
+      "included": false,
+      "origin": "synthetic",
+      "path": "results/phase18_study_v1/events.csv",
+      "repository_commit": "5de8f6a",
+      "sha256": "e019b2d84d2de6fa77e7e277d4906882a2c8d34b147f4d1e1b67ceced8b1b20e"
+    }
+  ],
+  "generated_files": {
+    "audit.json": "62bb584fda01df5e94bf836abb3f24d474ff48eec97da6436a8680e15c1bdb24",
+    "source/source_manifest.json": "5f407273fe9fbc6eba5068cd8a36530ef3475ddd10de64cf0a4035c1d319b240",
+    "source/source_snapshot.zip": "f227caaf7642b8bf9d05e976b9c0f75017350eb907510dd0fc87c12543c5f24e",
+    "versions.json": "227dc770654d37defb54c308bdaf7d9bd8bf95f6a3da6acae5576ce0b71fb34f"
+  },
+  "git_dirty": true,
+  "git_parent": "5de8f6a918a2e29bccffc9728c66d9e8b0645dd9",
+  "included_files": {
+    "AGENTS.md": "26eee0a26b8006780e4e97e5aebb0132a26d4e24f508fdb7435b16d81feaa768",
+    "ARCHITECTURE.md": "cebd73a9997fbc01c436e4b00b88ddc77c3b2057af9ed1d4a04eb250173de681",
+    "LIMITATIONS.md": "e9c4b10b8f889b99f9cb7f9afe7854a45b5fc27658355a30e92b86692646dd3b",
+    "PROGRESS.md": "21cd7555102fccf41b707174c99a548d1971c637bf206b8cd0c8ab0bf994e0b8",
+    "README.md": "a4ad21dbddf32899f599099df3ef8f4432141839498e8036a5170305b6d8719f",
+    "configs/phase19/bench_templates.json": "a6fef3a1e367a88cfdc17b95946f39adb1b53f1a04de5797c9125a417b47587a",
+    "configs/phase19/capabilities.json": "ee56b5219e6845881d2fcc2b8fe1021621d34b319de56266fc328ed931d05f56",
+    "configs/phase19/fmea.json": "09e67386312229754c035d446b371453d5a79ee015a7c94da35fabf686c83b72",
+    "docs/PROJECT_DIRECTIVE.md": "a39fdcf185f4fc47253ea6f352f98eaf8f5c69f503c7e3bf2dba3ccc9b9de539",
+    "docs/phase13/IMPLEMENTATION_REPORT.md": "9a9d7cae6be3e99e4b38c4131dfb9788760877264fd565d50d4b1007e597cc07",
+    "docs/phase14/IMPLEMENTATION_REPORT.md": "1c3eea4e225372a0038d0eec037b6c6c4fd0444f04b64beebef4239636ca1b4a",
+    "docs/phase15/BOM_AND_ELECTRICAL.md": "ec9a32e0cc4ca09cd6050e97b2b553926c040d9375e58040257ca12325a617ce",
+    "docs/phase15/BRINGUP_AND_VALIDATION.md": "6f5c70036ce4439644535b637f7d27fe0a513b928783293de9714cb452dd86e9",
+    "docs/phase15/IMPLEMENTATION_REPORT.md": "7d6ff759d2ccf71cde5aa32677d6c46c755babc7a8f97b5c6534b28776873ad4",
+    "docs/phase15/evidence/compile-matrix.json": "a5e7dd567a1146b77a80ab0540204dc85662de5d006ca27cf67cc02f4f25deef",
+    "docs/phase16/HARDWARE_ACCEPTANCE.md": "f1a14dfb6f087a0b26a16c64af2c4d9a6a40e2ac7818061cc89957cb75bcba52",
+    "docs/phase16/IMPLEMENTATION_REPORT.md": "9821bc541dafec7a6b60fcb2581ef62cdb425e08c33a39f8915489efb40d78f1",
+    "docs/phase17/MECHANICAL_AND_MOUNT.md": "4756499f56bfac4dc286a08f8e45e1ba002ae92966ef57c380e9099f530cca98",
+    "docs/phase17/POWER_AND_THERMAL.md": "167fba9e3bfd792c34ca72623cd0057105ff5aeaa09ac9f9b437f52f1c848f62",
+    "docs/phase18/IMPLEMENTATION_REPORT.md": "e980e9a72019ad90282cd5c47a988e6a6b9714237ea00fbab36f28b9022d2e5d",
+    "docs/phase18/INTERPRETATION_NOTES.md": "a3bf713f154a2887db1ae5004f13ebd4cc7b34525f8ddbd78f23f2264a3003df",
+    "docs/phase18/evidence/checks.json": "7d545efd5f9e483343cfde0a7e8edc949ef1b297586471189b9624cad5ad4d31",
+    "docs/phase19/BENCH_PROTOCOL.md": "028f900e2323d4f6a7df2a441e86756feab9a4ab85bc29f8e93143fa7d152c81",
+    "docs/phase19/FINAL_AUDIT.md": "83464b2cb1513118d45364d45714c0f159a88d1beda0cd552986824b1ef210f6",
+    "docs/phase19/FMEA.csv": "3054702fe609b028d4064e880fdfe4fd9d4359e956c39f94dbf52bceb8677f84",
+    "docs/phase19/FMEA.md": "59cb3d319b6279ced556d1d82ec68fb3c44a61a1f297f8971e46758e1e6fe4fb",
+    "docs/phase19/IMPLEMENTATION_REPORT.md": "e4432d87d19521a47f7e14353af42b459c376584ad2dcb2c5fe7fe919fa03405",
+    "docs/phase19/PLAN.md": "49697c93c9793c851aa921f282630e47dfe3bf407a8abe2986e31120ed9f06e9",
+    "docs/phase19/RELEASE_GUIDE.md": "3bbbb53e2690c314612cc66e6c540d3032d0fe58bf270dfae23d57a33ad3c8e8",
+    "docs/phase19/evidence/checks.json": "593f5837d123e493c3ff1ba39719c2c4a97d918a1815a889ac39459a76418f5c",
+    "docs/phase19/evidence/sources.json": "5d51dad0d1136990ba6dc867a1cda2fad5bf28975cd239111f7977843baa5c96",
+    "docs/phase19/study/ACCESSIBLE_INSTRUCTIONS_DRAFT.md": "d0ea44d9884f81fea30c7a3e71673253c89d5a1dface2f33ebd82dc507efae3e",
+    "docs/phase19/study/CONSENT_PLAIN_LANGUAGE_DRAFT.md": "5a06f03b8fe402df6ec12fa05bd18771d5cabe85b02eb99189afccfbb7ae08b8",
+    "docs/phase19/study/DATA_MANAGEMENT_PLAN_DRAFT.md": "55694e5a212a731f8697454bd610389c85d21f06bee4d37cad8fbbfcdd3a7f77",
+    "docs/phase19/study/FUTURE_MOBILITY_PROTOCOL_DRAFT.md": "8822e7f8454bdf8c5e45cea72062ea680b78144d66098d1ba3eaf3bb384de67d",
+    "docs/phase19/study/INSTITUTIONAL_REVIEW_PREPARATION.md": "ba321b9f8355400bf5ff3a4a37b6473e8f27da37c90499955751970dc6529ab2",
+    "docs/phase19/study/PROTOCOL_DRAFT.md": "146c8bc8f12fd4d5555ee77e1ce641bf37fb78bde46efe63e9f46ff1bcdd95b0",
+    "docs/phase19/study/participant_information.html": "2070f5060398d8c325b0f2cf9d0011dac12f54051f9f3f9660da8ad477f9a736",
+    "phase19/release.py": "47ac9c822cc888cf12a622a9743caa87ad9d6c4f9ad5393719a98eb246680841",
+    "results/phase18_report_v2/REPORT.md": "20f473f254ee3a9955833ee925a04ad5046e41e42c9eba6ff290c29502488d98",
+    "src/echotouch/runtime/safety.py": "268ac3a4fca86ea2e639265a39c9c6df1fe01619d9ecb07fccd8f187e3f88191",
+    "tests/test_phase15_wristband.py": "f44f0ad76ae5c1d6689cb5283214871883159e31b9b997c39c03e18fbf5ba88b",
+    "tests/test_phase19_release.py": "3b15b2fad07471d4bde7762759b0ea42d8d9c7fc670e1dadcea18d5ff85b04d8"
+  },
+  "institution": "TBD",
+  "physical_guidance_available": false,
+  "principal_investigator": "TBD",
+  "schema": 1,
+  "scope": "software-only research release; no physical certification or participant authorization",
+  "source_manifest_sha256": "5f407273fe9fbc6eba5068cd8a36530ef3475ddd10de64cf0a4035c1d319b240",
+  "supervised_research_available": false
+}

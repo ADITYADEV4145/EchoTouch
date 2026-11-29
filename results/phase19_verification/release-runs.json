@@ -1,0 +1,44 @@
+[
+  {
+    "counts": {
+      "frames": 40,
+      "model_frames": 0,
+      "rejected_frames": 0
+    },
+    "name": "default",
+    "physical_output": false,
+    "status": "PASS"
+  },
+  {
+    "counts": {
+      "frames": 40,
+      "heartbeat_acknowledged": 21,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "native_acknowledged": 3,
+      "rejected_frames": 0
+    },
+    "name": "enabled",
+    "physical_output": false,
+    "status": "PASS"
+  },
+  {
+    "counts": {},
+    "name": "haptic",
+    "physical_output": false,
+    "status": "PASS"
+  },
+  {
+    "counts": {
+      "frames": 40,
+      "heartbeat_acknowledged": 21,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "native_acknowledged": 3,
+      "rejected_frames": 0
+    },
+    "name": "integrated",
+    "physical_output": false,
+    "status": "PASS"
+  }
+]

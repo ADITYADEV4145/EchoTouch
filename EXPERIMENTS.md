@@ -197,3 +197,11 @@ replay matches inputs/labels/episodes/logical outputs. Negative tradeoffs, block
 calibration shift, sensitivity and1359 inferred failure cases are preserved. Primary
 source/archive:results/phase18_study_v1; final analysis/report/figures v2. No real/
 physical/user success is inferred; see docs/phase18/IMPLEMENTATION_REPORT.md.
+
+## Phase19 software assurance
+
+503 role/state/fault cases,6 compiled native controls and4 nonphysical release runs;
+full685 pass/4 hardware skips,52 new cases. Existing40-frame/3-pattern-ACK and17 runtime
+fault controls,30 unannotated recorded pairs and1170 historical comparisons reproduce.
+No physical/user outcome. Public data:results/phase19_verification; source/evidence
+matrix/bundle separately scoped in docs/phase19/IMPLEMENTATION_REPORT.md.

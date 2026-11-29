@@ -1,0 +1,35 @@
+{
+  "actual_board_firmware_id": null,
+  "actual_controller_revision": null,
+  "firmware_capability_id": 1500,
+  "firmware_wire_version": 4,
+  "historical_compile_target": {
+    "core": "Seeeduino:nrf52@1.1.12",
+    "fqbn": "Seeeduino:nrf52:xiaonRF52840Sense",
+    "scope": "prior compile-only evidence, not currently installed target firmware"
+  },
+  "host_arch": "arm64",
+  "host_os": "Darwin",
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "model": {
+    "allow_cpu_fallback": false,
+    "inference_timeout_s": 0.2,
+    "load_timeout_s": 15,
+    "model_id": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+    "path": "data/phase3/yolox_nano.onnx",
+    "provider": "CPUExecutionProvider",
+    "schema": 1,
+    "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "threads": 2,
+    "threshold": 0.3
+  },
+  "physical_or_institutional_acceptance": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "schema": 1,
+  "source_firmware_sha256": {
+    "firmware/phase15/controller.hpp": "d1326d2ba622d894daedba99b3911730da8e7b930df74b65e6fba3dc71a3b4fc",
+    "firmware/phase15/native.cpp": "3b61e77efee66f243f452ef6be950115ce99323665d6d2a65fa3ad28860ae4b6",
+    "firmware/phase15/wearable/config.hpp": "3208e4c18a8fc63b3eb60306ab09f0ddc4bd49de60f5339fa0c4ef164f1b5068",
+    "firmware/phase15/wearable/wearable.ino": "528752e1b2f2e863c4f16661cb7764374b57184efefa10c2a72e5281cab2f3d8"
+  }
+}

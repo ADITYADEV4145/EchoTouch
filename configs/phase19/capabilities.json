@@ -1,0 +1,582 @@
+[
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase13/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Historical Astra depth2bc5:0403 / RGB2bc5:0501 on prior target; no fresh enumeration",
+    "hardware_status": "NOT TESTED",
+    "id": "camera_identity",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Incorrect device opens incompatible interface",
+    "measured_performance": "Historical Astra depth2bc5:0403 / RGB2bc5:0501 on prior target; no fresh enumeration",
+    "next_action": "Reconfirm exact current USB/board/firmware identity read-only",
+    "requirement": "Camera identity",
+    "residual_risk": "Incorrect device opens incompatible interface",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "NOT APPLICABLE",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase13/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Actual prior ARM64 SDK enumeration succeeds, Device::open times out; zero depth frames",
+    "hardware_status": "FAIL",
+    "id": "depth_stream",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "BLOCKED",
+    "known_failure_modes": "No spatial distance authority",
+    "measured_performance": "Actual prior ARM64 SDK enumeration succeeds, Device::open times out; zero depth frames",
+    "next_action": "Causally supported driver investigation and independent depth-stream proof",
+    "requirement": "Genuine depth streaming",
+    "residual_risk": "No spatial distance authority",
+    "status": "FAIL"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase14/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Tools tested; actual independent measurement dataset empty",
+    "hardware_status": "BLOCKED",
+    "id": "calibration",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Unbounded physical distance error",
+    "measured_performance": "Tools tested; actual independent measurement dataset empty",
+    "next_action": "Collect independently measured qualified profile after genuine depth works",
+    "requirement": "Physical calibration",
+    "residual_risk": "Unbounded physical distance error",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase14/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Typed correspondence checks; no actual Astra registration qualification",
+    "hardware_status": "BLOCKED",
+    "id": "rgbd_alignment",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Wrong object-depth association",
+    "measured_performance": "Typed correspondence checks; no actual Astra registration qualification",
+    "next_action": "Independently qualify actual geometry/masks/registration",
+    "requirement": "RGB-D registration",
+    "residual_risk": "Wrong object-depth association",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase14/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Host/event clocks separated; no actual cross-sensor timing qualification",
+    "hardware_status": "BLOCKED",
+    "id": "clock_sync",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Stale or mismatched observations",
+    "measured_performance": "Host/event clocks separated; no actual cross-sensor timing qualification",
+    "next_action": "Independent target clock alignment and drift measurements",
+    "requirement": "Clock synchronization",
+    "residual_risk": "Stale or mismatched observations",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase18/evidence/checks.json",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Recorded30 RGB-D pairs198 detection observations; no accuracy labels",
+    "hardware_status": "NOT TESTED",
+    "id": "perception",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "False/missing detections unquantified on real hazards",
+    "measured_performance": "Recorded30 RGB-D pairs198 detection observations; no accuracy labels",
+    "next_action": "Reviewed recording labels plus current target latency/shift validation",
+    "requirement": "Perception",
+    "residual_risk": "False/missing detections unquantified on real hazards",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase18/evidence/checks.json",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Recorded351 track observations; not unique-object accuracy or ID-switch evaluation",
+    "hardware_status": "NOT TESTED",
+    "id": "tracking",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Oracle synthetic IDs hide tracking faults",
+    "measured_performance": "Recorded351 track observations; not unique-object accuracy or ID-switch evaluation",
+    "next_action": "Independent trajectories/identity review and moving-camera data",
+    "requirement": "Tracking",
+    "residual_risk": "Oracle synthetic IDs hide tracking faults",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase18/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Same-score gate increases complete misses8 to24 across160 synthetic hazards",
+    "hardware_status": "BLOCKED",
+    "id": "hazard_scoring",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Missing urgent hazard despite fewer false cues",
+    "measured_performance": "Same-score gate increases complete misses8 to24 across160 synthetic hazards",
+    "next_action": "Independent real labels; revise hypotheses without heldout tuning",
+    "requirement": "Hazard scoring",
+    "residual_risk": "Missing urgent hazard despite fewer false cues",
+    "status": "FAIL"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase18/INTERPRETATION_NOTES.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Matched ten-method inputs; no claim of sustained4/min from8s resets",
+    "hardware_status": "NOT APPLICABLE",
+    "id": "scheduling",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Burst/repeat suppression can conceal important events",
+    "measured_performance": "Matched ten-method inputs; no claim of sustained4/min from8s resets",
+    "next_action": "Continuous-session/negative-scene evaluation",
+    "requirement": "Scheduling",
+    "residual_risk": "Burst/repeat suppression can conceal important events",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase15/evidence/compile-matrix.json",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "v4 independent native core and five pinned target compile cases; not flashed",
+    "hardware_status": "NOT TESTED",
+    "id": "controller_firmware",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Build is not device behavior",
+    "measured_performance": "v4 independent native core and five pinned target compile cases; not flashed",
+    "next_action": "Exact MCU/revision and reviewed dry-run flash then bench proof",
+    "requirement": "Controller firmware",
+    "residual_risk": "Build is not device behavior",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase15/BOM_AND_ELECTRICAL.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Independent virtual callbacks only; full four-driver set unconfirmed",
+    "hardware_status": "NOT TESTED",
+    "id": "motor_behavior",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Unexpected or absent vibration",
+    "measured_performance": "Independent virtual callbacks only; full four-driver set unconfirmed",
+    "next_action": "Confirm assembly and instrument single then four off-body channels",
+    "requirement": "Four motor behavior",
+    "residual_risk": "Unexpected or absent vibration",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase15/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Host/firmware interfaces and mocks; no physical wrist radio trial",
+    "hardware_status": "NOT TESTED",
+    "id": "ble_link",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Pairing or software ACK is not physical reliability",
+    "measured_performance": "Host/firmware interfaces and mocks; no physical wrist radio trial",
+    "next_action": "Qualified actual secured BLE/body-orientation/loss/reboot testing",
+    "requirement": "BLE communication",
+    "residual_risk": "Pairing or software ACK is not physical reliability",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase15/BRINGUP_AND_VALIDATION.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Native/button emergency latch tests; physical cutoff absent/unqualified",
+    "hardware_status": "NOT TESTED",
+    "id": "emergency_disable",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Linux/button software is not independent energy isolation",
+    "measured_performance": "Native/button emergency latch tests; physical cutoff absent/unqualified",
+    "next_action": "External output-off and persistence proof under reviewed circuit",
+    "requirement": "Emergency disable",
+    "residual_risk": "Linux/button software is not independent energy isolation",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase15/BRINGUP_AND_VALIDATION.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Native loop/lease/source expiry; no measured hardware stall/cutoff proof",
+    "hardware_status": "NOT TESTED",
+    "id": "watchdogs",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "MCU/software can fail together",
+    "measured_performance": "Native loop/lease/source expiry; no measured hardware stall/cutoff proof",
+    "next_action": "Scope outputs during MCU/I2C/host/radio stall",
+    "requirement": "Independent controller watchdog",
+    "residual_risk": "MCU/software can fail together",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "NOT APPLICABLE",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase17/POWER_AND_THERMAL.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "No approved battery/protection/regulator/cutoff assembly or peak current",
+    "hardware_status": "NOT TESTED",
+    "id": "power_integrity",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "BLOCKED",
+    "known_failure_modes": "Battery/USB backfeed, brownout, heating",
+    "measured_performance": "No approved battery/protection/regulator/cutoff assembly or peak current",
+    "next_action": "Actual revision/supply/protections/current/inrush review",
+    "requirement": "Power integrity",
+    "residual_risk": "Battery/USB backfeed, brownout, heating",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase17/POWER_AND_THERMAL.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Bounded Linux telemetry software; target labels/limits/ambient/case unknown",
+    "hardware_status": "NOT TESTED",
+    "id": "thermal_reliability",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Ambient rating is not skin/die safety",
+    "measured_performance": "Bounded Linux telemetry software; target labels/limits/ambient/case unknown",
+    "next_action": "Fan/enclosure/ambient/probe workload qualification",
+    "requirement": "Thermal reliability",
+    "residual_risk": "Ambient rating is not skin/die safety",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "NOT APPLICABLE",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase17/MECHANICAL_AND_MOUNT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Camera near handle; compute carried separately; no dimensions/CAD fit",
+    "hardware_status": "NOT TESTED",
+    "id": "cane_mount",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "BLOCKED",
+    "known_failure_modes": "Grip/sweep/tip obstruction or cable snag",
+    "measured_performance": "Camera near handle; compute carried separately; no dimensions/CAD fit",
+    "next_action": "Measure masses/clearances and unoccupied fixture acceptance",
+    "requirement": "Cane mount",
+    "residual_risk": "Grip/sweep/tip obstruction or cable snag",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase16/IMPLEMENTATION_REPORT.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Source/model/decision/command IDs; exact replay; T8 null",
+    "hardware_status": "NOT APPLICABLE",
+    "id": "event_tracing",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Host ACK cannot infer motor onset",
+    "measured_performance": "Source/model/decision/command IDs; exact replay; T8 null",
+    "next_action": "Target timing provenance plus external physical instrument",
+    "requirement": "Causal event tracing",
+    "residual_risk": "Host ACK cannot infer motor onset",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase16/HARDWARE_ACCEPTANCE.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "17 scripted runtime controls; prior camera unplug evidence separately scoped",
+    "hardware_status": "NOT TESTED",
+    "id": "fault_recovery",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Restoration must not silently re-enable",
+    "measured_performance": "17 scripted runtime controls; prior camera unplug evidence separately scoped",
+    "next_action": "Current assembly physical loss/reconnect with output off",
+    "requirement": "Fault recovery",
+    "residual_risk": "Restoration must not silently re-enable",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "phase19/release.py",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "No automatic activation in release wrapper; services uninstalled",
+    "hardware_status": "NOT APPLICABLE",
+    "id": "diagnostic_startup",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Misconfigured alternate entrypoint must remain documented",
+    "measured_performance": "No automatic activation in release wrapper; services uninstalled",
+    "next_action": "Inspect config; execute only authorized diagnostic mode",
+    "requirement": "Diagnostic-only default startup",
+    "residual_risk": "Misconfigured alternate entrypoint must remain documented",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "phase19/release.py",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Native-only release enable/pulse; existing physical bench gate kept separate",
+    "hardware_status": "NOT TESTED",
+    "id": "operator_enable",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "A flag or self-report is not physical authorization proof",
+    "measured_performance": "Native-only release enable/pulse; existing physical bench gate kept separate",
+    "next_action": "Off-body physical approval/identity/confirmation after electrical acceptance",
+    "requirement": "Explicit operator enable",
+    "residual_risk": "A flag or self-report is not physical authorization proof",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "tests/test_phase15_wristband.py",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Native protocol stop bypasses pending authorization; physical off unmeasured",
+    "hardware_status": "NOT TESTED",
+    "id": "stop_all",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Transport STOP can fail; independent cutoff needed",
+    "measured_performance": "Native protocol stop bypasses pending authorization; physical off unmeasured",
+    "next_action": "Scope all output/cutoff decay under worst approved pattern",
+    "requirement": "High-priority STOP_ALL",
+    "residual_risk": "Transport STOP can fail; independent cutoff needed",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "src/echotouch/runtime/safety.py",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Runtime and release reject guidance; supervised mode unavailable",
+    "hardware_status": "NOT APPLICABLE",
+    "id": "guidance_unavailable",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "No status label certifies safe route",
+    "measured_performance": "Runtime and release reject guidance; supervised mode unavailable",
+    "next_action": "Preserve disabled path until separately reviewed qualified implementation",
+    "requirement": "Distinct unavailable/no hidden guidance",
+    "residual_risk": "No status label certifies safe route",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "tests/test_phase15_wristband.py",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Native new boot initializes amplitudes off; hardware persistence tests open",
+    "hardware_status": "NOT TESTED",
+    "id": "reboot_off",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Driver rail/MCU persistence unknown physically",
+    "measured_performance": "Native new boot initializes amplitudes off; hardware persistence tests open",
+    "next_action": "External reset/power interruption/journal waveform proof",
+    "requirement": "No retained output after reboot",
+    "residual_risk": "Driver rail/MCU persistence unknown physically",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "tests/test_phase19_release.py",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Fault latch and operator revocation in central supervisor; physical proof absent",
+    "hardware_status": "NOT TESTED",
+    "id": "critical_fault_off",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Software fault transition is not motor power isolation",
+    "measured_performance": "Fault latch and operator revocation in central supervisor; physical proof absent",
+    "next_action": "Independent physical output-off/stall measurements",
+    "requirement": "Output disabled after critical fault",
+    "residual_risk": "Software fault transition is not motor power isolation",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase15/BRINGUP_AND_VALIDATION.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Candidate two-button logic and draft accessible instructions, no recognition results",
+    "hardware_status": "NOT TESTED",
+    "id": "accessible_controls",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Four motors are not inherently comprehensible",
+    "measured_performance": "Candidate two-button logic and draft accessible instructions, no recognition results",
+    "next_action": "Collaborator review and approved stationary human factors study",
+    "requirement": "Accessible controls/status comprehension",
+    "residual_risk": "Four motors are not inherently comprehensible",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "PASS",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase18/evidence/checks.json",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Frozen protocol/infrastructure and2400 configurations; negative findings retained",
+    "hardware_status": "NOT APPLICABLE",
+    "id": "source_reproducibility",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "PASS",
+    "known_failure_modes": "Template replication is not real efficacy",
+    "measured_performance": "Frozen protocol/infrastructure and2400 configurations; negative findings retained",
+    "next_action": "Verify release manifest/source snapshots/seed grouping",
+    "requirement": "Source/data/experiment provenance",
+    "residual_risk": "Template replication is not real efficacy",
+    "status": "PASS"
+  },
+  {
+    "automated_test_status": "NOT APPLICABLE",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase19/PLAN.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "Institution, research office and PI=TBD per user; no determination",
+    "hardware_status": "NOT APPLICABLE",
+    "id": "institutional_review",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "BLOCKED",
+    "known_failure_modes": "Agent cannot grant exemption or formal approval",
+    "measured_performance": "Institution, research office and PI=TBD per user; no determination",
+    "next_action": "Responsible office determines applicable review and authorizes exact protocol",
+    "requirement": "Institutional review/determination",
+    "residual_risk": "Agent cannot grant exemption or formal approval",
+    "status": "BLOCKED"
+  },
+  {
+    "automated_test_status": "NOT APPLICABLE",
+    "automated_tests": "Software contract/regression coverage only; not hardware qualification; fresh full suite685 pass/4 physical skips, release52 cases; checks.json",
+    "evidence_refs": [
+      "docs/phase19/PLAN.md",
+      "docs/phase19/evidence/checks.json"
+    ],
+    "evidence_scope": "software/historical physical scope as explicitly described; no fresh physical session",
+    "hardware_evidence": "No recruitment/consent/enrollment/human data; draft materials only",
+    "hardware_status": "NOT TESTED",
+    "id": "participant_readiness",
+    "implementation": "Existing subsystem or explicitly blocked candidate; see bound source/evidence",
+    "implementation_status": "BLOCKED",
+    "known_failure_modes": "No supervised mobility or user-benefit evidence",
+    "measured_performance": "No recruitment/consent/enrollment/human data; draft materials only",
+    "next_action": "All physical/institutional/staff/accommodation gates before enrollment",
+    "requirement": "Participant evaluation readiness",
+    "residual_risk": "No supervised mobility or user-benefit evidence",
+    "status": "BLOCKED"
+  }
+]

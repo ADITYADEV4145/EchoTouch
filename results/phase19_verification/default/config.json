@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "integration": {
+    "transport_capacity": 1,
+    "transport_timeout_s": 0.1,
+    "supervisor_period_s": 0.02,
+    "profile": null,
+    "health_profile": null,
+    "geometry": null,
+    "evidence_paths": [],
+    "physical_bench_output": false
+  },
+  "mode": "simulation",
+  "input": {
+    "kind": "synthetic",
+    "scenario": "approaching",
+    "seed": 10100,
+    "path": null,
+    "camera_config": null,
+    "model_config": null,
+    "detection_replay": null
+  },
+  "transport": {
+    "kind": "native",
+    "port": null,
+    "address": null,
+    "device": null
+  },
+  "logging": {
+    "capacity": 64,
+    "max_event_bytes": 262144,
+    "max_bytes": 33554432,
+    "close_timeout_s": 2
+  },
+  "policy": "configs/phase8/policy.json",
+  "scheduler_method": "risk_gated",
+  "duration_s": 10,
+  "max_frames": 40,
+  "max_age_s": 0.25,
+  "frozen_window_s": 1,
+  "dashboard": false,
+  "dashboard_port": 8765,
+  "faults": []
+}

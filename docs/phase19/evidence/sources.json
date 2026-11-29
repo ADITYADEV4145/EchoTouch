@@ -1,0 +1,17 @@
+{
+  "approval_or_exemption_determined": false,
+  "checked_date": "2026-11-28",
+  "jurisdiction": "TBD; US HHS material is reference guidance, not a project determination",
+  "method": "TinyFish search followed by official page fetches",
+  "office_contacted": false,
+  "sources": [
+    {
+      "supports": "Revised-rule charts help review decisions but do not replace applicable rules or other institutions/sponsors",
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/decision-charts-2018/index.html"
+    },
+    {
+      "supports": "Understandable information, questions and voluntary informed choice; some examples reference older rules",
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/informed-consent/index.html"
+    }
+  ]
+}

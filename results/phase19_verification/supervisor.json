@@ -1,0 +1,5032 @@
+[
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "simulation",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "offline_replay",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "integrated_bench_test",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgb_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "READY_FOR_VALIDATION",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "GUIDANCE_UNAVAILABLE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "camera",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "depth",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "calibration",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "GUIDANCE_UNAVAILABLE",
+    "status": "PASS"
+  },
+  {
+    "fault": "inference",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "tracks",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "fresh",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "READY_FOR_VALIDATION",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DEGRADED",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "live_rgbd_diagnostic",
+    "origin": "DEGRADED",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "bench_capable",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "haptic_bench_test",
+    "origin": "STARTING",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "bench_capable",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "haptic_bench_test",
+    "origin": "DIAGNOSTIC",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "bench_capable",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "haptic_bench_test",
+    "origin": "FAULT",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "bench_capable",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "haptic_bench_test",
+    "origin": "SHUTDOWN",
+    "output_permission": false,
+    "restored_state": "SHUTDOWN",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "SHUTDOWN",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "bench_capable",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "haptic_bench_test",
+    "origin": "READY_FOR_BENCH",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "controller",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "ack",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "firmware_watchdog",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "resources",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "bench_capable",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "READY_FOR_BENCH",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "DIAGNOSTIC",
+    "status": "PASS"
+  },
+  {
+    "fault": "emergency",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "thermal_warning",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  },
+  {
+    "fault": "power_warning",
+    "mode": "haptic_bench_test",
+    "origin": "BENCH_ACTIVE",
+    "output_permission": false,
+    "restored_state": "FAULT",
+    "scope": "supervisor only; revoked operator assumption, no physical HAL",
+    "state": "FAULT",
+    "status": "PASS"
+  }
+]

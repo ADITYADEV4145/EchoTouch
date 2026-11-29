@@ -1,0 +1,76 @@
+{
+  "dependency_check": {
+    "packages": 26,
+    "status": "PASS"
+  },
+  "explicit_mode_denial": {
+    "command_exit": 2,
+    "reason": "SUPERVISED_RESEARCH unavailable; no device opened",
+    "receipt_sha256": "bc00fb3f17c42f74d7939f0c4195aa7590ca9d18ecaa4be308db0430646680c9",
+    "status": "BLOCKED"
+  },
+  "formal_certification": false,
+  "hardware_trials": 0,
+  "historical": {
+    "event_rows": 936,
+    "match": true,
+    "runs": 1170
+  },
+  "institution": "TBD",
+  "institutional_authorization": false,
+  "participant_trials": 0,
+  "phase": 19,
+  "physical_gates": "NO-GO; genuine depth FAIL, remaining physical/office/user gates BLOCKED or NOT TESTED",
+  "post_evidence_binding_recheck": {
+    "log_sha256": "038c1de1672bc44eace0e6dd7c3ac69336e90ef3069f721eb7bab689dd4e0d27",
+    "passed": 52,
+    "scope": "After binding current software receipts to every capability",
+    "seconds": 3.06
+  },
+  "principal_investigator": "TBD",
+  "private_log_sha256": {
+    "echotouch-phase19-final-verification.txt": "a23f9f1cd3e4ac98a9de44436cbe0fda2a7993c103342436d5870b84dd953fb5",
+    "echotouch-phase19-full.txt": "f5066dfad58667f0f7639f8b5f5f9bb28fe8d75ea6e3a6286dad228fe879427f",
+    "echotouch-phase19-historical.txt": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f",
+    "echotouch-phase19-runtime.txt": "4b909828479b3f5ff97c9a9c867aa439d8c3c43db33c752118dbf728511ed853",
+    "echotouch-phase19-smoke.txt": "0916a6ddac651b137751b19f2f7807522b463a88becf242cd1d7b7c064ae3959",
+    "echotouch-phase19-tests1.txt": "f3789767709e86430673c9991341c89da4ce02f58944fe553ff64e33a3466c48",
+    "echotouch-phase19-tests2.txt": "a0db3a7c94e41bc9acf77a616df1d21215f7f8343476dfecadeff4d294e7df71",
+    "echotouch-phase19-tests3.txt": "138f912ef1564aa67367ce67053a6bed5b3bf0342b213ad6539710201e7ae91f",
+    "echotouch-phase19-tests4.txt": "04128f8adc1025ea6b13b8a5e1aac3c9e6c5731bc8753b408b2b6336481b9fb8"
+  },
+  "pytest": {
+    "hardware_tests_enabled": false,
+    "loopback_exercised": true,
+    "new_cases": 52,
+    "passed": 685,
+    "seconds": 65.17,
+    "skipped": 4
+  },
+  "recruitment_or_office_contact": false,
+  "research_office": "TBD",
+  "ruff_check": "PASS",
+  "ruff_format": "PASS",
+  "runtime_regression": {
+    "detection_observations": 198,
+    "fault_configuration_cases": 17,
+    "faults_pass": true,
+    "frames": 40,
+    "native_pattern_acks": 3,
+    "qualified_metric_commands": 0,
+    "recorded_pairs": 30,
+    "status": "PASS",
+    "track_observations": 351
+  },
+  "schema": 1,
+  "scope": "software assurance and review preparation; no physical or participant qualification",
+  "software_source_manifest_sha256": "42ec02273c3a5c86f11cfb1ab0dd2b8f17ca042f98fdea129354a2a21c94660e",
+  "software_verification": {
+    "native_controller_cases": 6,
+    "native_hal": "nonphysical callbacks",
+    "release_runs": 4,
+    "status": "PASS",
+    "supervisor_cases": 503,
+    "supervisor_loss_matrix_assumption": "operator revoked; Coordinator revocation separately checked in runtime fault suite"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "release_mode": "BENCH_HAPTIC",
+  "runtime_mode": "haptic_bench_test",
+  "activate": false,
+  "bench_pulse": 0,
+  "physical_output": false,
+  "participant_evaluation_authorized": false,
+  "input_kind": "synthetic",
+  "default_start": "diagnostic, no automatic activation",
+  "scope": "offline/native software or read-only camera diagnostics; not certified safety"
+}

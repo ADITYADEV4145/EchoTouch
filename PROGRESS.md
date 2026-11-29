@@ -610,3 +610,16 @@ illustration/secondary exports disclosed; primary numeric tables unchanged. Prot
 annotation tools, manifests, raw synthetic traces, conditional statistics, figures,
 reports and manuscript updated; real hazard/physical/user outcomes BLOCKED. See
 docs/phase18/IMPLEMENTATION_REPORT.md and evidence/checks.json.
+
+## Phase19 — final research release and NO-GO preparation
+
+Prepared29 capability evidence rows,18-mode FMEA,17 unperformed bench cards, accessible
+stationary/future-mobility/consent/data/office drafts (institution/office/PI=TBD),
+technical guide and integrity-checked software release bundle. Five release names use
+the existing Coordinator; diagnostic default, native-only explicit enable, no executable
+participant/public guidance.52 new tests; full685 pass/4 hardware skips, Ruff/format/
+dependencies;503 supervisor cases/6 native checks/4 release runs and existing17 fault/
+recorded/native/historical regressions pass. No hardware, recruitment, office contact
+or human data. Scoped software demonstration GO; all five physical/institutional/
+participant gates NO-GO. No formal certification, clearance or efficacy claim. Details:
+docs/phase19/IMPLEMENTATION_REPORT.md and results/phase19_assurance/GO_NO_GO.md.

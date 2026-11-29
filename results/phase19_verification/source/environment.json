@@ -1,0 +1,29 @@
+{
+  "calibration": null,
+  "config": {
+    "phase": 19
+  },
+  "controller_firmware": "v4 native, virtual callback",
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": "synthetic/native safety controls only",
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python3",
+  "execution_provider": "not_applicable_no_model",
+  "git_commit": "5de8f6a918a2e29bccffc9728c66d9e8b0645dd9",
+  "git_dirty": true,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "machine": "arm64",
+  "model": null,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": 10100,
+  "source_sha256": "42ec02273c3a5c86f11cfb1ab0dd2b8f17ca042f98fdea129354a2a21c94660e"
+}

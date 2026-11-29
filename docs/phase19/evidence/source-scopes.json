@@ -1,0 +1,13 @@
+{
+  "bundle_integrity": "PASS",
+  "change_scope": "Final capability bindings add fresh checks.json/software receipt text only; runtime/code unchanged",
+  "changed_files": [
+    "configs/phase19/capabilities.json"
+  ],
+  "full_suite_passed": 685,
+  "physical_or_institutional_acceptance": false,
+  "post_binding_cases_passed": 52,
+  "release_source_manifest_sha256": "5f407273fe9fbc6eba5068cd8a36530ef3475ddd10de64cf0a4035c1d319b240",
+  "schema": 1,
+  "verification_source_manifest_sha256": "42ec02273c3a5c86f11cfb1ab0dd2b8f17ca042f98fdea129354a2a21c94660e"
+}

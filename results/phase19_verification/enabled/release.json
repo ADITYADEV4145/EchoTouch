@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "release_mode": "RESEARCH_SIMULATION",
+  "runtime_mode": "simulation",
+  "activate": true,
+  "bench_pulse": null,
+  "physical_output": false,
+  "participant_evaluation_authorized": false,
+  "input_kind": "synthetic",
+  "default_start": "diagnostic, no automatic activation",
+  "scope": "offline/native software or read-only camera diagnostics; not certified safety"
+}
