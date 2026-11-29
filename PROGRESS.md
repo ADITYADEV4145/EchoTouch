@@ -572,3 +572,13 @@ with regression test; earlier613/615 suites are separate receipts. Hardware chec
 deferred; no new target/geometry/CAD-fit/power/thermal/BLE/motor/participant validation.
 Mechanical/BOM/mount/power/thermal/cable/BLE/endurance/build/maintenance/risk protocols
 and BLOCKED physical acceptance:docs/phase17/IMPLEMENTATION_REPORT.md.
+
+## Phase18A — prospective evaluation design
+
+Audited Phase8/12 baselines, manual reviews, simulator labels, calibration and negative
+results. Frozen protocol/config before new heldout generation: same ten algorithms,
+2 development/2 validation/20 heldout seed blocks across ten existing families; no
+policy tuning. Primary failure rates, separate miss/late guards, block-level paired
+intervals and nominal/deadline sensitivity are specified. Same-template exploratory
+replication only; no real labels/physical/user effectiveness assumed. Dataset/coverage
+gaps and prior23-versus20 finding retained. See docs/phase18/PROTOCOL.md.

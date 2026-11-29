@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "development_seeds": [186000,186001],
+  "validation_seeds": [187000,187001],
+  "heldout_seeds": [188000,188001,188002,188003,188004,188005,188006,188007,188008,188009,188010,188011,188012,188013,188014,188015,188016,188017,188018,188019],
+  "bootstrap_seed": 189449,
+  "bootstrap_replicates": 2000,
+  "methods": ["threshold","fixed","temporal","phase5_C_matched_budget","risk_fixed","risk_no_uncertainty","risk_gated","risk_same_score_no_gate","no_motion_gate","no_dedup"],
+  "notification_budget": 4,
+  "selection": "Frozen prospective software replication; reused known templates; exploratory, not independent real-world confirmation; no heldout selection or tuning",
+  "reference": "configs/phase8/policy.json"
+}
