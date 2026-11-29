@@ -1,0 +1,458 @@
+[
+  {
+    "counts": {
+      "drop:camera_unavailable": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "camera_loss",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 0
+    },
+    "errors": [],
+    "expected_state": "GUIDANCE_UNAVAILABLE",
+    "fault": "depth_unavailable",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "GUIDANCE_UNAVAILABLE",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 0
+    },
+    "errors": [],
+    "expected_state": "GUIDANCE_UNAVAILABLE",
+    "fault": "calibration_invalid",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "GUIDANCE_UNAVAILABLE",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:malformed_observation": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "FAULT",
+    "fault": "corrupt_frame",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "FAULT",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:frozen_source": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "frozen",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:simulated_inference_deadline": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "slow_inference",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:low_resources": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "cpu_overload",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:low_resources": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "memory_pressure",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "delivery_failed": 1,
+      "fault:delivery_failure": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 0
+    },
+    "errors": [
+      "delivery_failure"
+    ],
+    "expected_state": "FAULT",
+    "fault": "disconnect",
+    "mechanism": "actual native packet/transport operation",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "FAULT",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "fault:delivery_failure": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "native_refused": 1,
+      "rejected_frames": 0
+    },
+    "errors": [
+      "delivery_failure"
+    ],
+    "expected_state": "FAULT",
+    "fault": "stale_packet",
+    "mechanism": "actual native packet/transport operation",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "FAULT",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "frames": 40,
+      "heartbeat_acknowledged": 21,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "native_acknowledged": 3,
+      "rejected_frames": 0
+    },
+    "errors": [],
+    "expected_state": "READY_FOR_VALIDATION",
+    "fault": "duplicate_packet",
+    "mechanism": "actual native packet/transport operation",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "delivery_failed": 1,
+      "fault:delivery_failure": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 0
+    },
+    "errors": [
+      "delivery_failure"
+    ],
+    "expected_state": "FAULT",
+    "fault": "lost_ack",
+    "mechanism": "actual native packet/transport operation",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "FAULT",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "delivery_failed": 1,
+      "fault:delivery_failure": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 0
+    },
+    "errors": [
+      "delivery_failure"
+    ],
+    "expected_state": "FAULT",
+    "fault": "controller_reset",
+    "mechanism": "actual native packet/transport operation",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "FAULT",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:candidate_capacity_exceeded": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "scheduler_overload",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "READY_FOR_VALIDATION",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:emergency_disable": 1,
+      "frames": 40,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "FAULT",
+    "fault": "emergency_disable",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "FAULT",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "counts": {
+      "drop:process_termination_requested": 1,
+      "frames": 17,
+      "heartbeat_not_needed": 16,
+      "model_frames": 0,
+      "rejected_frames": 1
+    },
+    "errors": [],
+    "expected_state": "DEGRADED",
+    "fault": "process_termination",
+    "mechanism": "explicit simulated health/stop flag; not actual physical resource/sensor failure",
+    "observed_states": [
+      "DIAGNOSTIC",
+      "READY_FOR_VALIDATION",
+      "DEGRADED",
+      "SHUTDOWN"
+    ],
+    "physical_output": false,
+    "queue": {
+      "capacity": 1,
+      "high_water": 1,
+      "pending": 0
+    },
+    "recovery": "new session/operator activation after source/controller faults",
+    "source": "synthetic same-input correctness control"
+  },
+  {
+    "expected_state": "rejected before resource startup",
+    "fault": "unsafe_configuration",
+    "mechanism": "actual constructor rejection",
+    "physical_output": false
+  }
+]

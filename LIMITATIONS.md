@@ -201,3 +201,12 @@ I²C stall cutoff latency, vibration onset/current/thermal/comfort/accessibility
 unmeasured. RTP counts and candidate pattern names are not calibrated strength or
 perceptually validated directions. Only bench permission exists; real hazard routing
 and moving-cane guidance remain disabled.
+
+Phase16 is host software/recorded/native validation, not a new VENTUNO or motor result.
+Initial ADB daemon listener permission failed; it was not a valid inventory. Python
+worker/supervisor scheduling is soft real-time; arbitrary GIL starvation/uncooperative
+plugins cannot be guaranteed bounded. Real adapters have their own deadlines, but
+actual board/radio/cutoff timing needs measurement. Legacy depth metadata lacks qualified
+clock/mask/mount/source bindings; no metric value emitted. Native ACKs and30 recorded
+frames do not establish physical latency, user benefit or independent subjects. Power/
+thermal warning hardware adapter and physical guidance remain unavailable.

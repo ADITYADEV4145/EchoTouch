@@ -13,6 +13,24 @@ from echotouch.runtime.contracts import Mode
 from echotouch.vision.backend import ModelConfig
 
 
+def reference_sha(path, maximum=1048576):
+    path = Path(path)
+    if path.stat().st_size > maximum:
+        raise ValueError("reference byte limit")
+    digest = hashlib.sha256()
+    total = 0
+    with path.open("rb") as stream:
+        while True:
+            data = stream.read(min(1048576, maximum - total + 1))
+            if not data:
+                break
+            total += len(data)
+            if total > maximum:
+                raise ValueError("reference grew past byte limit")
+            digest.update(data)
+    return digest.hexdigest()
+
+
 @dataclass(frozen=True)
 class InputConfig:
     kind: str = "synthetic"
@@ -41,8 +59,40 @@ class LogConfig:
 
 
 @dataclass(frozen=True)
+class IntegrationConfig:
+    transport_capacity: int = 1
+    transport_timeout_s: float = 0.1
+    supervisor_period_s: float = 0.02
+    profile: str | None = None
+    geometry: str | None = None
+    evidence_paths: tuple = ()
+    physical_bench_output: bool = False
+
+    def __post_init__(self):
+        if (
+            type(self.transport_capacity) is not int
+            or not 1 <= self.transport_capacity <= 4
+            or any(
+                type(v) not in (int, float) or not math.isfinite(v)
+                for v in (self.transport_timeout_s, self.supervisor_period_s)
+            )
+            or not 0.01 <= self.transport_timeout_s <= 0.15
+            or not 0.005 <= self.supervisor_period_s <= 0.05
+            or type(self.physical_bench_output) is not bool
+            or len(self.evidence_paths) > 16
+        ):
+            raise ValueError("invalid integration bounds")
+        if self.physical_bench_output:
+            raise PermissionError(
+                "Physical bench blocked: electrical/cutoff acceptance missing; no JSON override"
+            )
+        object.__setattr__(self, "evidence_paths", tuple(self.evidence_paths))
+
+
+@dataclass(frozen=True)
 class RuntimeConfig:
     schema: int = 1
+    integration: IntegrationConfig = field(default_factory=IntegrationConfig)
     mode: Mode = Mode.SIMULATION
     input: InputConfig = field(default_factory=InputConfig)
     transport: TransportConfig = field(default_factory=TransportConfig)
@@ -58,12 +108,33 @@ class RuntimeConfig:
     faults: tuple = ()
 
     def __post_init__(self):
-        if type(self.schema) is not int or self.schema != 1:
-            raise ValueError("runtime schema1 required")
+        if type(self.schema) is not int or self.schema not in (1, 2):
+            raise ValueError("runtime schema1 or2 required")
         object.__setattr__(self, "mode", Mode(self.mode))
         if self.scheduler_method not in METHODS:
             raise ValueError("unknown scheduler method")
-        if self.mode == Mode.GUIDANCE:
+        if self.schema == 2 and self.mode not in (
+            Mode.SIMULATION,
+            Mode.REPLAY,
+            Mode.LIVE_RGB_DIAGNOSTIC,
+            Mode.LIVE_RGBD_DIAGNOSTIC,
+            Mode.HAPTIC_BENCH_TEST,
+            Mode.INTEGRATED_BENCH_TEST,
+            Mode.VALIDATED_GUIDANCE,
+        ):
+            raise ValueError("schema2 requires an explicit seven-mode contract")
+        if self.schema == 1 and self.mode not in (
+            Mode.SIMULATION,
+            Mode.REPLAY,
+            Mode.LIVE,
+            Mode.BENCH,
+            Mode.INTEGRATED,
+            Mode.GUIDANCE,
+        ):
+            raise ValueError("new mode names require schema2")
+        if self.schema == 1 and self.integration != IntegrationConfig():
+            raise ValueError("integration options require schema2")
+        if self.mode in (Mode.GUIDANCE, Mode.VALIDATED_GUIDANCE):
             raise PermissionError(
                 "Physical guidance unqualified: depth, electrical, wearable and study gates open"
             )
@@ -111,17 +182,21 @@ class RuntimeConfig:
             raise ValueError("unknown synthetic scenario")
         if type(inp.seed) is not int or not 0 <= inp.seed < 2**32:
             raise ValueError("invalid seed")
-        if self.mode == Mode.LIVE and inp.kind != "live":
+        if self.mode.bench and inp.kind != "synthetic":
+            raise ValueError("haptic-only bench cannot start a camera")
+        if self.mode.live and inp.kind != "live":
             raise ValueError("live mode needs live input")
         if self.mode == Mode.REPLAY and inp.kind not in ("evidence_replay", "rgb_recording"):
             raise ValueError("replay mode needs recording")
         if self.mode == Mode.SIMULATION and inp.kind != "synthetic":
             raise ValueError("simulation requires synthetic input")
-        if tx.kind in ("serial", "ble") and self.mode != Mode.BENCH:
+        if tx.kind in ("serial", "ble") and not (
+            self.mode.bench or (self.schema == 2 and self.mode.integrated)
+        ):
             raise PermissionError(
                 "real wearable transports are restricted to read-only bench diagnostics"
             )
-        if self.mode == Mode.LIVE and tx.kind != "none":
+        if self.mode.live and tx.kind != "none":
             raise ValueError("live perception mode has no wearable output")
         if tx.kind == "serial" and (not tx.port or tx.address):
             raise ValueError("exact serial port required")
@@ -131,6 +206,19 @@ class RuntimeConfig:
             v is not None for v in (tx.port, tx.address, tx.device)
         ):
             raise ValueError("unexpected real-device fields")
+        if (
+            self.schema == 2
+            and self.mode.integrated
+            and inp.kind not in ("synthetic", "evidence_replay", "rgb_recording", "live")
+        ):
+            raise ValueError("integrated bench requires explicit input")
+        if (
+            self.schema == 2
+            and self.mode.integrated
+            and inp.kind != "live"
+            and tx.kind in ("serial", "ble")
+        ):
+            raise PermissionError("offline observations cannot attach a physical controller")
         if inp.kind in ("evidence_replay", "rgb_recording") and not inp.path:
             raise ValueError("replay path required")
         if inp.kind == "live" and (not inp.camera_config or not inp.model_config):
@@ -144,6 +232,16 @@ class RuntimeConfig:
         if self.faults and inp.kind not in ("synthetic", "evidence_replay"):
             raise ValueError("injection only allowed on explicit simulated inputs")
         allowed = {
+            "depth_unavailable",
+            "calibration_invalid",
+            "corrupt_frame",
+            "cpu_overload",
+            "memory_pressure",
+            "stale_packet",
+            "duplicate_packet",
+            "scheduler_overload",
+            "emergency_disable",
+            "process_termination",
             "camera_loss",
             "missing_depth",
             "slow_inference",
@@ -163,6 +261,22 @@ class RuntimeConfig:
                 or type(f["frame"]) is not int
                 or f["frame"] < 0
                 or f["kind"] not in allowed
+                or (
+                    self.schema == 1
+                    and f["kind"]
+                    in {
+                        "depth_unavailable",
+                        "calibration_invalid",
+                        "corrupt_frame",
+                        "cpu_overload",
+                        "memory_pressure",
+                        "stale_packet",
+                        "duplicate_packet",
+                        "scheduler_overload",
+                        "emergency_disable",
+                        "process_termination",
+                    }
+                )
             ):
                 raise ValueError("invalid fault scenario")
 
@@ -170,6 +284,7 @@ class RuntimeConfig:
     def load(cls, path):
         d = read_json(path)
         for key, kind in (
+            ("integration", IntegrationConfig),
             ("input", InputConfig),
             ("transport", TransportConfig),
             ("logging", LogConfig),
@@ -183,7 +298,7 @@ class RuntimeConfig:
         return c
 
     def references(self):
-        refs = {self.policy: hashlib.sha256(Path(self.policy).read_bytes()).hexdigest()}
+        refs = {self.policy: reference_sha(self.policy)}
         policy = Policy(**read_json(self.policy))
         if self.max_age_s > policy.max_age_s:
             raise ValueError("runtime must not relax hazard freshness")
@@ -207,14 +322,37 @@ class RuntimeConfig:
             if not path.is_file():
                 path = path / "manifest.json"
             if path.exists():
-                refs[str(path)] = hashlib.sha256(path.read_bytes()).hexdigest()
+                refs[str(path)] = reference_sha(
+                    path, 67108864 if self.input.kind == "evidence_replay" else 1048576
+                )
         for p in (self.input.model_config, self.input.camera_config, self.input.detection_replay):
             if p:
-                refs[p] = hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                refs[p] = reference_sha(
+                    p,
+                    67108864
+                    if p == self.input.detection_replay or p in self.integration.evidence_paths
+                    else 1048576,
+                )
+        if self.schema == 2:
+            for p in (
+                self.integration.profile,
+                self.integration.geometry,
+                *self.integration.evidence_paths,
+            ):
+                if p:
+                    refs[p] = reference_sha(
+                        p,
+                        67108864
+                        if p == self.input.detection_replay or p in self.integration.evidence_paths
+                        else 1048576,
+                    )
         return refs
 
     def json(self):
-        return asdict(self)
+        value = asdict(self)
+        if self.schema == 1:
+            value.pop("integration")
+        return value
 
     def checksum(self):
         return hashlib.sha256(

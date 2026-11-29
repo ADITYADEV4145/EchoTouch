@@ -1,0 +1,42 @@
+{
+  "all_attempts_represent_physical_validation": false,
+  "documented_failures": [
+    "First v4 integration omitted heartbeat renewal and native lease refused output; fixed",
+    "Fault tests exposed retained operator permission after depth/calibration loss; fixed",
+    "Slow-pipeline fixture omitted required RGB metadata; fixed",
+    "Queue test omitted decode import; fixed"
+  ],
+  "private_smoke_receipts": [
+    {
+      "counts": {
+        "fault:delivery_failure": 1,
+        "frames": 40,
+        "model_frames": 0,
+        "native_acknowledged": 1,
+        "native_refused": 1,
+        "rejected_frames": 0
+      },
+      "errors": [
+        "delivery_failure"
+      ],
+      "path": "results/local/phase16/smoke/summary.json",
+      "scope": "development attempt; not release evidence",
+      "sha256": "ec05952dddd54c5f05ab47615c0bb2b19e61b36124212e82ce638fb38c240f6d"
+    },
+    {
+      "counts": {
+        "frames": 40,
+        "heartbeat_acknowledged": 21,
+        "heartbeat_not_needed": 16,
+        "model_frames": 0,
+        "native_acknowledged": 3,
+        "rejected_frames": 0
+      },
+      "errors": [],
+      "path": "results/local/phase16/smoke2/summary.json",
+      "scope": "development attempt; not release evidence",
+      "sha256": "6db6b1d5d968827e35d7716b036d8b28dfe40ab9f06ae0c4f9ec249db2d52c61"
+    }
+  ],
+  "schema": 1
+}

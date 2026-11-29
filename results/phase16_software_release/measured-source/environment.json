@@ -1,0 +1,69 @@
+{
+  "calibration": "synthetic fixture only",
+  "config": {
+    "dashboard": false,
+    "dashboard_port": 8765,
+    "duration_s": 10,
+    "faults": [],
+    "frozen_window_s": 1,
+    "input": {
+      "camera_config": null,
+      "detection_replay": null,
+      "kind": "synthetic",
+      "model_config": null,
+      "path": null,
+      "scenario": "approaching",
+      "seed": 10100
+    },
+    "integration": {
+      "evidence_paths": [],
+      "geometry": null,
+      "physical_bench_output": false,
+      "profile": null,
+      "supervisor_period_s": 0.02,
+      "transport_capacity": 1,
+      "transport_timeout_s": 0.1
+    },
+    "logging": {
+      "capacity": 64,
+      "close_timeout_s": 2,
+      "max_bytes": 33554432,
+      "max_event_bytes": 262144
+    },
+    "max_age_s": 0.25,
+    "max_frames": 40,
+    "mode": "simulation",
+    "policy": "configs/phase8/policy.json",
+    "scheduler_method": "risk_gated",
+    "schema": 2,
+    "transport": {
+      "address": null,
+      "device": null,
+      "kind": "native",
+      "port": null
+    }
+  },
+  "controller_firmware": "native v4 virtual callbacks",
+  "cpu": "arm",
+  "cpu_count": 12,
+  "dataset": "same frozen synthetic observations, no hazard accuracy labels",
+  "executable": "/Users/adityapunjani/Echotouch/.venv/bin/python3",
+  "execution_provider": "not_applicable_no_model",
+  "git_commit": "bade43867dca8c125e5891e14fb9aaba86df86ee",
+  "git_dirty": true,
+  "lock_sha256": "cdb4ca534d15c1ce34095bea98a0b67904a282cc2bd56a36846d461041085e9b",
+  "machine": "arm64",
+  "model": null,
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "physical_output": false,
+  "python": "3.12.9 (v3.12.9:fdb81425a9a, Feb  4 2025, 12:21:36) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "runtime_versions": {
+    "bleak": "3.0.2",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "schema": 1,
+  "seed": 10100,
+  "source_sha256": "154de9f67b3117048c9aef2f2fb832b222648ff5a3f971f766775e0afaf6725c"
+}

@@ -542,3 +542,18 @@ changing build retained; no hardware success invented. MCU/full4-driver set/powe
 unconfirmed, electrical review and all physical motor/USB/BLE/battery/persistence/thermal/
 user-recognition gates open. No flash, pairing, motor energy or user study. Details and
 exact next unpowered/operator actions:docs/phase15/IMPLEMENTATION_REPORT.md.
+
+## Phase16 — unified runtime integration (software scope)
+
+Extended existing Coordinator, preserved schema1/history, added strict schema2 modes,
+v4 bounded delivery, independent supervision, causal T0–T8 telemetry/scopes, depth
+abstention and operator bench workflow. No competing runtime or new detector/tracker/
+risk model.44 tests added; full592 pass/4 hardware skips, Ruff/format/dependencies.
+40-frame/3-native-pattern-ACK replay equivalence and17 fault/config controls pass;
+real CPU recorded30 pairs yield198 detection/351 track observations,0 qualified metric
+commands. No actual hardware latency/benefit claims. Startup/readiness/export/service
+template supplied, not installed. Source-loss authorization/lease bugs and test-stub
+failures retained/corrected. Initial ADB daemon permission failure was not enumeration;
+user deferred all hardware checks, no retry/deploy/flash/pairing/actuation. Guidance
+remains impossible until independent physical prerequisites and reviewed implementation.
+See docs/phase16/IMPLEMENTATION_REPORT.md and HARDWARE_ACCEPTANCE.md.

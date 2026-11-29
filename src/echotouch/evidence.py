@@ -25,6 +25,9 @@ def freeze_package(output):
         root / "phase13",
         root / "phase14",
         root / "phase15",
+        root / "phase16",
+        root / "configs/phase16",
+        root / "deployment/phase16",
         root / "configs/phase15",
         root / "configs/phase14",
         root / "configs/phase13",
@@ -57,6 +60,8 @@ def freeze_package(output):
                 for p in directory.rglob("*")
                 if p.is_file() and p.suffix in (".py", ".cpp", ".hpp", ".ino", ".json")
             )
+    if (root / "tests/test_phase16_integration.py").exists():
+        paths.add(root / "tests/test_phase16_integration.py")
     if (root / "tests/test_phase15_wristband.py").exists():
         paths.add(root / "tests/test_phase15_wristband.py")
     if (root / "tests/test_phase14_metrology.py").exists():

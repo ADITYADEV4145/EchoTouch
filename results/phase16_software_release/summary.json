@@ -1,0 +1,164 @@
+{
+  "abstract_replay": {
+    "abstract_decisions_identical": true,
+    "delivery_feedback_equivalent": true,
+    "effective_policy_identical": true,
+    "first": "19620375282fe15fd689c9afb34e3778a0fdd03edf07349c6736963641133c8e",
+    "frozen_inputs_identical": true,
+    "operator_activation_equivalent": true,
+    "physical_timing_deterministic": false,
+    "scope": "Equivalent inputs/policy/operator/feedback; clocks and physical timings excluded",
+    "second": "19620375282fe15fd689c9afb34e3778a0fdd03edf07349c6736963641133c8e",
+    "status": "PASS"
+  },
+  "artifact_scope": "synthetic/native correctness; optional private recorded CPU diagnostics",
+  "baseline_frames": 40,
+  "fault_cases": 17,
+  "faults_pass": true,
+  "hardware_acceptance": "NOT_TESTED",
+  "native_acknowledged": 3,
+  "pattern_delivery_latency": {
+    "ack": {
+      "n": 3,
+      "p50_ms": 0.114875,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "camera_to_processing": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "decision": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "host_receive_to_ack": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "host_receive_to_inference_complete": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "inference": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "physical_actuation": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "scheduler_delay": {
+      "n": 3,
+      "p50_ms": 0.02925,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "tracking": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "transport_queue": {
+      "n": 3,
+      "p50_ms": 0.342542,
+      "p95_ms": null,
+      "p99_ms": null
+    }
+  },
+  "physical_guidance": false,
+  "physical_trials": 0,
+  "recorded": {
+    "detection_observations": 198,
+    "frames": 30,
+    "hazard_commands": 0,
+    "model_frames": 30,
+    "origin": "one TUM recording, pinned CPU model; no real hazard labels",
+    "physical_actuation_ms": null,
+    "stage_report": {
+      "ack": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "camera_to_processing": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "decision": {
+        "n": 30,
+        "p50_ms": 0.408167,
+        "p95_ms": 0.6818772,
+        "p99_ms": null
+      },
+      "host_receive_to_ack": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "host_receive_to_inference_complete": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "inference": {
+        "n": 30,
+        "p50_ms": 16.315375000000003,
+        "p95_ms": 17.85859375,
+        "p99_ms": null
+      },
+      "physical_actuation": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "scheduler_delay": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "tracking": {
+        "n": 30,
+        "p50_ms": 2.4726665,
+        "p95_ms": 3.4033479499999975,
+        "p99_ms": null
+      },
+      "transport_queue": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      }
+    },
+    "supervisor_ticks": 34,
+    "track_observations": 351
+  },
+  "schema": 1,
+  "source_queue_capacity": "existing RGBStream latest queue",
+  "source_sha256": "154de9f67b3117048c9aef2f2fb832b222648ff5a3f971f766775e0afaf6725c",
+  "transport_queue": {
+    "capacity": 1,
+    "high_water": 1,
+    "pending": 0
+  }
+}

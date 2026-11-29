@@ -1,0 +1,6 @@
+{
+  "analysis_only_addition": "phase16/report.py was added after the runtime verification; no runtime results are attributed to this later source snapshot.",
+  "measured_files_unchanged_at_publication": true,
+  "measured_source_manifest_sha256": "154de9f67b3117048c9aef2f2fb832b222648ff5a3f971f766775e0afaf6725c",
+  "publication_source_manifest_sha256": "49bad19943fbbda83cc406ef206cfaa497d4c5e69bcaf8664eed6703e06040ae"
+}

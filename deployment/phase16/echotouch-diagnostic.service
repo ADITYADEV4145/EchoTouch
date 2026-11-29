@@ -1,0 +1,22 @@
+# TEMPLATE ONLY. Not installed/enabled; review paths/user/device policy on the actual board.
+[Unit]
+Description=EchoTouch safe RGB diagnostics (no physical output)
+After=local-fs.target
+
+[Service]
+Type=simple
+User=arduino
+WorkingDirectory=/home/arduino/projects/EchoTouch
+ExecStart=/home/arduino/projects/EchoTouch/.venv/bin/python -m phase16.service --config configs/phase16/live_rgb.json --output-root results/local/phase16-service
+Restart=no
+TimeoutStopSec=10
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/arduino/projects/EchoTouch/results/local
+
+[Install]
+WantedBy=multi-user.target

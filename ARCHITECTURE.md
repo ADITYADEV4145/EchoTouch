@@ -237,3 +237,13 @@ phase15 MCU core owns four independent RTP timelines, per-command source expirie
 aggregate duty, fault and persistent emergency gates. Navigation ENABLED is reserved/
 unreachable; explicit permission is BENCH_TEST only. No perception-to-physical route
 added. Electrical cutoff/driver inventory and actual wearable qualification remain open.
+
+## Phase16 — one coordinated event route
+
+Schema2 extends the existing Coordinator/echotouch.run entrypoint with explicit modes,
+a bounded delivery task and separately scheduled Supervisor. One camera read/inference
+call is in flight; existing process-owned capture/model/logging remain. Frame/decision/
+intent/command IDs link causal v2 ledgers and delivery events. T0 uses host receipt only
+for live input; recorded/event clocks stay separate, physical T8 unavailable. Native
+simulation uses v4; real RGB/legacy depth stays metric-unqualified. Physical bench is
+a separate interactive single-motor action, not guidance. Schema1 and old APIs preserved.

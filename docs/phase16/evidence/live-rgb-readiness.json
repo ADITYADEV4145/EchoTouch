@@ -1,0 +1,83 @@
+{
+  "controller_snapshot": null,
+  "gates": [
+    {
+      "evidence": "d0101610897afcd4ea4592b6641f80b185325fe3155bfa0db7af5045eb81f074",
+      "gate": "config",
+      "status": "PASS"
+    },
+    {
+      "evidence": "numpy",
+      "gate": "dependency:numpy",
+      "status": "PASS"
+    },
+    {
+      "evidence": "onnxruntime",
+      "gate": "dependency:onnxruntime",
+      "status": "PASS"
+    },
+    {
+      "evidence": "cv2",
+      "gate": "dependency:cv2",
+      "status": "PASS"
+    },
+    {
+      "evidence": "YOLOX-Nano-ONNX-release-0.1.1rc0",
+      "gate": "model_checksum",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Actual source adapter enforces identity at acquisition",
+      "gate": "camera_identity",
+      "status": "NOT TESTED"
+    },
+    {
+      "evidence": "No metrology profile",
+      "gate": "profile_companions",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "No verified power/thermal warning adapter installed",
+      "gate": "power_thermal_warnings",
+      "status": "NOT SUPPORTED"
+    },
+    {
+      "evidence": "Astra0403 open failure; no live depth authority",
+      "gate": "live_depth",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "Phase14 physical measurements absent; JSON cannot qualify",
+      "gate": "physical_calibration",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "Compile/self-report is not independent cutoff proof",
+      "gate": "physical_watchdog",
+      "status": "NOT TESTED"
+    },
+    {
+      "evidence": "No implemented qualified guidance path",
+      "gate": "physical_guidance",
+      "status": "BLOCKED"
+    }
+  ],
+  "guidance_available": false,
+  "live_hardware_ready": false,
+  "mode": "live_rgb_diagnostic",
+  "mode_transition_policy": "immutable within a session; restart/re-handshake required",
+  "permitted_output": "no haptic output",
+  "physical_output": false,
+  "profile_id": null,
+  "required_hardware": "exact RGB device and pinned model",
+  "required_software_available": true,
+  "safe_diagnostic_startable": true,
+  "schema": 2,
+  "scope": "Static preflight only. Actual camera/model/controller require startup evidence.",
+  "target_os_architecture": {
+    "machine": "arm64",
+    "os": "Darwin",
+    "scope": "architecture does not identify VENTUNO Q",
+    "status": "NOT TESTED"
+  }
+}

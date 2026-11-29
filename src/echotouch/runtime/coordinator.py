@@ -16,11 +16,14 @@ from pathlib import Path
 import numpy as np
 
 from echotouch.evidence import freeze_package
+from echotouch.jsonio import loads
 from echotouch.live import Dashboard, LivePipeline
 from echotouch.research.intelligence import EvidenceFrame, HapticIntent, HazardEngine, Policy
 from echotouch.runtime.config import RuntimeConfig
-from echotouch.runtime.contracts import Message, Mode, Stage
+from echotouch.runtime.contracts import Message, Stage
 from echotouch.runtime.inputs import decode, encode, metric_inputs
+from echotouch.runtime.integration import IntegrationSupport
+from echotouch.runtime.ledger import ledger
 from echotouch.runtime.safety import Health, State, Supervisor
 from echotouch.runtime.telemetry import TraceLog
 from echotouch.sensors.orbbec import Observation, Sample
@@ -34,22 +37,49 @@ from echotouch.wearable.transport import BleLink, Client, NativeLink, SerialLink
 PATTERN_NAMES = {"left_obstacle": 1, "right_obstacle": 2, "ahead_obstruction": 3}
 
 
-class Coordinator:
+class Coordinator(IntegrationSupport):
     def __init__(
-        self, config, output, *, activate=False, camera=None, detector=None, log_factory=TraceLog
+        self,
+        config,
+        output,
+        *,
+        activate=False,
+        camera=None,
+        detector=None,
+        log_factory=TraceLog,
+        bench_pulse=None,
+        electrical_reviewed=False,
     ):
         self.config = config
         self.output = Path(output)
         self.activated = activate
+        self.bench_pulse = bench_pulse
+        self.electrical_reviewed = electrical_reviewed
+        if type(electrical_reviewed) is not bool:
+            raise ValueError("explicit electrical-review boolean required")
+        if bench_pulse is not None and (
+            type(bench_pulse) is not int
+            or bench_pulse not in range(4)
+            or config.schema != 2
+            or not config.mode.bench
+            or config.transport.kind not in ("native", "serial", "ble")
+            or activate
+        ):
+            raise PermissionError(
+                "single-motor action requires explicit schema2 haptic bench and no --activate"
+            )
+        if electrical_reviewed and bench_pulse is None:
+            raise ValueError("electrical review flag requires an explicit bench pulse")
         if type(activate) is not bool:
             raise ValueError("explicit operator boolean required")
         if activate and (
-            config.transport.kind in ("serial", "ble") or config.mode in (Mode.LIVE, Mode.BENCH)
+            config.transport.kind in ("serial", "ble")
+            or (config.mode.live or (config.mode.bench and config.schema == 1))
         ):
             raise PermissionError(
                 "real bench transport is read-only; Phase9 operator self-test is separate"
             )
-        self.supervisor = Supervisor(config.mode)
+        self.supervisor = Supervisor(config.mode, integration=config.schema == 2)
         self.references = config.references()
         self.policy = Policy.load(config.policy)
         if config.references() != self.references:
@@ -87,12 +117,23 @@ class Coordinator:
         self.original_handlers = {}
         self.run_id = uuid.uuid4().hex
         self.wall_started = time.monotonic()
+        self.native_factory, self.host_factory = NativeController, Host
+        self.native_builder = build_native
+        self.serial_factory, self.ble_factory = SerialLink, BleLink
+        self.init_integration()
+        from echotouch.runtime.depth import DepthGate
+
+        self.depth_gate = DepthGate(config.integration) if config.schema == 2 else None
         self.camera_stats = {}
         self.next_camera_stats = 0
         self.message_index = 0
         self.last_message_id = None
 
     def now_ms(self):
+        if self.config.schema == 2 and (
+            self.config.mode.bench or self.config.transport.kind in ("serial", "ble")
+        ):
+            return int(time.monotonic() * 1000)
         return (
             self.clock_ms
             if self.config.input.kind in ("synthetic", "evidence_replay")
@@ -117,6 +158,12 @@ class Coordinator:
     def request_stop(self, reason="operator_shutdown"):
         self.reason = reason
         self.stop.set()
+        if self.config.schema == 2:
+            self.latched_operator = False
+            self.health = replace(self.health, operator=False)
+            loop = getattr(self, "event_loop", None)
+            if loop and loop.is_running() and not self.closed:
+                loop.call_soon_threadsafe(self.schedule_urgent_stop)
 
     def _signals(self):
         if threading.current_thread() is threading.main_thread():
@@ -125,6 +172,7 @@ class Coordinator:
                 signal.signal(sig, lambda s, f: self.request_stop(signal.Signals(s).name))
 
     async def startup(self):
+        self.event_loop = asyncio.get_running_loop()
         if self.config.references() != self.references:
             raise ValueError("configuration changed before startup")
         self.output.mkdir(parents=True, exist_ok=False, mode=0o700)
@@ -156,9 +204,10 @@ class Coordinator:
             ),
         }
         (self.output / "config.json").write_text(json.dumps(self.config.json(), indent=2))
+        self.preflight_integration()
         if (
             self.config.input.kind in ("synthetic", "evidence_replay")
-            and self.config.mode != Mode.BENCH
+            and not self.config.mode.bench
         ):
             total = 0
             with (self.output / "inputs.jsonl").open("x") as stream:
@@ -176,14 +225,17 @@ class Coordinator:
         tx = self.config.transport
         if tx.kind != "none":
             if tx.kind == "native":
-                self.core = NativeController(build_native(self.output / "core.so"))
+                self.core = self.native_factory(self.native_builder(self.output / "core.so"))
                 link = NativeLink(self.core, clock=self.now_ms)
             elif tx.kind == "serial":
-                link = SerialLink(tx.port)
+                link = self.serial_factory(tx.port)
             else:
-                link = BleLink(tx.address)
-            self.client = Client(link, Host(expected_device=tx.device), clock=self.now_ms)
+                link = self.ble_factory(tx.address)
+            self.client = Client(
+                link, self.host_factory(expected_device=tx.device), clock=self.now_ms
+            )
             caps = await self.client.open()
+            self.controller_caps = caps
             if tx.kind == "native" and not caps.flags & 1:
                 raise PermissionError("native controller must be dry-run")
             self.summary["controller"] = {
@@ -201,7 +253,7 @@ class Coordinator:
                     # bounded iterator, file lifetime owned by coordinator
                     self.replay_stream = Path(self.config.input.detection_replay).open()
                     self.detector = ReplayDetector(
-                        json.loads(line)["perception"] for line in self.replay_stream
+                        loads(line)["perception"] for line in self.detection_rows()
                     )
                 else:
                     self.detector = IsolatedDetector(
@@ -211,6 +263,7 @@ class Coordinator:
             self.summary["model"] = getattr(self.detector, "provenance", {})
             self.pipeline = LivePipeline(self.detector, hazard_policy=self.policy)
             self.pipeline.hazard_engine.auto_ack = False
+            self.pipeline.instrument_runtime = self.config.schema == 2
         if self.config.input.kind == "live":
             if self.camera is None:
                 from argparse import Namespace
@@ -237,6 +290,16 @@ class Coordinator:
         self.supervisor.transition(
             State.DIAGNOSTIC, 0, ("startup_complete_no_guidance_permission",)
         )
+        await self.start_integration()
+
+    def detection_rows(self):
+        while True:
+            line = self.replay_stream.readline(524289)
+            if not line:
+                return
+            if len(line.encode()) > 524288:
+                raise ValueError("detection replay event limit")
+            yield line
 
     def capture_drop(self, event):
         if not self.log or self.log.closed:
@@ -271,6 +334,13 @@ class Coordinator:
         self.costs.setdefault(name, deque(maxlen=4096)).append(ns / 1e6)
 
     async def _stop_output(self):
+        if (
+            self.config.schema == 2
+            and self.client
+            and self.client.host.state == "disarmed"
+            and not self.client.host.pending
+        ):
+            return
         if self.client and self.client.host.state != "disconnected":
             try:
                 await self.client.command(Op.STOP_ALL)
@@ -303,7 +373,17 @@ class Coordinator:
         )
 
     def _injections(self, index):
-        return {f["kind"] for f in self.config.faults if f["frame"] == index}
+        kinds = {f["kind"] for f in self.config.faults if f["frame"] == index}
+        if self.config.schema == 2:
+            aliases = {
+                "depth_unavailable": "missing_depth",
+                "corrupt_frame": "malformed",
+                "cpu_overload": "resources",
+                "memory_pressure": "resources",
+                "scheduler_overload": "excessive_alerts",
+            }
+            kinds |= {aliases[k] for k in tuple(kinds) if k in aliases}
+        return kinds
 
     async def process(self, frame, *, observation=None):
         start = time.perf_counter_ns()
@@ -315,8 +395,10 @@ class Coordinator:
         reasons = []
         queue_ns = 0
         row = None
+        input_rgb_sha = None
         pipeline_ns = 0
         observation_validation_ns = 0
+        marks = {"T1": time.monotonic_ns(), "T2": None, "T3": None, "T4": None, "T5": None}
         if not isinstance(frame, EvidenceFrame):
             self.fault("malformed_observation", self.now_ms() / 1000, critical=True)
             await self._stop_output()
@@ -338,18 +420,43 @@ class Coordinator:
             reasons.append("frozen_source")
         if "camera_loss" in injected:
             frame = replace(frame, sensor_available=False)
-        if "missing_depth" in injected:
+        if "missing_depth" in injected or "calibration_invalid" in injected:
             frame = replace(frame, geometry="unavailable", calibration_id=None)
         if "empty" in injected:
             frame = replace(frame, candidates=())
         if observation is not None:
+            if self.config.schema == 2:
+                primitive = {"epoch": observation.epoch, "samples": []}
+                for sample in (observation.rgb, observation.depth):
+                    primitive["samples"].append(
+                        None
+                        if sample is None
+                        else {
+                            "sha256": hashlib.sha256(sample.image.tobytes()).hexdigest(),
+                            "shape": sample.image.shape,
+                            "dtype": str(sample.image.dtype),
+                            "host_s": sample.host_s,
+                            "sequence": sample.sequence,
+                            "sensor_s": sample.device_s,
+                            "clock": sample.clock_domain,
+                            "units_m": sample.units_m,
+                        }
+                    )
+                self.input_hash.update(
+                    json.dumps(primitive, sort_keys=True, allow_nan=False).encode()
+                )
+                input_rgb_sha = (
+                    primitive["samples"][0]["sha256"] if primitive["samples"][0] else None
+                )
             stamps = [s.host_s for s in (observation.rgb, observation.depth) if s is not None]
             age = (time.monotonic() - min(stamps)) if self.config.input.kind == "live" else 0
             queue_ns = int(max(0, age) * 1e9)
             if not stamps or not 0 <= age < self.config.max_age_s:
                 reasons.append("stale_before_inference")
             if observation.rgb is not None:
-                fingerprint = hashlib.sha256(observation.rgb.image.tobytes()).hexdigest()
+                fingerprint = (
+                    input_rgb_sha or hashlib.sha256(observation.rgb.image.tobytes()).hexdigest()
+                )
                 if fingerprint == self.last_rgb:
                     if (
                         self.rgb_unchanged_since is not None
@@ -363,7 +470,12 @@ class Coordinator:
             observation_validation_ns = time.perf_counter_ns() - start
             if not reasons:
                 pstart = time.perf_counter_ns()
-                row = self.pipeline.process(observation)
+                if self.config.schema == 2:
+                    self.last_source_host_s = observation.rgb.host_s
+                    row = await asyncio.to_thread(self.pipeline.process, observation)
+                    marks.update(row.get("runtime_marks_ns", {}))
+                else:
+                    row = self.pipeline.process(observation)
                 pipeline_ns = time.perf_counter_ns() - pstart
                 self._measure("perception_scene_block", pipeline_ns)
                 frame = EvidenceFrame.rgb(row["perception"], observation.epoch)
@@ -374,6 +486,11 @@ class Coordinator:
                     and time.monotonic() - min(stamps) >= self.config.max_age_s
                 ):
                     reasons.append("stale_after_inference")
+        if self.config.schema == 2 and "process_termination" in injected:
+            reasons.append("process_termination_requested")
+            self.request_stop("injected_process_termination")
+        if self.config.schema == 2 and "emergency_disable" in injected:
+            reasons.append("emergency_disable")
         if "slow_inference" in injected:
             reasons.append("simulated_inference_deadline")
         if "resources" in injected:
@@ -397,6 +514,8 @@ class Coordinator:
             operator=self.latched_operator,
             firmware_watchdog=bool(self.core) and controller and not self.supervisor.latched,
             resources="low_resources" not in reasons,
+            emergency="emergency_disable" in reasons,
+            bench_capable=bool(self.core and controller),
         )
         self.health = h
         if not h.camera:
@@ -418,7 +537,14 @@ class Coordinator:
             )
         )
         self.supervisor.update(h, frame.timestamp_s, critical=critical)
-        if reasons or not h.camera:
+        if (
+            reasons
+            or not h.camera
+            or (
+                self.config.schema == 2
+                and not all((h.depth, h.calibration, h.inference, h.fresh, h.controller, h.ack))
+            )
+        ):
             self.latched_operator = False
         h = replace(h, operator=self.latched_operator)
         self.health = h
@@ -428,7 +554,11 @@ class Coordinator:
             await self._stop_output()
         # LivePipeline already called the same Phase8 engine for RGB. Geometry is
         # unavailable there, so no independently accepted metric output is possible.
+        marks["T3"] = marks["T3"] or time.monotonic_ns()
         hazard = row["hazard_intelligence"] if row else self.engine.step(frame)
+        if self.config.schema == 2:
+            self.health = replace(self.health, evidence=bool(hazard["hazards"]))
+        marks["T4"] = time.monotonic_ns()
         self._measure("observation_to_decision", time.perf_counter_ns() - start)
         if observation is not None:
             self._measure("host_receive_to_observation", queue_ns + observation_validation_ns)
@@ -489,7 +619,26 @@ class Coordinator:
                 "ack": None,
             }
             decision_done = time.perf_counter_ns()
-            entry["decision_host_ns"] = time.monotonic_ns()
+            entry["decision_host_ns"] = marks["T4"]
+            if self.config.schema == 2:
+                root = f"{self.run_id}:frame:{self.frame_number}:{frame.epoch}:{frame.frame_id}"
+                entry.update(
+                    command_id=root + ":command:" + intent.intent_id,
+                    frame_correlation_id=root,
+                    state="queued",
+                )
+                entry["enqueue_attempt_host_ns"] = time.monotonic_ns()
+                try:
+                    job = self.delivery_worker.submit(
+                        frame, intent, injected, entry, 1000 + int(frame.timestamp_s * 1000)
+                    )
+                    marks["T5"] = job.enqueued_ns
+                except (asyncio.QueueFull, ConnectionError):
+                    entry["state"] = "queue_refused"
+                    self.fault("haptic_queue_full", frame.timestamp_s, critical=True)
+                    await self._stop_output()
+                deliveries.append(entry)
+                continue
             try:
                 if "disconnect" in injected:
                     self.client.link.connected = False
@@ -542,13 +691,48 @@ class Coordinator:
                     self.message(Stage.ACK, frame, entry["state"]),
                 ]
             )
-        if permit and not accepted and self.client:
+        if self.config.schema == 2 and permit and not accepted and self.client:
+            root = f"{self.run_id}:frame:{self.frame_number}:{frame.epoch}:{frame.frame_id}"
+            entry = {
+                "intent_id": None,
+                "decision_host_ns": marks["T4"],
+                "command_id": root + ":heartbeat",
+                "frame_correlation_id": root,
+                "state": "queued",
+            }
+            try:
+                self.delivery_worker.submit(
+                    frame, None, injected, entry, 1000 + int(frame.timestamp_s * 1000)
+                )
+            except (asyncio.QueueFull, ConnectionError):
+                self.fault("haptic_queue_full", frame.timestamp_s, critical=True)
+                await self._stop_output()
+        if self.config.schema == 1 and permit and not accepted and self.client:
             try:
                 if self.client.host.state == "enabled":
                     await self.client.command(Op.HEARTBEAT, source_ms=self.now_ms())
             except Exception:
                 self.fault("heartbeat_failure", frame.timestamp_s, critical=True)
                 await self._stop_output()
+        causal = None
+        if self.config.schema == 2:
+            causal = ledger(
+                self, frame, observation, row, hazard, deliveries, marks, queue_ns, reasons
+            )
+            abstract = {
+                "frame": frame.frame_id,
+                "source": frame.source,
+                "geometry": frame.geometry,
+                "status": hazard["status"],
+                "intents": hazard["intents"],
+                "hazards": hazard["hazards"],
+                "delivery_decisions": hazard["delivery"],
+                "input_refusals": hazard.get("input_refusals", []),
+                "abstention_reasons": hazard.get("abstention_reasons", []),
+                "reasons": reasons,
+            }
+            # Processing durations are not policy decisions.
+            self.abstract_digest.update(json.dumps(abstract, sort_keys=True).encode())
         self.frame_number += 1
         self.counts["frames"] += 1
         self.counts["rejected_frames"] += bool(reasons)
@@ -597,6 +781,10 @@ class Coordinator:
             "logging": self.log.snapshot(),
             "process": process_usage(os.getpid()),
         }
+        if causal is not None:
+            causal["depth_status"]["diagnostics"] = self.depth_gate.inspect(observation)
+            self.last_causal_id = causal["frame_correlation_id"]
+            record["causal"] = causal
         logical = {
             "frame": frame.frame_id,
             "state": self.supervisor.state,
@@ -641,6 +829,10 @@ class Coordinator:
             return
         self.closed = True
         self.stop.set()
+        try:
+            await self.close_integration()
+        except Exception as exc:
+            self.errors.append("cleanup_integration:" + type(exc).__name__)
         if self.client:
             try:
                 await self.client.close()
@@ -681,7 +873,9 @@ class Coordinator:
         try:
             await self.startup()
             started = time.monotonic()
-            if self.config.mode == Mode.BENCH:
+            if self.config.mode.bench and self.config.schema == 2:
+                await self.bench_integration()
+            elif self.config.mode.bench:
                 if not self.client:
                     raise ValueError("bench requires transport")
                 response = await self.client.command(Op.DEVICE_STATUS)
@@ -697,6 +891,8 @@ class Coordinator:
                         ):
                             break
                         await self.process(frame)
+                        if self.config.schema == 2:
+                            await self.delivery_worker.drain()
                         await asyncio.sleep(0)
             else:
                 if self.config.input.kind == "rgb_recording":
@@ -728,7 +924,15 @@ class Coordinator:
                     and time.monotonic() - started < self.config.duration_s
                 ):
                     try:
-                        observation = self.camera.read()[0] if self.camera else next(recording)
+                        if self.camera:
+                            capture = (
+                                await asyncio.to_thread(self.camera.read)
+                                if self.config.schema == 2
+                                else self.camera.read()
+                            )
+                            observation = capture[0]
+                        else:
+                            observation = next(recording)
                     except TimeoutError:
                         if self.camera and not self.camera.available():
                             changed = self.health.camera
@@ -738,8 +942,14 @@ class Coordinator:
                             self.supervisor.update(self.health, now)
                             if changed:
                                 event = Message(
-                                    self.run_id + ":camera-health",
-                                    None,
+                                    self.run_id
+                                    + ":camera-health"
+                                    + (
+                                        ":" + str(time.monotonic_ns())
+                                        if self.config.schema == 2
+                                        else ""
+                                    ),
+                                    self.last_causal_id if self.config.schema == 2 else None,
                                     "camera",
                                     "echotouch.runtime.health.v1",
                                     Stage.HEALTH,
@@ -824,7 +1034,7 @@ class Coordinator:
         self.summary["rss_units"] = "bytes macOS / KiB Linux; peak, not current memory stability"
         self.summary["success"] = (
             not self.errors
-            and bool(self.frame_number or self.config.mode == Mode.BENCH)
+            and bool(self.frame_number or self.config.mode.bench)
             and bool(self.log and self.log.complete)
         )
         if self.owns_output:
@@ -839,5 +1049,11 @@ def run_config(args):
     if args.output is None:
         raise ValueError("new output directory required")
     return asyncio.run(
-        Coordinator(config, args.output, activate=getattr(args, "activate", False)).execute()
+        Coordinator(
+            config,
+            args.output,
+            activate=getattr(args, "activate", False),
+            bench_pulse=getattr(args, "bench_pulse", None),
+            electrical_reviewed=getattr(args, "electrical_reviewed", False),
+        ).execute()
     )

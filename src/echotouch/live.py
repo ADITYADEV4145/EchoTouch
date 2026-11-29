@@ -66,6 +66,7 @@ class DetectorDeadline:
 
 class LivePipeline:
     def __init__(self, detector=None, registration=None, preferences=None, hazard_policy=None):
+        self.instrument_runtime = False
         self.preferences = preferences or Preferences()
         self.detector = detector
         self.registration = registration
@@ -123,10 +124,13 @@ class LivePipeline:
         if now <= self.previous:
             raise ValueError("observation timestamp disorder")
         if self.epoch != observation.epoch:
+            instrument = self.instrument_runtime
             self.__init__(self.detector, self.registration, self.preferences, self.hazard_policy)
+            self.instrument_runtime = instrument
             self.epoch = observation.epoch
         self.previous = now
         detections = ()
+        runtime_t1 = time.monotonic_ns() if self.instrument_runtime else None
         inference_start = perf_counter_ns()
         perception_status = "ok" if self.detector is not None else "detector_disabled"
         if observation.rgb is not None and self.detector is not None:
@@ -136,6 +140,7 @@ class LivePipeline:
                 detections = self.detector.detect(observation.rgb.image)
             except Exception as exc:
                 perception_status = f"inference_unavailable:{type(exc).__name__}: {exc}"
+        runtime_t2 = time.monotonic_ns() if self.instrument_runtime else None
         inference_finished = time.monotonic()
         detector_ns = perf_counter_ns() - inference_start
         reason = observation.status if perception_status == "ok" else perception_status
@@ -179,6 +184,7 @@ class LivePipeline:
             row["timing_ns"].update(self.rgb_scene.last_timings)
             if perception_status == "ok":
                 row["timing_ns"].update(getattr(self.detector, "last_timings", {}))
+        runtime_t3 = time.monotonic_ns() if self.instrument_runtime else None
         if "perception" in row:
             row["hazard_intelligence"] = self.hazard_engine.step(
                 EvidenceFrame.rgb(row["perception"], observation.epoch)
@@ -186,6 +192,13 @@ class LivePipeline:
             row["timing_ns"]["hazard_intelligence_ns"] = row["hazard_intelligence"].get(
                 "processing_ns", 0
             )
+        if self.instrument_runtime:
+            row["runtime_marks_ns"] = {
+                "T1": runtime_t1,
+                "T2": runtime_t2,
+                "T3": runtime_t3,
+                "T4": time.monotonic_ns(),
+            }
         row["pipeline_ns"] = perf_counter_ns() - start
         row["timing_ns"]["pipeline_compute_ns"] = row["pipeline_ns"]
         return row

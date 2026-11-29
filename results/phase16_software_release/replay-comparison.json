@@ -1,0 +1,12 @@
+{
+  "abstract_decisions_identical": true,
+  "delivery_feedback_equivalent": true,
+  "effective_policy_identical": true,
+  "first": "19620375282fe15fd689c9afb34e3778a0fdd03edf07349c6736963641133c8e",
+  "frozen_inputs_identical": true,
+  "operator_activation_equivalent": true,
+  "physical_timing_deterministic": false,
+  "scope": "Equivalent inputs/policy/operator/feedback; clocks and physical timings excluded",
+  "second": "19620375282fe15fd689c9afb34e3778a0fdd03edf07349c6736963641133c8e",
+  "status": "PASS"
+}

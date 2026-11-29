@@ -1,0 +1,9 @@
+{
+  "limitations": "One session; dependent samples. No superiority or physical latency inference.",
+  "origin": "synthetic native controls and one real recorded sequence, separate paths",
+  "physical_actuation_latency_ms": null,
+  "physical_actuation_measured": false,
+  "sample_policy": "P50 n>0; P95 n>=20; P99 n>=100; descriptive only",
+  "schema": 1,
+  "source_summary_sha256": "bcfbe07ad024add717185e00d5e76282f19edd80120c183cf16002b32f08b724"
+}

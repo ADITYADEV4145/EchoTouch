@@ -1,0 +1,87 @@
+{
+  "adb_attempt": "Daemon could not bind listener in sandbox; no successful device enumeration; not retried",
+  "dependency_check": {
+    "packages": 26,
+    "status": "PASS"
+  },
+  "limitations": [
+    "Software faults do not establish physical USB/motor/cutoff behavior",
+    "No board deployment, camera capture, MCU flash, motor actuation or service installation in this phase",
+    "P95 requires n>=20 and P99 requires n>=100; timings descriptive only"
+  ],
+  "phase": 16,
+  "physical_guidance": "UNAVAILABLE",
+  "physical_trials": 0,
+  "private_log_receipts": {
+    "echotouch-phase16-full-release.txt": {
+      "scope": "private local execution receipt; not portable hardware evidence",
+      "sha256": "342e56f7823f0a3ca66d5013129d46c741fec4b210197f9425a7d31ec39f625b"
+    },
+    "echotouch-phase16-historical.txt": {
+      "scope": "private local execution receipt; not portable hardware evidence",
+      "sha256": "c2ccfa66302f77d97e48030fcf941891c873431ba1b6690a45fec3340fd3bf4f"
+    },
+    "echotouch-phase16-legacy-runtime.txt": {
+      "scope": "private local execution receipt; not portable hardware evidence",
+      "sha256": "aef4746b850df7cf03f94543ed5be569a484657c174c2e5d934445e07e78f642"
+    },
+    "echotouch-phase16-phase0.txt": {
+      "scope": "private local execution receipt; not portable hardware evidence",
+      "sha256": "9635466387907cc01b7ac6b70bc76da2a64d89cf6fede02c3e5d95e8f8c6529e"
+    },
+    "echotouch-phase16-release.txt": {
+      "scope": "private local execution receipt; not portable hardware evidence",
+      "sha256": "3e6175de3174c79b61b7f8f89014983abc8cb99b3d5ba2e8cb5d6ad83e1e6f3d"
+    }
+  },
+  "publication_recheck": {
+    "analysis_cli": "PASS; later analysis-only SVG whitespace normalization",
+    "log_sha256": "620dee85945e656c750556107a03a213f772bd9569f6414c75aa23f6e44ba820",
+    "passed": 44,
+    "seconds": 20.14,
+    "source_archives": "Two manifests and all archived entries verified",
+    "synthetic_fault_archive": "48 files verified against entry hashes; no camera media/model binaries"
+  },
+  "pytest": {
+    "hardware_skips": 4,
+    "loopback_exercised": true,
+    "new_test_cases": 44,
+    "passed": 592,
+    "skipped": 4
+  },
+  "recorded": {
+    "detection_observations": 198,
+    "frames": 30,
+    "qualified_metric_commands": 0,
+    "scope": "dependent frames of one TUM recording; pinned CPU model; no hazard ground truth",
+    "track_observations": 351
+  },
+  "regression": {
+    "historical_comparison_runs": 1170,
+    "historical_event_rows": 936,
+    "historical_match": true,
+    "legacy_faults": 12,
+    "legacy_frames": 40,
+    "legacy_native_acknowledgments": 3,
+    "legacy_replay": "PASS",
+    "phase0": "PASS"
+  },
+  "ruff_check": "PASS",
+  "ruff_format": "PASS",
+  "runtime": {
+    "frames": 40,
+    "native_pattern_acknowledgments": 3,
+    "replay_comparison": "all input/policy/operator/feedback/abstract checks PASS",
+    "scripted_fault_configuration_cases": 17,
+    "status": "PASS"
+  },
+  "schema": 1,
+  "scope": "software only; hardware deferred by user",
+  "source_scopes": {
+    "analysis_only_addition": "phase16/report.py was added after the runtime verification; no runtime results are attributed to this later source snapshot.",
+    "measured_files_unchanged_at_publication": true,
+    "measured_source_manifest_sha256": "154de9f67b3117048c9aef2f2fb832b222648ff5a3f971f766775e0afaf6725c",
+    "publication_source_manifest_sha256": "49bad19943fbbda83cc406ef206cfaa497d4c5e69bcaf8664eed6703e06040ae"
+  },
+  "target_validation": "NOT TESTED; user deferred hardware work"
+}

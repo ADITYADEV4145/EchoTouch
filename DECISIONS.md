@@ -208,3 +208,13 @@ requires a reviewed independent fail-off circuit/profile; do not assume PID2305 
 EN. Emergency has no remote clear; consume a one-boot local bench token before output
 permission. Compile/source checks and software callbacks cannot qualify power-loss or
 cutoff hardware. ACK acknowledges receipt only; physical measurements remain null.
+
+## Phase16 — isolate delivery and require equivalent feedback in replay
+
+Reuse Coordinator and detector/tracker/policy, not another runtime. Default pending
+delivery capacity1, fresh-frame heartbeats serialized with commands, independent
+supervision during bounded worker calls. Source/calibration/transport faults revoke
+operator permission until a new session. Offline processing explicitly drains feedback
+for deterministic controls; live timing is not assumed deterministic. Compare inputs/
+policy/operator/feedback plus abstract expiry/suppression, not just empty decision hashes.
+Guidance remains unavailable in config and supervisor. User deferred all hardware checks.

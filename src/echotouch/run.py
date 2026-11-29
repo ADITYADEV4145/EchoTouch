@@ -431,6 +431,13 @@ def run(args, detector_enabled=True):
     try:
         return _run(args, detector_enabled)
     except Exception as exc:
+        if (
+            not existed
+            and args.output is not None
+            and not args.output.exists()
+            and getattr(args, "runtime_config", None)
+        ):
+            args.output.mkdir(parents=True, mode=0o700)
         if not existed and args.output is not None and args.output.exists():
             with (args.output / "FAILED.json").open("x") as stream:
                 json.dump(
@@ -461,6 +468,13 @@ def main():
     parser.add_argument(
         "--activate", action="store_true", help="Explicit native diagnostic activation only"
     )
+    parser.add_argument(
+        "--bench-pulse",
+        type=int,
+        choices=range(4),
+        help="Single motor bench action; separate explicit approval required",
+    )
+    parser.add_argument("--electrical-reviewed", action="store_true")
     parser.add_argument("--provider")
     parser.add_argument("--allow-cpu-fallback", action="store_true")
     parser.add_argument("--inference-threads", type=int)
@@ -473,7 +487,14 @@ def main():
     args = parser.parse_args()
     try:
         if args.runtime_config:
-            allowed = {"help", "runtime_config", "output", "activate"}
+            allowed = {
+                "help",
+                "runtime_config",
+                "output",
+                "activate",
+                "bench_pulse",
+                "electrical_reviewed",
+            }
             legacy = {
                 flag
                 for action in parser._actions
@@ -483,6 +504,8 @@ def main():
             if any(token.split("=", 1)[0] in legacy for token in sys.argv[1:]):
                 parser.error("runtime config cannot be mixed with legacy configuration flags")
         else:
+            if args.bench_pulse is not None or args.electrical_reviewed:
+                parser.error("bench action requires --runtime-config")
             if args.activate:
                 parser.error("--activate requires --runtime-config")
             settings(args)
@@ -491,7 +514,9 @@ def main():
     report = run(args)
     if (
         report["errors"]
-        or (not report["frames"] and report.get("mode") != "haptic_bench")
+        or (
+            not report["frames"] and report.get("mode") not in ("haptic_bench", "haptic_bench_test")
+        )
         or report.get("perception_success") is False
         or report.get("success") is False
     ):

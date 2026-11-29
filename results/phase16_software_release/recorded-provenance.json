@@ -1,0 +1,54 @@
+{
+  "config": {
+    "dashboard": false,
+    "dashboard_port": 8765,
+    "duration_s": 30,
+    "faults": [],
+    "frozen_window_s": 1,
+    "input": {
+      "camera_config": null,
+      "detection_replay": null,
+      "kind": "rgb_recording",
+      "model_config": "configs/phase7/yolox_nano_threads2.json",
+      "path": "data/phase3/tum-fr1-xyz-smoke-v2/manifest.json",
+      "scenario": "approaching",
+      "seed": 10100
+    },
+    "integration": {
+      "evidence_paths": [],
+      "geometry": null,
+      "physical_bench_output": false,
+      "profile": null,
+      "supervisor_period_s": 0.02,
+      "transport_capacity": 1,
+      "transport_timeout_s": 0.1
+    },
+    "logging": {
+      "capacity": 64,
+      "close_timeout_s": 2,
+      "max_bytes": 33554432,
+      "max_event_bytes": 262144
+    },
+    "max_age_s": 0.25,
+    "max_frames": 30,
+    "mode": "offline_replay",
+    "policy": "configs/phase8/policy.json",
+    "scheduler_method": "risk_gated",
+    "schema": 2,
+    "transport": {
+      "address": null,
+      "device": null,
+      "kind": "none",
+      "port": null
+    }
+  },
+  "counts": {
+    "frames": 30,
+    "model_frames": 30,
+    "rejected_frames": 0
+  },
+  "physical_actuation_measured": false,
+  "scope": "Recorded CPU diagnostics, aggregate output only; real images and semantic traces not published",
+  "source_manifest_sha256": "154de9f67b3117048c9aef2f2fb832b222648ff5a3f971f766775e0afaf6725c",
+  "summary_sha256": "549ecc0a3bd25f875e47a327b95ac6585e599d46006778366ab228028773d807"
+}

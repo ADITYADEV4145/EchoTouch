@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "mode": "LIVE_RGBD_DIAGNOSTIC",
+  "input": {
+    "kind": "live",
+    "camera_config": "configs/phase6/astra_rgb.json",
+    "model_config": "configs/phase7/yolox_nano_threads2.json"
+  },
+  "transport": {
+    "kind": "none"
+  },
+  "policy": "configs/phase8/policy.json",
+  "duration_s": 300,
+  "max_frames": 9000,
+  "dashboard": false,
+  "integration": {
+    "profile": "configs/phase14/astra_pending.json",
+    "evidence_paths": [
+      "docs/phase13/evidence/target-trial.json"
+    ]
+  }
+}

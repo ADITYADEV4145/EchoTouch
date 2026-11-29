@@ -12,6 +12,29 @@ class Mode(StrEnum):
     BENCH = "haptic_bench"
     INTEGRATED = "integrated_diagnostic"
     GUIDANCE = "physical_guidance"
+    LIVE_RGB_DIAGNOSTIC = "live_rgb_diagnostic"
+    LIVE_RGBD_DIAGNOSTIC = "live_rgbd_diagnostic"
+    HAPTIC_BENCH_TEST = "haptic_bench_test"
+    INTEGRATED_BENCH_TEST = "integrated_bench_test"
+    VALIDATED_GUIDANCE = "validated_guidance"
+
+    @classmethod
+    def _missing_(cls, value):
+        if isinstance(value, str) and value in cls.__members__:
+            return cls.__members__[value]
+        return None
+
+    @property
+    def live(self):
+        return self in (self.LIVE, self.LIVE_RGB_DIAGNOSTIC, self.LIVE_RGBD_DIAGNOSTIC)
+
+    @property
+    def bench(self):
+        return self in (self.BENCH, self.HAPTIC_BENCH_TEST)
+
+    @property
+    def integrated(self):
+        return self in (self.INTEGRATED, self.INTEGRATED_BENCH_TEST)
 
 
 class Stage(StrEnum):

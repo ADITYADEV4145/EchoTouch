@@ -170,3 +170,13 @@ off, one host session, no USB MCU/radio/motor. Raw CSV/frozen code and final sou
 are in results/phase15_transport_release; builds/tests have separate scoped receipts
 in docs/phase15/evidence. No optimization or physical timing claim. Full physical test
 matrix is NOT TESTED; no board flashed and no circuit energized.
+
+## Phase16 — unified integration controls
+
+Same40 synthetic frames produce3 v4 native pattern ACKs; exact equivalent-input/policy/
+operator/feedback comparison passes.17 scripted fault/config controls distinguish
+actual software protocol faults from health/resource flags. Actual30-pair recorded CPU
+run yields198 detection/351 track observations,0 qualified metric commands; dependent
+frame counts are not accuracy. Public software traces/CSV/figure/source and private raw
+real traces are separately scoped in docs/phase16/IMPLEMENTATION_REPORT.md. All new
+hardware/physical timing gates NOT TESTED by user request.

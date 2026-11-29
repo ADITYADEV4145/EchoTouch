@@ -1,0 +1,14 @@
+{
+  "schema": 2,
+  "mode": "INTEGRATED_BENCH_TEST",
+  "input": {
+    "kind": "synthetic",
+    "scenario": "approaching",
+    "seed": 10100
+  },
+  "transport": {
+    "kind": "native"
+  },
+  "duration_s": 10,
+  "max_frames": 40
+}
